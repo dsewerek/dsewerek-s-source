@@ -3673,17 +3673,25 @@
       "type": 1,
       "bundleID": "com.hevyapp.hevy",
       "bundleIdentifier": "com.hevyapp.hevy",
-      "version": "3.2.8",
-      "versionDate": "2026-11-20",
+      "version": "3.3.0",
+      "versionDate": "2026-11-29",
       "fullDate": "20260807014536",
-      "size": 144213954,
+      "size": 147684210,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-08-2026/Hevy_3.1.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-11-2026/Hevy_3.2.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Hevy_3.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
       "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Hevy_3.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 147684210,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "3.3.0"
+        },
         {
           "version": "3.2.8",
           "date": "2026-11-20",
@@ -21790,17 +21798,25 @@
       "type": 1,
       "bundleID": "com.jakemor.firness-ai",
       "bundleIdentifier": "com.jakemor.firness-ai",
-      "version": "25.4",
-      "versionDate": "2026-10-21",
+      "version": "26.0",
+      "versionDate": "2026-11-29",
       "fullDate": "20260805024724",
-      "size": 108898348,
+      "size": 107918687,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-08-2026/FitnessAI_21.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/FitnessAI_25.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/FitnessAI_26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.jakemor.firness-ai.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.jakemor.firness-ai.png",
       "versions": [
+        {
+          "version": "26.0",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/FitnessAI_26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 107918687,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "26.0"
+        },
         {
           "version": "25.4",
           "date": "2026-10-21",
@@ -83631,6 +83647,15 @@
           "minOSVersion": "16.3"
         },
         {
+          "version": "456.0.0",
+          "buildVersion": "2",
+          "date": "2026-11-24T04:32:00-05:00",
+          "localizedDescription": "Ryukgram (Hacked) v456.0.0 (366.40 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/174/app_23_nabzclan_sidelix.ipa",
+          "size": 384827335,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "457.0.0",
           "date": "2026-11-24",
           "downloadURL": "https://github.com/ramramzz/descfsr/releases/download/v0.40/cdc385ef-d61a-4d94-baee-67768fd7057R.ipa",
@@ -90402,17 +90427,25 @@
       "type": 1,
       "bundleID": "com.agiletortoise.Drafts5",
       "bundleIdentifier": "com.agiletortoise.Drafts5",
-      "version": "55.0",
-      "versionDate": "2026-11-19",
+      "version": "55.0.1",
+      "versionDate": "2026-11-29",
       "fullDate": "20260603234543",
-      "size": 51609505,
+      "size": 51693209,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-06-2026/Drafts_53.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-11-2026/Drafts_55.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Drafts_55.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agiletortoise.Drafts5.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agiletortoise.Drafts5.png",
       "versions": [
+        {
+          "version": "55.0.1",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Drafts_55.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 51693209,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "55.0.1"
+        },
         {
           "version": "55.0",
           "date": "2026-11-19",
@@ -125924,17 +125957,25 @@
       "type": 1,
       "bundleID": "com.idevtal.Wallpapers",
       "bundleIdentifier": "com.idevtal.Wallpapers",
-      "version": "5.93",
-      "versionDate": "2026-11-28",
+      "version": "5.99",
+      "versionDate": "2026-11-29",
       "fullDate": "20251228230543",
-      "size": 40585855,
+      "size": 46073420,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2025/ImgAI_5.90_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/221/app_226_nabzclan_sidelix.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Unblink_5.99_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.idevtal.Wallpapers.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.idevtal.Wallpapers.png",
       "versions": [
+        {
+          "version": "5.99",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Unblink_5.99_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 46073420,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "5.99"
+        },
         {
           "version": "5.93",
           "buildVersion": "5931113",
@@ -126937,17 +126978,26 @@
       "type": 1,
       "bundleID": "com.basenji.mood",
       "bundleIdentifier": "com.basenji.mood",
-      "version": "3.6.2",
-      "versionDate": "2026-08-11",
+      "version": "3.7.1",
+      "versionDate": "2026-11-28",
       "fullDate": "20251223175115",
-      "size": 196994807,
+      "size": 172035180,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2025/Breeze_3.4.2_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2300",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/246/app_250_nabzclan_sidelix.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.basenji.mood.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.basenji.mood.png",
       "versions": [
+        {
+          "version": "3.7.1",
+          "buildVersion": "263201519",
+          "date": "2026-11-28T23:07:25-05:00",
+          "localizedDescription": "Subscription unlocked.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/246/app_250_nabzclan_sidelix.ipa",
+          "size": 172035180,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "3.6.2",
           "date": "2026-08-11",
@@ -128086,17 +128136,26 @@
       "type": 1,
       "bundleID": "com.o-p-e-n.open",
       "bundleIdentifier": "com.o-p-e-n.open",
-      "version": "26.37",
-      "versionDate": "2026-09-11",
+      "version": "26.46.1",
+      "versionDate": "2026-11-28",
       "fullDate": "20251223160853",
-      "size": 228661226,
+      "size": 234353835,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2025/Open_25.51_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2153",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/247/app_251_nabzclan_sidelix.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.o-p-e-n.open.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.o-p-e-n.open.png",
       "versions": [
+        {
+          "version": "26.46.1",
+          "buildVersion": "8217",
+          "date": "2026-11-28T23:08:02-05:00",
+          "localizedDescription": "Subscription unlocked.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/247/app_251_nabzclan_sidelix.ipa",
+          "size": 234353835,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "26.37",
           "date": "2026-09-11",
@@ -130949,17 +131008,26 @@
       "type": 1,
       "bundleID": "com.shinobiapp.shinobi",
       "bundleIdentifier": "com.shinobiapp.shinobi",
-      "version": "1.5.0",
-      "versionDate": "2026-09-26",
+      "version": "1.5.9",
+      "versionDate": "2026-11-28",
       "fullDate": "20251217174557",
-      "size": 58788507,
+      "size": 59434644,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2025/Shinobi_1.2.6_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2238",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/244/app_248_nabzclan_sidelix.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.shinobiapp.shinobi.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.shinobiapp.shinobi.png",
       "versions": [
+        {
+          "version": "1.5.9",
+          "buildVersion": "173",
+          "date": "2026-11-28T23:06:31-05:00",
+          "localizedDescription": "Subscription unlocked.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/244/app_248_nabzclan_sidelix.ipa",
+          "size": 59434644,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.5.0",
           "date": "2026-09-26",
@@ -150075,13 +150143,22 @@
       "iconURL": "https://cdn.omnidev.org/fivenights-d7.png",
       "tintColor": "8e4201",
       "category": "games",
-      "version": "2.0.3",
-      "versionDate": "2024-11-06",
-      "downloadURL": "https://cdn.omnidev.org/Five_Nights_at_Freddys_v_2_0_3-jN.ipa",
-      "size": 108331008,
+      "version": "2.0.5",
+      "versionDate": "2026-11-28",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/239/app_243_nabzclan_sidelix.ipa",
+      "size": 111071827,
       "title": "Five Nights at Freddy's",
       "url": "https://scottgames.com/",
       "versions": [
+        {
+          "version": "2.0.5",
+          "buildVersion": "1",
+          "date": "2026-11-28T22:02:50-05:00",
+          "localizedDescription": "Five Nights at Freddy's v2.0.5 (105.93 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/239/app_243_nabzclan_sidelix.ipa",
+          "size": 111071827,
+          "minOSVersion": "12.0"
+        },
         {
           "version": "2.0.3",
           "date": "2024-11-06",
@@ -150112,12 +150189,21 @@
       "tintColor": "920100",
       "category": "games",
       "version": "2.0.5",
-      "versionDate": "2026-07-31",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1744",
-      "size": 118323988,
+      "versionDate": "2026-11-28",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/235/app_239_nabzclan_sidelix.ipa",
+      "size": 118985583,
       "title": "Five Nights at Freddy's 2",
       "url": "https://scottgames.com/",
       "versions": [
+        {
+          "version": "2.0.5",
+          "buildVersion": "5",
+          "date": "2026-11-28T21:49:46-05:00",
+          "localizedDescription": "Five Nights at Freddy's 2 v2.0.5 (113.47 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/235/app_239_nabzclan_sidelix.ipa",
+          "size": 118985583,
+          "minOSVersion": "11.0"
+        },
         {
           "version": "2.0.5",
           "date": "2026-07-31",
@@ -150148,12 +150234,21 @@
       "tintColor": "e1fb25",
       "category": "games",
       "version": "2.0.3",
-      "versionDate": "2026-07-31",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1742",
-      "size": 67113038,
+      "versionDate": "2026-11-28",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/237/app_241_nabzclan_sidelix.ipa",
+      "size": 67699926,
       "title": "Five Nights at Freddy's 3",
       "url": "https://scottgames.com/",
       "versions": [
+        {
+          "version": "2.0.3",
+          "buildVersion": "1",
+          "date": "2026-11-28T21:57:04-05:00",
+          "localizedDescription": "Five Nights at Freddy's 3 v2.0.3 (64.56 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/237/app_241_nabzclan_sidelix.ipa",
+          "size": 67699926,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.0.3",
           "date": "2026-07-31",
@@ -150184,12 +150279,21 @@
       "tintColor": "ff1200",
       "category": "games",
       "version": "2.0.2",
-      "versionDate": "2024-11-06",
-      "downloadURL": "https://cdn.omnidev.org/Five_Nights_at_Freddys_4_v2_0_2-tK.ipa",
-      "size": 65323008,
+      "versionDate": "2026-11-28",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/236/app_240_nabzclan_sidelix.ipa",
+      "size": 46239532,
       "title": "Five Nights at Freddy's 4",
       "url": "https://scottgames.com/",
       "versions": [
+        {
+          "version": "2.0.2",
+          "buildVersion": "2",
+          "date": "2026-11-28T21:52:14-05:00",
+          "localizedDescription": "Five Nights at Freddy's 4 v2.0.2 (44.10 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/236/app_240_nabzclan_sidelix.ipa",
+          "size": 46239532,
+          "minOSVersion": "12.0"
+        },
         {
           "version": "2.0.2",
           "date": "2024-11-06",
@@ -150212,12 +150316,21 @@
       "tintColor": "545bf8",
       "category": "games",
       "version": "2.0.4",
-      "versionDate": "2026-07-31",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1822",
-      "size": 292008317,
+      "versionDate": "2026-11-28",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/238/app_242_nabzclan_sidelix.ipa",
+      "size": 291802415,
       "title": "Five Nights at Freddy's: Sister Location",
       "url": "https://scottgames.com/",
       "versions": [
+        {
+          "version": "2.0.4",
+          "buildVersion": "2",
+          "date": "2026-11-28T22:00:08-05:00",
+          "localizedDescription": "Five Nights at Freddy's: SL v2.0.4 (278.28 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/238/app_242_nabzclan_sidelix.ipa",
+          "size": 291802415,
+          "minOSVersion": "12.0"
+        },
         {
           "version": "2.0.4",
           "date": "2026-07-31",
@@ -150248,12 +150361,21 @@
       "tintColor": "ca0607",
       "category": "games",
       "version": "1.0.6",
-      "versionDate": "2026-07-31",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1883",
-      "size": 210021666,
+      "versionDate": "2026-11-28",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/240/app_244_nabzclan_sidelix.ipa",
+      "size": 210526163,
       "title": "Ultimate Custom Night",
       "url": "https://scottgames.com/",
       "versions": [
+        {
+          "version": "1.0.6",
+          "buildVersion": "3",
+          "date": "2026-11-28T22:04:21-05:00",
+          "localizedDescription": "Ultimate Custom Night v1.0.6 (200.77 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/240/app_244_nabzclan_sidelix.ipa",
+          "size": 210526163,
+          "minOSVersion": "12.0"
+        },
         {
           "version": "1.0.6",
           "date": "2026-07-31",
@@ -150320,12 +150442,21 @@
       "tintColor": "23636c",
       "category": "games",
       "version": "1.1.3",
-      "versionDate": "2024-11-06",
-      "downloadURL": "https://cdn.omnidev.org/Five_Nights_at_Freddys_HW_v1_1_3-nw.ipa",
-      "size": 591884288,
+      "versionDate": "2026-11-28",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/242/app_246_nabzclan_sidelix.ipa",
+      "size": 593865142,
       "title": "Five Nights at Freddy's: HW",
       "url": "https://www.steelwoolstudios.com/",
       "versions": [
+        {
+          "version": "1.1.3",
+          "buildVersion": "0.180",
+          "date": "2026-11-28T22:12:25-05:00",
+          "localizedDescription": "Five Nights at Freddy’s: HW v1.1.3 (566.35 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/242/app_246_nabzclan_sidelix.ipa",
+          "size": 593865142,
+          "minOSVersion": "12.0"
+        },
         {
           "version": "1.1.3",
           "date": "2024-11-06",
@@ -158413,12 +158544,21 @@
         "https://img.ipa4fun.com/e8/16/53/1053012308-screenshot-5.webp",
         "https://img.ipa4fun.com/e8/16/53/1053012308-screenshot-6.webp"
       ],
-      "version": "15.535.13",
-      "versionDate": "2026-06-22",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1861",
+      "version": "16.635.1",
+      "versionDate": "2026-11-28",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/234/app_238_nabzclan_sidelix.ipa",
       "versionDescription": "• Updated Clash Royale to v4.88.4",
-      "size": 766786740,
+      "size": 816875959,
       "versions": [
+        {
+          "version": "16.635.1",
+          "buildVersion": "16.635.1",
+          "date": "2026-11-28T21:25:13-05:00",
+          "localizedDescription": "Clash Royale - Null’s Royale (Hacked) v16.635.1 (779.03 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/234/app_238_nabzclan_sidelix.ipa",
+          "size": 816875959,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "15.535.13",
           "date": "2026-06-22",
@@ -159427,11 +159567,20 @@
       "name": "Reveri",
       "bundleIdentifier": "com.reveri.reverihealth",
       "localizedDescription": "from @riftysIPAlibrary |\n------------------------\nName: Reveri: Brain Over Pain\n\nTweak: Premium Unlocked\n\nVersion: 3.88.0\n\nPatched ✓\n\nMade by @riftysIPAlibrary",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1427",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/245/app_249_nabzclan_sidelix.ipa",
       "iconURL": "https://mypleasure.zxcvbn.fyi/6ef536e4-6491-4b23-92ca-e5b383fb51de/icon.jpg",
-      "version": "4.14.0",
-      "size": 96269775,
+      "version": "4.26.0",
+      "size": 100601379,
       "versions": [
+        {
+          "version": "4.26.0",
+          "buildVersion": "13687",
+          "date": "2026-11-28T23:07:00-05:00",
+          "localizedDescription": "Premium unlocked.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/245/app_249_nabzclan_sidelix.ipa",
+          "size": 100601379,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "4.14.0",
           "date": "2026-07-30",
@@ -159537,7 +159686,7 @@
           "date": "2000-01-01"
         }
       ],
-      "versionDate": "2026-07-30"
+      "versionDate": "2026-11-28"
     },
     {
       "name": "Sworkit",
@@ -184915,11 +185064,11 @@
       "bundleID": "com.clickteam.onaf1",
       "bundleIdentifier": "com.clickteam.onaf1",
       "version": "1.0",
-      "versionDate": "2026-07-31",
+      "versionDate": "2026-11-28",
       "fullDate": "20260731011845",
-      "size": 100135506,
+      "size": 104425931,
       "down": "https://appstore.sidelix.vip/download-repo-source/2336",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2336",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/241/app_245_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2572",
       "appstore_download_count": 21,
       "developerName": "sidelix",
@@ -184935,6 +185084,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-28T22:06:41-05:00",
+          "localizedDescription": "One Night at Flumpty's v1.0 (99.59 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/241/app_245_nabzclan_sidelix.ipa",
+          "size": 104425931,
+          "minOSVersion": "9.0"
+        },
         {
           "version": "1.0",
           "date": "2026-07-31",
@@ -186646,11 +186804,11 @@
       "bundleID": "me.pou.app",
       "bundleIdentifier": "me.pou.app",
       "version": "1.4.123",
-      "versionDate": "2026-07-17",
+      "versionDate": "2026-11-28",
       "fullDate": "20260717222812",
-      "size": 26315975,
+      "size": 27597886,
       "down": "https://appstore.sidelix.vip/download-repo-source/1901",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1901",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/231/app_235_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2138",
       "appstore_download_count": 1716,
       "developerName": "sidelix",
@@ -186666,6 +186824,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "1.4.123",
+          "buildVersion": "272",
+          "date": "2026-11-28T21:43:29-05:00",
+          "localizedDescription": "Pou (paid app) v1.4.123 (26.32 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/231/app_235_nabzclan_sidelix.ipa",
+          "size": 27597886,
+          "minOSVersion": "12.0"
+        },
         {
           "version": "1.4.123",
           "date": "2026-07-17",
@@ -205382,6 +205549,333 @@
       "releaseType": "added",
       "addedDate": "2026-11-28T01:37:34-05:00",
       "updatedDate": "2026-11-28T01:37:58-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "GTA 5 - PORT",
+      "bundleIdentifier": "io.github.playgta5ios.app",
+      "developerName": "NabzClan",
+      "subtitle": "⚠️ Minimum system requirements: RAM: 6 GB, and this 👇 iPhone: 12 Pro, 13 Pro, 14 (and newer iPhones have 6GB",
+      "localizedDescription": "⚠️ Minimum system requirements: RAM: 6 GB, and this 👇 iPhone: 12 Pro, 13 Pro, 14 (and newer iPhones have 6GB of RAM) - models higher than iPhone 14 will also work iPad: Pro 2018 (1TB), iPad Pro 2020 and newer, iPad Air (5th generation and newer), iPad mini (A17 Pro) and iPad 2025 (A16 model) A minimum of 30GB of free space is required.",
+      "iconURL": "https://apps.nabzclan.vip/images/1795924228_2835.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [],
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.3.4",
+          "buildVersion": "10",
+          "date": "2026-11-28T22:50:28-05:00",
+          "localizedDescription": "GTA 5 - PORT v1.3.4 (85.37 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/243/app_247_nabzclan_sidelix.ipa",
+          "size": 89518714,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.3.4",
+      "versionDate": "2026-11-28",
+      "versionDescription": "GTA 5 - PORT v1.3.4 (85.37 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/243/app_247_nabzclan_sidelix.ipa",
+      "size": 89518714,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "sideload_exclusive",
+          "label": "Exclusive / Sideload",
+          "color": "#8e44ad",
+          "icon": "sparkles"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": false,
+        "bundleIdentifier": "io.github.playgta5ios.app",
+        "latest_version": null,
+        "repo_version": "1.3.4",
+        "up_to_date": null,
+        "update_available": false,
+        "status": "custom_sideload",
+        "price": null,
+        "is_paid": false,
+        "store_url": null,
+        "release_date": null,
+        "checked_at": "2026-11-29T00:08:07-05:00"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-11-28T22:50:28-05:00",
+      "updatedDate": "2026-11-28T22:50:28-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Minecraft",
+      "bundleIdentifier": "com.mojang.minecraftpe.237",
+      "developerName": "NabzClan",
+      "subtitle": "Dive into an open world of building, crafting and survival. Gather resources, survive the night, and build wha",
+      "localizedDescription": "Dive into an open world of building, crafting and survival. Gather resources, survive the night, and build whatever you can imagine one block at a time. Explore and craft your way through a completely open world where you can play with friends, build a city, start a farm, mine deep into the ground, face mysterious enemies, or just experiment to the limits of your imagination!\n\nThe possibilities are endless. Embark on an epic adventure and play with friends, building from the ground up. Build and expand in Creative mode, where you can craft from unlimited resources. Survive the night, face intense battles, craft tools, and fend off danger in Survival mode. With seamless cross-platform and multiplayer gameplay on Minecraft: Bedrock Edition, you can adventure solo or with friends, and discover an infinite, randomly generated world filled with blocks to mine, biomes to explore, and mobs to befriend (or battle)! \n\r\n \n\r\nIn Minecraft, the world is yours to shape! \n\r\n \n\r\nCREATE YOUR WORLD \n\r\n• Build anything from the ground up \n\r\n• Craft from special resources and tools to create brand new structures and landscapes \n\r\n• Explore an endless open world full of different biomes and creatures \n\r\n• Minecraft Marketplace – Get creator-made add-ons, thrilling worlds, and stylish cosmetics on Minecraft Marketplace \n\r\n• Connect with millions of players on community servers, or subscribe to Realms Plus to cross-play with up to 10 friends on your own private server \n\r\n• Slash commands – Tweak how the game plays: you can change the weather, summon mobs, change the time of day, and more \n\r\n• Add-ons – Customize your experience even further with add-ons! If you're more tech-inclined, you can modify your game to create new resource packs \n\r\n \n\r\nMULTIPLAYER ONLINE GAMES \n\r\n• Join free massive multiplayer servers and play with thousands of others \n\r\n• Multiplayer servers allow you to play with up to 4 players online with a free Xbox Live account \n\r\n• Build, battle and explore other realms. With Realms and Realms Plus, you can play with up to 10 friends cross-platform, anytime, anywhere on Realms, your own private server that we host for you \n\r\n• With Realms Plus, get instant access to over 150 Marketplace items with new additions each month. Share with friends on your own private Realms server* \n\r\n• Connect and play with players across the world, wherever they are, and join in on MMO battles for survival in other worlds \n\r\n• Discover gigantic community-run worlds, compete in unique mini-games and socialize in lobbies full of fellow Minecrafters \n\r\n \n\r\nSUPPORT: https://www.minecraft.net/help \n\r\nLEARN MORE: https://www.minecraft.net/ \n\r\n\n\r\nHere are the links to our Privacy Policy and Terms and Conditions:\n\r\nPrivacy Policy: https://www.minecraft.net/privacy/gdpr\n\r\nTerms and Conditions: https://account.mojang.com/terms\n\r\n \n\r\nMINIMUM RECOMMENDED SPECIFICATION \n\r\n \n\r\nTo check the requirements for your device visit: https://help.minecraft.net/hc/en-us/articles/4409172223501 \n\r\n \n\r\n*Realms & Realms Plus: Try a free 30-day trial in-app. \n\r\n\n\r\nMinecraft may request the following optional permissions, which require your consent. You can continue to use Minecraft without granting these permissions; however, some features may be limited or unavailable.\n\r\nFor more information, please see below:\n\r\n• Local Network: To find other devices on the same Wi‑Fi network for multiplayer gameplay.\n\r\n• App Tracking: To deliver personalized ads and improve application experience",
+      "iconURL": "https://apps.nabzclan.vip/images/1795919223_9065.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17959192235117297.webp",
+        "https://apps.nabzclan.vip/screenshots/17959192231646346.webp",
+        "https://apps.nabzclan.vip/screenshots/17959192237291882.webp",
+        "https://apps.nabzclan.vip/screenshots/17959192238995305.webp",
+        "https://apps.nabzclan.vip/screenshots/17959192232362275.webp",
+        "https://apps.nabzclan.vip/screenshots/17959192235847935.webp",
+        "https://apps.nabzclan.vip/screenshots/17959192236487732.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17959192235117297.webp",
+        "https://apps.nabzclan.vip/screenshots/17959192231646346.webp",
+        "https://apps.nabzclan.vip/screenshots/17959192237291882.webp",
+        "https://apps.nabzclan.vip/screenshots/17959192238995305.webp",
+        "https://apps.nabzclan.vip/screenshots/17959192232362275.webp",
+        "https://apps.nabzclan.vip/screenshots/17959192235847935.webp",
+        "https://apps.nabzclan.vip/screenshots/17959192236487732.webp"
+      ],
+      "versions": [
+        {
+          "version": "26.62",
+          "buildVersion": "1.26.62.01",
+          "date": "2026-11-28T21:27:03-05:00",
+          "localizedDescription": "Minecraft v26.62 (666.15 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/233/app_237_nabzclan_sidelix.ipa",
+          "size": 698504471,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Used for Live Broadcast",
+          "NSContactsUsageDescription": "When you use the Xbox Live Friend Finder, it will access your contacts to help you find your friends.",
+          "NSLocalNetworkUsageDescription": "Minecraft wants to access your local network. This allows you and others on your local network to play together. Declining this permission does not affect online features or gameplay. But will prevent you and others, on the same network, from playing together.",
+          "NSMicrophoneUsageDescription": "Used for Live Broadcast",
+          "NSPhotoLibraryAddUsageDescription": "Used to read and write Minecraft images.",
+          "NSPhotoLibraryUsageDescription": "Used to read and write Minecraft images.",
+          "NSUserTrackingUsageDescription": "Your data will be used to track advertising efficiency."
+        }
+      },
+      "version": "26.62",
+      "versionDate": "2026-11-28",
+      "versionDescription": "Minecraft v26.62 (666.15 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/233/app_237_nabzclan_sidelix.ipa",
+      "size": 698504471,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "sideload_exclusive",
+          "label": "Exclusive / Sideload",
+          "color": "#8e44ad",
+          "icon": "sparkles"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "featured",
+          "label": "Featured",
+          "color": "#3498db",
+          "icon": "star.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": false,
+        "bundleIdentifier": "com.mojang.minecraftpe.237",
+        "latest_version": null,
+        "repo_version": "26.62",
+        "up_to_date": null,
+        "update_available": false,
+        "status": "custom_sideload",
+        "price": null,
+        "is_paid": false,
+        "store_url": null,
+        "release_date": null,
+        "checked_at": "2026-11-29T00:08:07-05:00"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-11-28T21:02:37-05:00",
+      "updatedDate": "2026-11-28T21:27:04-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Minecraft - RUST",
+      "bundleIdentifier": "dev.carbon.launcher",
+      "developerName": "carbon team",
+      "subtitle": "Minecraft Rust Edition on your iPhone.",
+      "localizedDescription": "Minecraft Rust Edition on your iPhone.",
+      "iconURL": "https://apps.nabzclan.vip/images/1795917574_2519.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17959176272210044.webp",
+        "https://apps.nabzclan.vip/screenshots/17959176278284627.webp",
+        "https://apps.nabzclan.vip/screenshots/17959176272941700.webp",
+        "https://apps.nabzclan.vip/screenshots/17959176276617874.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17959176272210044.webp",
+        "https://apps.nabzclan.vip/screenshots/17959176278284627.webp",
+        "https://apps.nabzclan.vip/screenshots/17959176272941700.webp",
+        "https://apps.nabzclan.vip/screenshots/17959176276617874.webp"
+      ],
+      "versions": [
+        {
+          "version": "0.1.44",
+          "buildVersion": "25.1",
+          "date": "2026-11-28T20:59:35-05:00",
+          "localizedDescription": "Minecraft - RUST v0.1.44 (57.87 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/232/app_236_nabzclan_sidelix.ipa",
+          "size": 60678724,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Carbon finds worlds opened to LAN, and takes game files from your computer on this network."
+        }
+      },
+      "version": "0.1.44",
+      "versionDate": "2026-11-28",
+      "versionDescription": "Minecraft - RUST v0.1.44 (57.87 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/232/app_236_nabzclan_sidelix.ipa",
+      "size": 60678724,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "sideload_exclusive",
+          "label": "Exclusive / Sideload",
+          "color": "#8e44ad",
+          "icon": "sparkles"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "featured",
+          "label": "Featured",
+          "color": "#3498db",
+          "icon": "star.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": false,
+        "bundleIdentifier": "dev.carbon.launcher",
+        "latest_version": null,
+        "repo_version": "0.1.44",
+        "up_to_date": null,
+        "update_available": false,
+        "status": "custom_sideload",
+        "price": null,
+        "is_paid": false,
+        "store_url": null,
+        "release_date": null,
+        "checked_at": "2026-11-29T00:08:07-05:00"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-11-28T20:59:34-05:00",
+      "updatedDate": "2026-11-28T21:26:15-05:00",
       "vipOnly": false,
       "vipMinTier": 0,
       "freeAccess": false,
