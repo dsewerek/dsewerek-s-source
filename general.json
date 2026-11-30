@@ -14654,17 +14654,25 @@
       "type": 1,
       "bundleID": "com.offlinemusic",
       "bundleIdentifier": "com.offlinemusic",
-      "version": "4.0.2",
-      "versionDate": "2026-11-17",
+      "version": "4.0.3",
+      "versionDate": "2026-11-30",
       "fullDate": "20260806011215",
-      "size": 51440698,
+      "size": 51582179,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-08-2026/OfflineMusic_3.9.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-11-2026/OfflineMusic_4.0.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/OfflineMusic_4.0.3_Pro_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.offlinemusic.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.offlinemusic.png",
       "versions": [
+        {
+          "version": "4.0.3",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/OfflineMusic_4.0.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 51582179,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "4.0.3"
+        },
         {
           "version": "4.0.2",
           "date": "2026-11-17",
@@ -24840,17 +24848,41 @@
       "type": 1,
       "bundleID": "com.intsig.CamScannerLite",
       "bundleIdentifier": "com.intsig.CamScannerLite",
-      "version": "7.30.5",
-      "versionDate": "2026-11-25",
+      "version": "7.30.6",
+      "versionDate": "2026-11-30",
       "fullDate": "20260804125236",
-      "size": 220272923,
+      "size": 220274886,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-08-2026/_7.23.0_VIP_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-11-2026/_7.30.5_VIP_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/_7.30.6_VIP_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with VIP",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.intsig.CamScannerLite.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.intsig.CamScannerLite.png",
       "versions": [
+        {
+          "version": "7.30.6",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/_7.30.6_VIP_%40thisismanpreets_apptesters.org.ipa",
+          "size": 220274886,
+          "localizedDescription": "Injected with VIP",
+          "buildVersion": "7.30.6"
+        },
+        {
+          "version": "23.0",
+          "date": "2026-11-28",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-11-2026/_23.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 259533932,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "23.0"
+        },
+        {
+          "version": "4.4.2",
+          "date": "2026-11-26",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/_4.4.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 246339504,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "4.4.2"
+        },
         {
           "version": "7.30.5",
           "date": "2026-11-25",
@@ -42216,17 +42248,25 @@
       "type": 1,
       "bundleID": "com.alightcreative.motion",
       "bundleIdentifier": "com.alightcreative.motion",
-      "version": "6.2.61",
-      "versionDate": "2026-11-18",
+      "version": "6.2.62",
+      "versionDate": "2026-11-30",
       "fullDate": "20260729153109",
-      "size": 132159164,
+      "size": 131589494,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-07-2026/AlightMotion_6.2.55_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2026/AlightMotion_6.2.61_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/AlightMotion_6.2.62_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.alightcreative.motion.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.alightcreative.motion.png",
       "versions": [
+        {
+          "version": "6.2.62",
+          "date": "2026-11-30",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/AlightMotion_6.2.62_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 131589494,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "6.2.62"
+        },
         {
           "version": "6.2.61",
           "date": "2026-11-18",
@@ -201648,6 +201688,17 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "696",
+          "date": "2026-11-30T05:46:18.425Z",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-696/Non-Jailbroken.ipa",
+          "size": 142204899,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "676",
           "date": "2026-11-28T11:52:37.114Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
@@ -202674,9 +202725,9 @@
         }
       ],
       "version": "1.0.0",
-      "versionDate": "2026-11-28",
-      "size": 141942949,
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-676/Non-Jailbroken.ipa"
+      "versionDate": "2026-11-30",
+      "size": 142204899,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-696/Non-Jailbroken.ipa"
     },
     {
       "name": "Dreams (Hacked)",
@@ -203157,6 +203208,61 @@
         "https://ifly-emu.com/screenshots/iphone/import.jpg"
       ],
       "versions": [
+        {
+          "version": "1.0.0+1796014223",
+          "buildVersion": "1796014223",
+          "date": "2026-11-30",
+          "localizedDescription": "iFly 1.0.0 (build 1796014223) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796014223/iFly-1.0.0-1796014223.ipa",
+          "size": 101494938,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796011800",
+          "buildVersion": "1796011800",
+          "date": "2026-11-30",
+          "localizedDescription": "iFly 1.0.0 (build 1796011800) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796011800/iFly-1.0.0-1796011800.ipa",
+          "size": 101484705,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1795999722",
+          "buildVersion": "1795999722",
+          "date": "2026-11-30",
+          "localizedDescription": "iFly 1.0.0 (build 1795999722) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1795999722/iFly-1.0.0-1795999722.ipa",
+          "size": 101397672,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1795997412",
+          "buildVersion": "1795997412",
+          "date": "2026-11-30",
+          "localizedDescription": "iFly 1.0.0 (build 1795997412) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1795997412/iFly-1.0.0-1795997412.ipa",
+          "size": 101465867,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1795994778",
+          "buildVersion": "1795994778",
+          "date": "2026-11-29",
+          "localizedDescription": "iFly 1.0.0 (build 1795994778) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1795994778/iFly-1.0.0-1795994778.ipa",
+          "size": 101453235,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
         {
           "version": "1.0.0+1795835765",
           "buildVersion": "1795835765",
@@ -204423,10 +204529,10 @@
           "isBeta": true
         }
       ],
-      "version": "1.0.0+1795835765",
-      "versionDate": "2026-11-28",
-      "size": 101449249,
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1795835765/iFly-1.0.0-1795835765.ipa"
+      "version": "1.0.0+1796014223",
+      "versionDate": "2026-11-30",
+      "size": 101494938,
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796014223/iFly-1.0.0-1796014223.ipa"
     },
     {
       "name": "SceneBox",
@@ -205183,6 +205289,16 @@
       "versions": [
         {
           "version": "3.4.0",
+          "buildVersion": "11358",
+          "marketingVersion": "3.4.0-alpha.20261130.0f629e5",
+          "date": "2026-11-30",
+          "localizedDescription": "Alpha build 0f629e5 · 2026-11-30\n\nChanges in this build:\n• [Agent] fix(cheats): confirm hardcore exit and retry incomplete lookups (#3874)\n• [Agent] fix: avoid writing to a frozen save state on load (#3875)\n• [Agent] build(deps): bump iCube submodule to latest develop (#3873)\n• chore(changelog): absorb 1 pending fragment(s) (#3871)\n• [Agent] fix(sentry): disable app-hang tracking for simulator, debug, and test builds (#3872)\n• docs: push PR fixes before local builds finish\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 787289573,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.4.0",
           "buildVersion": "11348",
           "marketingVersion": "3.4.0-alpha.20261128.a2623d7",
           "date": "2026-11-28",
@@ -205346,8 +205462,8 @@
         ]
       },
       "version": "3.4.0",
-      "versionDate": "2026-11-28",
-      "size": 787498221,
+      "versionDate": "2026-11-30",
+      "size": 787289573,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     {
