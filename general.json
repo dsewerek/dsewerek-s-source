@@ -21950,17 +21950,25 @@
       "type": 1,
       "bundleID": "com.jakemor.firness-ai",
       "bundleIdentifier": "com.jakemor.firness-ai",
-      "version": "26.0",
-      "versionDate": "2026-11-29",
+      "version": "26.1",
+      "versionDate": "2026-12-02",
       "fullDate": "20260805024724",
-      "size": 107918687,
+      "size": 107938770,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-08-2026/FitnessAI_21.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/FitnessAI_26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/FitnessAI_26.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.jakemor.firness-ai.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.jakemor.firness-ai.png",
       "versions": [
+        {
+          "version": "26.1",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/FitnessAI_26.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 107938770,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "26.1"
+        },
         {
           "version": "26.0",
           "date": "2026-11-29",
@@ -82616,17 +82624,25 @@
       "type": 1,
       "bundleID": "com.glority.everlens",
       "bundleIdentifier": "com.glority.everlens",
-      "version": "2.26.6",
-      "versionDate": "2026-11-24",
+      "version": "2.27.0",
+      "versionDate": "2026-12-02",
       "fullDate": "20260615080340",
-      "size": 126980849,
+      "size": 127032445,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-06-2026/MobileScanner_2.25.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/MobileScanner_2.26.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/MobileScanner_2.27.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.glority.everlens.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.glority.everlens.png",
       "versions": [
+        {
+          "version": "2.27.0",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/MobileScanner_2.27.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 127032445,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "2.27.0"
+        },
         {
           "version": "2.26.6",
           "date": "2026-11-24",
@@ -94374,17 +94390,25 @@
       "type": 1,
       "bundleID": "pinterest",
       "bundleIdentifier": "pinterest",
-      "version": "14.45",
-      "versionDate": "2026-11-22",
+      "version": "14.46",
+      "versionDate": "2026-12-02",
       "fullDate": "20260530025321",
-      "size": 167150251,
+      "size": 188656976,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-05-2026/Pinterest_14.20_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/51/app_51_nabzclan_sidelix.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/Pinterest_14.46_Premium_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/pinterest.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/pinterest.png",
       "versions": [
+        {
+          "version": "14.46",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/Pinterest_14.46_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 188656976,
+          "localizedDescription": "Injected with Premium",
+          "buildVersion": "14.46"
+        },
         {
           "version": "14.45",
           "buildVersion": "3",
@@ -104092,17 +104116,25 @@
       "type": 1,
       "bundleID": "com.apalonapps.clrbook",
       "bundleIdentifier": "com.apalonapps.clrbook",
-      "version": "1.5.8",
-      "versionDate": "2026-09-22",
+      "version": "1.5.9",
+      "versionDate": "2026-12-02",
       "fullDate": "20260509033440",
-      "size": 180100483,
+      "size": 182062347,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-05-2026/ColoringBookforMe_4.50.29_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2026/ColoringBook_1.5.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/ColoringBook_1.5.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png",
       "versions": [
+        {
+          "version": "1.5.9",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/ColoringBook_1.5.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 182062347,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "1.5.9"
+        },
         {
           "version": "1.5.8",
           "date": "2026-09-22",
@@ -202138,6 +202170,17 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1067",
+          "date": "2026-12-03T05:34:11.538Z",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1067.ipa",
+          "size": 145906594,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1007",
           "date": "2026-12-01T23:51:22.113Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
@@ -203197,9 +203240,9 @@
         }
       ],
       "version": "1.0.0",
-      "versionDate": "2026-12-01",
-      "size": 145857549,
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1007.ipa"
+      "versionDate": "2026-12-03",
+      "size": 145906594,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1067.ipa"
     },
     {
       "name": "Dreams (Hacked)",
@@ -205937,6 +205980,16 @@
       "versions": [
         {
           "version": "3.4.0",
+          "buildVersion": "11459",
+          "marketingVersion": "3.4.0-alpha.20261203.02ae3f7",
+          "date": "2026-12-03",
+          "localizedDescription": "Alpha build 02ae3f7 · 2026-12-03\n\nChanges in this build:\n• Pin SkinKit 0.15.0 for Provenance and the skin testers (#3947)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 790775596,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.4.0",
           "buildVersion": "11452",
           "marketingVersion": "3.4.0-alpha.20261202.143acb5",
           "date": "2026-12-02",
@@ -206130,8 +206183,8 @@
         ]
       },
       "version": "3.4.0",
-      "versionDate": "2026-12-02",
-      "size": 788307851,
+      "versionDate": "2026-12-03",
+      "size": 790775596,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     {
@@ -206993,6 +207046,32 @@
           "size": 219155843,
           "localizedDescription": "Injected with Premium",
           "buildVersion": "26.22"
+        }
+      ]
+    },
+    {
+      "name": "UHF",
+      "type": 1,
+      "bundleID": "com.nakiostudio.uhf.ios",
+      "bundleIdentifier": "com.nakiostudio.uhf.ios",
+      "version": "2.11.0",
+      "versionDate": "2026-12-03",
+      "fullDate": "20261203062420",
+      "size": 86144997,
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-12-2026/UHF_2.11.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-12-2026/UHF_2.11.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "developerName": "",
+      "localizedDescription": "Injected with Premium",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.nakiostudio.uhf.ios.png",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.nakiostudio.uhf.ios.png",
+      "versions": [
+        {
+          "version": "2.11.0",
+          "date": "2026-12-03",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-12-2026/UHF_2.11.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 86144997,
+          "localizedDescription": "Injected with Premium",
+          "buildVersion": "2.11.0"
         }
       ]
     }
