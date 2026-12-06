@@ -7684,17 +7684,25 @@
       "type": 1,
       "bundleID": "com.joytunes.Draw",
       "bundleIdentifier": "com.joytunes.Draw",
-      "version": "1.27.0",
-      "versionDate": "2026-12-04",
+      "version": "1.28.0",
+      "versionDate": "2026-12-06",
       "fullDate": "20260806165728",
-      "size": 59603711,
+      "size": 60936247,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-08-2026/SimplyDraw_1.7.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/SimplyDraw_1.27.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/SimplyDraw_1.28.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
       "versions": [
+        {
+          "version": "1.28.0",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/SimplyDraw_1.28.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 60936247,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "1.28.0"
+        },
         {
           "version": "1.27.0",
           "date": "2026-12-04",
@@ -19686,17 +19694,25 @@
       "type": 1,
       "bundleID": "com.zerone.hidesktop",
       "bundleIdentifier": "com.zerone.hidesktop",
-      "version": "5.1.35",
-      "versionDate": "2026-11-19",
+      "version": "5.1.40",
+      "versionDate": "2026-12-06",
       "fullDate": "20260805073924",
-      "size": 356370347,
+      "size": 367072211,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-08-2026/HiWidget_5.0.07_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-11-2026/iScreen_5.1.35_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/iScreen_5.1.40_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.zerone.hidesktop.png",
       "versions": [
+        {
+          "version": "5.1.40",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/iScreen_5.1.40_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 367072211,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "5.1.40"
+        },
         {
           "version": "5.1.35",
           "date": "2026-11-19",
@@ -21724,17 +21740,25 @@
       "type": 1,
       "bundleID": "com.neo.NeoMan",
       "bundleIdentifier": "com.neo.NeoMan",
-      "version": "9.0.0",
-      "versionDate": "2026-11-06",
+      "version": "9.0.1",
+      "versionDate": "2026-12-06",
       "fullDate": "20260805042250",
-      "size": 27519825,
+      "size": 34926252,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-08-2026/NeoServer_8.3.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-11-2026/NeoServer_9.0.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/NeoServer_9.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.neo.NeoMan.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.neo.NeoMan.png",
       "versions": [
+        {
+          "version": "9.0.1",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/NeoServer_9.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 34926252,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "9.0.1"
+        },
         {
           "version": "9.0.0",
           "date": "2026-11-06",
@@ -35029,17 +35053,25 @@
       "type": 1,
       "bundleID": "com.lightricks.Facetune2",
       "bundleIdentifier": "com.lightricks.Facetune2",
-      "version": "26.40",
-      "versionDate": "2026-12-04",
+      "version": "26.41",
+      "versionDate": "2026-12-06",
       "fullDate": "20260802165530",
-      "size": 424598978,
+      "size": 427192869,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-08-2026/Facetune_26.23_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Facetune_26.40_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Facetune_26.41_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lightricks.Facetune2.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lightricks.Facetune2.png",
       "versions": [
+        {
+          "version": "26.41",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Facetune_26.41_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 427192869,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "26.41"
+        },
         {
           "version": "26.40",
           "date": "2026-12-04",
@@ -43154,17 +43186,25 @@
       "type": 1,
       "bundleID": "com.tranzmate.tranzmate1",
       "bundleIdentifier": "com.tranzmate.tranzmate1",
-      "version": "5.206.0",
-      "versionDate": "2026-11-29",
+      "version": "5.206.1",
+      "versionDate": "2026-12-06",
       "fullDate": "20260729122034",
-      "size": 152113359,
+      "size": 125479094,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-07-2026/Moovit_5.197.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Moovit_5.206.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Moovit_5.206.1_Premium_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tranzmate.tranzmate1.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tranzmate.tranzmate1.png",
       "versions": [
+        {
+          "version": "5.206.1",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Moovit_5.206.1_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 125479094,
+          "localizedDescription": "Injected with Premium",
+          "buildVersion": "5.206.1"
+        },
         {
           "version": "5.206.0",
           "date": "2026-11-29",
@@ -61742,17 +61782,25 @@
       "type": 1,
       "bundleID": "com.grey.swiftcamera",
       "bundleIdentifier": "com.grey.swiftcamera",
-      "version": "2.5.62",
-      "versionDate": "2026-11-16",
+      "version": "2.5.63",
+      "versionDate": "2026-12-06",
       "fullDate": "20260722120857",
-      "size": 117519931,
+      "size": 118510731,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-07-2026/NoFusion_2.5.56_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-11-2026/NoFusion_2.5.62_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/NoFusion_2.5.63_Pro_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grey.swiftcamera.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grey.swiftcamera.png",
       "versions": [
+        {
+          "version": "2.5.63",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/NoFusion_2.5.63_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 118510731,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "2.5.63"
+        },
         {
           "version": "2.5.62",
           "date": "2026-11-16",
@@ -64111,6 +64159,14 @@
           "size": 123897230,
           "localizedDescription": "Injected with Premium",
           "buildVersion": "5.5.7"
+        },
+        {
+          "version": "5.5.8",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/BoxBox_5.5.8_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 123897273,
+          "localizedDescription": "Injected with Premium",
+          "buildVersion": "5.5.8"
         },
         {
           "version": "5.5.6",
@@ -78053,17 +78109,25 @@
       "type": 1,
       "bundleID": "com.moodtools.thoughtdiary",
       "bundleIdentifier": "com.moodtools.thoughtdiary",
-      "version": "5.5.28",
-      "versionDate": "2026-10-21",
+      "version": "5.5.29",
+      "versionDate": "2026-12-06",
       "fullDate": "20260701013030",
-      "size": 177689003,
+      "size": 173585816,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-07-2026/Clarity_5.5.23_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Clarity_5.5.28_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Clarity_5.5.29_Pro_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moodtools.thoughtdiary.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.moodtools.thoughtdiary.png",
       "versions": [
+        {
+          "version": "5.5.29",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Clarity_5.5.29_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 173585816,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "5.5.29"
+        },
         {
           "version": "5.5.28",
           "date": "2026-10-21",
@@ -79369,6 +79433,14 @@
           "size": 232721505,
           "localizedDescription": "Injected with Pro",
           "buildVersion": "2.4.0"
+        },
+        {
+          "version": "2.5.0",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.5.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 237656422,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "2.5.0"
         },
         {
           "version": "2.3.0",
@@ -202876,6 +202948,17 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1125",
+          "date": "2026-12-06T17:24:14.490Z",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1125.ipa",
+          "size": 146180532,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1095",
           "date": "2026-12-03T17:02:40.975Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
@@ -203957,9 +204040,9 @@
         }
       ],
       "version": "1.0.0",
-      "versionDate": "2026-12-03",
-      "size": 146145880,
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1095.ipa"
+      "versionDate": "2026-12-06",
+      "size": 146180532,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1125.ipa"
     },
     {
       "name": "Dreams (Hacked)",
@@ -206725,6 +206808,16 @@
           "localizedDescription": "Alpha build 4b986f9 · 2026-12-06\n\nChanges in this build:\n• update dolphin\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "size": 790168543,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.4.0",
+          "buildVersion": "11514",
+          "marketingVersion": "3.4.0-alpha.20261206.70554d9",
+          "date": "2026-12-06",
+          "localizedDescription": "Alpha build 70554d9 · 2026-12-06\n\nChanges in this build:\n• improve claude rules\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 790188480,
           "minOSVersion": "17.0"
         },
         {
