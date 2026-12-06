@@ -38333,17 +38333,25 @@
       "type": 1,
       "bundleID": "com.ADPTVLTD.push",
       "bundleIdentifier": "com.ADPTVLTD.push",
-      "version": "4.3.3",
-      "versionDate": "2026-12-04",
+      "version": "4.3.4",
+      "versionDate": "2026-12-06",
       "fullDate": "20260731184804",
-      "size": 87859627,
+      "size": 88173126,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-07-2026/PUSH_3.13.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/PUSH_4.3.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/PUSH_4.3.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
       "versions": [
+        {
+          "version": "4.3.4",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/PUSH_4.3.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 88173126,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "4.3.4"
+        },
         {
           "version": "4.3.3",
           "date": "2026-12-04",
@@ -64085,17 +64093,25 @@
       "type": 1,
       "bundleID": "club.boxbox.widgets-ios",
       "bundleIdentifier": "club.boxbox.widgets-ios",
-      "version": "5.5.6",
-      "versionDate": "2026-11-07",
+      "version": "5.5.7",
+      "versionDate": "2026-12-06",
       "fullDate": "20260719162443",
-      "size": 123990013,
+      "size": 123897230,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-07-2026/BoxBox_5.4.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-11-2026/BoxBox_5.5.6_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/BoxBox_5.5.7_Premium_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/club.boxbox.widgets-ios.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/club.boxbox.widgets-ios.png",
       "versions": [
+        {
+          "version": "5.5.7",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/BoxBox_5.5.7_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 123897230,
+          "localizedDescription": "Injected with Premium",
+          "buildVersion": "5.5.7"
+        },
         {
           "version": "5.5.6",
           "date": "2026-11-07",
@@ -80574,17 +80590,25 @@
       "type": 1,
       "bundleID": "com.apalonapps.wallpaperspys",
       "bundleIdentifier": "com.apalonapps.wallpaperspys",
-      "version": "2.8.4",
-      "versionDate": "2026-11-26",
+      "version": "2.8.5",
+      "versionDate": "2026-12-06",
       "fullDate": "20260624062135",
-      "size": 47648406,
+      "size": 48054344,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-06-2026/Wallpapers_2.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/Wallpapers_2.8.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Wallpapers_2.8.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wallpaperspys.png",
       "versions": [
+        {
+          "version": "2.8.5",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Wallpapers_2.8.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 48054344,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "2.8.5"
+        },
         {
           "version": "2.8.4",
           "date": "2026-11-26",
@@ -206695,6 +206719,16 @@
       "versions": [
         {
           "version": "3.4.0",
+          "buildVersion": "11513",
+          "marketingVersion": "3.4.0-alpha.20261206.4b986f9",
+          "date": "2026-12-06",
+          "localizedDescription": "Alpha build 4b986f9 · 2026-12-06\n\nChanges in this build:\n• update dolphin\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 790168543,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.4.0",
           "buildVersion": "11459",
           "marketingVersion": "3.4.0-alpha.20261203.02ae3f7",
           "date": "2026-12-03",
@@ -206908,8 +206942,8 @@
         ]
       },
       "version": "3.4.0",
-      "versionDate": "2026-12-03",
-      "size": 790775596,
+      "versionDate": "2026-12-06",
+      "size": 790168543,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     {
