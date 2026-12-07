@@ -25216,17 +25216,49 @@
       "type": 1,
       "bundleID": "com.intsig.CamScannerLite",
       "bundleIdentifier": "com.intsig.CamScannerLite",
-      "version": "7.30.6",
-      "versionDate": "2026-11-30",
+      "version": "7.31.0",
+      "versionDate": "2026-12-07",
       "fullDate": "20260804125236",
-      "size": 220274886,
+      "size": 223289651,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-08-2026/_7.23.0_VIP_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/_7.30.6_VIP_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/_7.31.0_VIP_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with VIP",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.intsig.CamScannerLite.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.intsig.CamScannerLite.png",
       "versions": [
+        {
+          "version": "7.31.0",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/_7.31.0_VIP_%40thisismanpreets_apptesters.org.ipa",
+          "size": 223289651,
+          "localizedDescription": "Injected with VIP",
+          "buildVersion": "7.31.0"
+        },
+        {
+          "version": "23.2",
+          "date": "2026-12-05",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/_23.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 259691367,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "23.2"
+        },
+        {
+          "version": "4.4.3",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/_4.4.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 229712015,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "4.4.3"
+        },
+        {
+          "version": "23.1",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/_23.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 259687898,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "23.1"
+        },
         {
           "version": "7.30.6",
           "date": "2026-11-30",
@@ -44450,17 +44482,25 @@
       "type": 1,
       "bundleID": "com.mangacrush.ios",
       "bundleIdentifier": "com.mangacrush.ios",
-      "version": "5.4",
-      "versionDate": "2026-11-13",
+      "version": "5.5",
+      "versionDate": "2026-12-07",
       "fullDate": "20260729071404",
-      "size": 135385205,
+      "size": 135940408,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-07-2026/Tachimanga_4.20_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-11-2026/Tachimanga_5.4_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Tachimanga_5.5_Premium_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mangacrush.ios.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mangacrush.ios.png",
       "versions": [
+        {
+          "version": "5.5",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Tachimanga_5.5_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 135940408,
+          "localizedDescription": "Injected with Premium",
+          "buildVersion": "5.5"
+        },
         {
           "version": "5.4",
           "date": "2026-11-13",
@@ -117194,17 +117234,25 @@
       "type": 1,
       "bundleID": "at.stefanstangl.CuteWeather",
       "bundleIdentifier": "at.stefanstangl.CuteWeather",
-      "version": "6.0",
-      "versionDate": "2026-12-05",
+      "version": "6.0.1",
+      "versionDate": "2026-12-07",
       "fullDate": "20260318023700",
-      "size": 785613211,
+      "size": 785621431,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-03-2026/CuteWeather_5.2.31_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/CuteWeather_6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/CuteWeather_6.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
       "versions": [
+        {
+          "version": "6.0.1",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/CuteWeather_6.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 785621431,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "6.0.1"
+        },
         {
           "version": "6.0",
           "date": "2026-12-05",
@@ -202948,6 +202996,17 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1127",
+          "date": "2026-12-07T00:04:19.776Z",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1127.ipa",
+          "size": 146180547,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1125",
           "date": "2026-12-06T17:24:14.490Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
@@ -204040,9 +204099,9 @@
         }
       ],
       "version": "1.0.0",
-      "versionDate": "2026-12-06",
-      "size": 146180532,
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1125.ipa"
+      "versionDate": "2026-12-07",
+      "size": 146180547,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1127.ipa"
     },
     {
       "name": "Dreams (Hacked)",
@@ -204523,6 +204582,17 @@
         "https://ifly-emu.com/screenshots/iphone/import.jpg"
       ],
       "versions": [
+        {
+          "version": "1.0.0+1796546314",
+          "buildVersion": "1796546314",
+          "date": "2026-12-06",
+          "localizedDescription": "iFly 1.0.0 (build 1796546314) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796546314/iFly-1.0.0-1796546314.ipa",
+          "size": 111294545,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
         {
           "version": "1.0.0+1796278651",
           "buildVersion": "1796278651",
@@ -206042,10 +206112,10 @@
           "isBeta": true
         }
       ],
-      "version": "1.0.0+1796278651",
-      "versionDate": "2026-12-03",
-      "size": 111207378,
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796278651/iFly-1.0.0-1796278651.ipa"
+      "version": "1.0.0+1796546314",
+      "versionDate": "2026-12-06",
+      "size": 111294545,
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796546314/iFly-1.0.0-1796546314.ipa"
     },
     {
       "name": "SceneBox",
@@ -206802,6 +206872,16 @@
       "versions": [
         {
           "version": "3.4.0",
+          "buildVersion": "11529",
+          "marketingVersion": "3.4.0-alpha.20261207.ff63178",
+          "date": "2026-12-07",
+          "localizedDescription": "Alpha build ff63178 · 2026-12-07\n\nChanges in this build:\n• [Agent] build(deps): update shared packages (#3966)\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 790194445,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.4.0",
           "buildVersion": "11513",
           "marketingVersion": "3.4.0-alpha.20261206.4b986f9",
           "date": "2026-12-06",
@@ -207035,8 +207115,8 @@
         ]
       },
       "version": "3.4.0",
-      "versionDate": "2026-12-06",
-      "size": 790168543,
+      "versionDate": "2026-12-07",
+      "size": 790194445,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     {
