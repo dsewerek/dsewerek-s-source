@@ -3713,17 +3713,25 @@
       "type": 1,
       "bundleID": "com.hevyapp.hevy",
       "bundleIdentifier": "com.hevyapp.hevy",
-      "version": "3.4.0",
-      "versionDate": "2026-12-05",
+      "version": "3.4.1",
+      "versionDate": "2026-12-08",
       "fullDate": "20260807014536",
-      "size": 152797134,
+      "size": 152807351,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-08-2026/Hevy_3.1.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Hevy_3.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Hevy_3.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hevyapp.hevy.png",
       "versions": [
+        {
+          "version": "3.4.1",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Hevy_3.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 152807351,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "3.4.1"
+        },
         {
           "version": "3.4.0",
           "date": "2026-12-05",
@@ -24668,17 +24676,25 @@
       "type": 1,
       "bundleID": "com.readdle.CalendarsLite",
       "bundleIdentifier": "com.readdle.CalendarsLite",
-      "version": "5.41.5",
-      "versionDate": "2026-12-01",
+      "version": "5.41.6",
+      "versionDate": "2026-12-08",
       "fullDate": "20260804191908",
-      "size": 331744593,
+      "size": 333042642,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-08-2026/Calendars_5.37.34_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Calendars_5.41.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Calendars_5.41.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.CalendarsLite.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.CalendarsLite.png",
       "versions": [
+        {
+          "version": "5.41.6",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Calendars_5.41.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 333042642,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "5.41.6"
+        },
         {
           "version": "5.41.5",
           "date": "2026-12-01",
@@ -24982,17 +24998,25 @@
       "type": 1,
       "bundleID": "com.lightricks.Enlight-Video",
       "bundleIdentifier": "com.lightricks.Enlight-Video",
-      "version": "2.89",
-      "versionDate": "2026-11-18",
+      "version": "2.90",
+      "versionDate": "2026-12-08",
       "fullDate": "20260804141258",
-      "size": 402486299,
+      "size": 413641058,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-08-2026/Videoleap_2.85_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2026/Videoleap_2.89_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Videoleap_2.90_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lightricks.Enlight-Video.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lightricks.Enlight-Video.png",
       "versions": [
+        {
+          "version": "2.90",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Videoleap_2.90_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 413641058,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "2.90"
+        },
         {
           "version": "2.89",
           "date": "2026-11-18",
@@ -28006,17 +28030,25 @@
       "type": 1,
       "bundleID": "com.frameoneapps.Crsel",
       "bundleIdentifier": "com.frameoneapps.Crsel",
-      "version": "1.6.8",
-      "versionDate": "2026-11-24",
+      "version": "1.6.9",
+      "versionDate": "2026-12-08",
       "fullDate": "20260804012510",
-      "size": 116749802,
+      "size": 125903404,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-08-2026/Crsel_1.4.5_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/Crsel_1.6.8_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Crsel_1.6.9_Pro_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frameoneapps.Crsel.png",
       "versions": [
+        {
+          "version": "1.6.9",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Crsel_1.6.9_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 125903404,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "1.6.9"
+        },
         {
           "version": "1.6.8",
           "date": "2026-11-24",
@@ -40742,17 +40774,25 @@
       "type": 1,
       "bundleID": "com.skylum.luminaripad",
       "bundleIdentifier": "com.skylum.luminaripad",
-      "version": "4.7",
-      "versionDate": "2026-12-04",
+      "version": "4.7.1",
+      "versionDate": "2026-12-08",
       "fullDate": "20260730043425",
-      "size": 408279348,
+      "size": 416542254,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-07-2026/Luminar_4.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Luminar_4.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Luminar_4.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.skylum.luminaripad.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.skylum.luminaripad.png",
       "versions": [
+        {
+          "version": "4.7.1",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Luminar_4.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 416542254,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "4.7.1"
+        },
         {
           "version": "4.7",
           "date": "2026-12-04",
@@ -41466,17 +41506,25 @@
       "type": 1,
       "bundleID": "com.alohabrowser.alohabrowser",
       "bundleIdentifier": "com.alohabrowser.alohabrowser",
-      "version": "8.14.0",
-      "versionDate": "2026-11-23",
+      "version": "8.14.1",
+      "versionDate": "2026-12-08",
       "fullDate": "20260729203713",
-      "size": 167735351,
+      "size": 170213163,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-07-2026/Aloha_8.8.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-11-2026/Aloha_8.14.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Aloha_8.14.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.alohabrowser.alohabrowser.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.alohabrowser.alohabrowser.png",
       "versions": [
+        {
+          "version": "8.14.1",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Aloha_8.14.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 170213163,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "8.14.1"
+        },
         {
           "version": "8.14.0",
           "date": "2026-11-23",
@@ -50009,17 +50057,25 @@
       "type": 1,
       "bundleID": "com.endel.endel",
       "bundleIdentifier": "com.endel.endel",
-      "version": "4.49.343",
-      "versionDate": "2026-12-04",
+      "version": "4.49.359",
+      "versionDate": "2026-12-08",
       "fullDate": "20260727185757",
-      "size": 182875887,
+      "size": 186227911,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-07-2026/Endel_4.49.205_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Endel_4.49.343_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Endel_4.49.359_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
       "versions": [
+        {
+          "version": "4.49.359",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Endel_4.49.359_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 186227911,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "4.49.359"
+        },
         {
           "version": "4.49.343",
           "date": "2026-12-04",
@@ -64633,17 +64689,25 @@
       "type": 1,
       "bundleID": "com.ahmetserdarkaradeniz.Phocus",
       "bundleIdentifier": "com.ahmetserdarkaradeniz.Phocus",
-      "version": "3.6.2",
-      "versionDate": "2026-11-25",
+      "version": "3.6.3",
+      "versionDate": "2026-12-08",
       "fullDate": "20260718122442",
-      "size": 250332323,
+      "size": 252492519,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-07-2026/Phocus_3.4.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-11-2026/Phocus_3.6.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Phocus_3.6.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ahmetserdarkaradeniz.Phocus.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ahmetserdarkaradeniz.Phocus.png",
       "versions": [
+        {
+          "version": "3.6.3",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Phocus_3.6.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 252492519,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "3.6.3"
+        },
         {
           "version": "3.6.2",
           "date": "2026-11-25",
@@ -74308,17 +74372,25 @@
       "type": 1,
       "bundleID": "com.mwm.stems",
       "bundleIdentifier": "com.mwm.stems",
-      "version": "6.00.07",
-      "versionDate": "2026-12-04",
+      "version": "6.00.09",
+      "versionDate": "2026-12-08",
       "fullDate": "20260706031539",
-      "size": 316177221,
+      "size": 316111310,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-07-2026/Stemz_5.04.01_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Stemz_6.00.07_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Stemz_6.00.09_Pro_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.stems.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.stems.png",
       "versions": [
+        {
+          "version": "6.00.09",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Stemz_6.00.09_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 316111310,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "6.00.09"
+        },
         {
           "version": "6.00.07",
           "date": "2026-12-04",
@@ -76324,17 +76396,25 @@
       "type": 1,
       "bundleID": "videoeditor.app",
       "bundleIdentifier": "videoeditor.app",
-      "version": "3.22.0",
-      "versionDate": "2026-11-24",
+      "version": "3.22.1",
+      "versionDate": "2026-12-08",
       "fullDate": "20260701133653",
-      "size": 148938717,
+      "size": 149060334,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-07-2026/VideoStudio_3.21.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/VideoStudio_3.22.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/VideoStudio_3.22.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/videoeditor.app.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/videoeditor.app.png",
       "versions": [
+        {
+          "version": "3.22.1",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/VideoStudio_3.22.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 149060334,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "3.22.1"
+        },
         {
           "version": "3.22.0",
           "date": "2026-11-24",
@@ -105063,17 +105143,25 @@
       "type": 1,
       "bundleID": "com.apalonapps.clrbook",
       "bundleIdentifier": "com.apalonapps.clrbook",
-      "version": "1.5.9",
-      "versionDate": "2026-12-02",
+      "version": "1.5.10",
+      "versionDate": "2026-12-08",
       "fullDate": "20260509033440",
-      "size": 182062347,
+      "size": 182108802,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-05-2026/ColoringBookforMe_4.50.29_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-12-2026/ColoringBook_1.5.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/ColoringBook_1.5.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png",
       "versions": [
+        {
+          "version": "1.5.10",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/ColoringBook_1.5.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 182108802,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "1.5.10"
+        },
         {
           "version": "1.5.9",
           "date": "2026-12-02",
@@ -107527,17 +107615,25 @@
       "type": 1,
       "bundleID": "com.consumedbycode.slopes",
       "bundleIdentifier": "com.consumedbycode.slopes",
-      "version": "2026.21",
-      "versionDate": "2026-12-05",
+      "version": "2026.22",
+      "versionDate": "2026-12-08",
       "fullDate": "20260505173009",
-      "size": 106482679,
+      "size": 106688434,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-05-2026/Slopes_2026.13_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Slopes_2026.21_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Slopes_2026.22_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
       "versions": [
+        {
+          "version": "2026.22",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Slopes_2026.22_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 106688434,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "2026.22"
+        },
         {
           "version": "2026.21",
           "date": "2026-12-05",
@@ -148393,6 +148489,15 @@
       ],
       "versions": [
         {
+          "version": "32.4",
+          "date": "2026-12-07",
+          "localizedDescription": "• Twitch updated to v32.4",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.4.+.TwitchAdBlock.v0.1.31.ipa",
+          "size": 199109112,
+          "sha256": "80a432604ebacbb7fc82e18ff9dbcdc8abe02ab191ae00de79985afefae1e4e8",
+          "buildVersion": "32.4"
+        },
+        {
           "version": "32.3",
           "date": "2026-12-06",
           "localizedDescription": "• Twitch updated to v32.3\n• TwitchAdBlock updated to v0.1.31",
@@ -149095,10 +149200,10 @@
         }
       ],
       "appID": "tv.twitch",
-      "version": "32.3",
-      "versionDate": "2026-12-06",
-      "size": 197618451,
-      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.3.+.TwitchAdBlock.v0.1.31.ipa"
+      "version": "32.4",
+      "versionDate": "2026-12-07",
+      "size": 199109112,
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.4.+.TwitchAdBlock.v0.1.31.ipa"
     },
     {
       "name": "EhPanda",
@@ -170624,11 +170729,27 @@
       "name": "رشاقة",
       "bundleIdentifier": "com.madarsoft.fitness",
       "localizedDescription": "from @blatants |\n----------------\n📱 Rashaqa Home Workout & Diet\n\n🆔 Bundle ID: com.madarsoft.fitness\n⬆️ Updated to: 16.3\n🔧 Minimum iOS: 13.0\n✅ Patched\n💎 Modifier: Pro Unlocked\n🔄 Tweaked by @blatants\n\n📝 Note:\n>Ignore the \"Premium\" button all features should work.\n\nKo-Fi ☕️ | Crypto 👾 | IPAs 📥",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/_23.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/_23.3_Pro_%40thisismanpreets_apptesters.org.ipa",
       "iconURL": "https://mypleasure.zxcvbn.fyi/6028b4cc-a40e-468d-9d10-51facaba30b6/icon.jpg",
-      "version": "23.2",
-      "size": 259691367,
+      "version": "23.3",
+      "size": 259349724,
       "versions": [
+        {
+          "version": "23.3",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/_23.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 259349724,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "23.3"
+        },
+        {
+          "version": "7.31.0",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/_7.31.0_VIP_%40thisismanpreets_apptesters.org.ipa",
+          "size": 223289651,
+          "localizedDescription": "Injected with VIP",
+          "buildVersion": "7.31.0"
+        },
         {
           "version": "23.2",
           "date": "2026-12-05",
@@ -172214,7 +172335,7 @@
           "date": "2000-01-01"
         }
       ],
-      "versionDate": "2026-12-05"
+      "versionDate": "2026-12-08"
     },
     {
       "name": "Teleprompter",
@@ -180050,6 +180171,14 @@
       "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.EduAlexxis.MusicManager.png",
       "versions": [
         {
+          "version": "3.0",
+          "date": "2026-12-07T05:28:22Z",
+          "localizedDescription": "ByeTunes v3.0 – Pair This iPhone, Mobile Data Mode, iPhone Duo Support & In-App Updates\nHi guys, here is the 3.0 update for ByeTunes. This is a big one. On iOS 27 you can now pair the phone with itself, so you do not need a computer anymore. You can also connect on mobile data without Wi-Fi, the whole app got redesigned for the iPhone Duo, and updates can now be downloaded inside the app. There are also fixes for the Recently Added order and for Clean & Repair deleting Apple Music songs, plus a faster download server.\nPair This iPhone\nOn iOS 27 and later, ByeTunes can now pair your iPhone with itself. No computer and no pairing file needed.\nTap Pair This iPhone and follow the steps. In Settings > Privacy & Security > Developer Mode, tap Pair with ByeTunes. When you leave the app, a Picture in Picture window shows that ByeTunes is waiting, and when iOS generates the PIN it shows up in that same window, so you can type it in without going back and forth.\nOnce it is paired, Settings shows iPhone Paired.\nPairing Method\nThere is a new Pairing Method screen in Settings. It lets you choose between Pair This iPhone and Pairing File, with a short explanation of each. Switching replaces your saved pairing and reconnects.\nIf you use a pairing file, its card has a Replace button, so you can import a new file whenever you need to. This replaces the old Pairing File row in Settings.\nOn iOS versions before 27, Pair This iPhone is hidden and the Pairing File is the only option.\nMobile Data Mode (Beta)\nWhen your phone is on mobile data without Wi-Fi, ByeTunes now guides you through Airplane Mode. It connects while Airplane Mode is on, keeps the connection when you turn it off, and uses it for injection, the library tools, the on-device library and backups. When the network comes back, it checks that the connection is still good.\nIt works with both pairing methods, and pairing with Pair This iPhone also works in Airplane Mode.\n\nA how-to screen in Settings explains every step.\nAfter you acknowledge it once, the popups are replaced by a small banner.\nThe connection status says Waiting... while it waits for Wi-Fi or Airplane Mode, instead of showing a failure.\nClosing the Airplane Mode popup no longer counts as declining it, so it can show up again.\n\nOnboarding\nThe onboarding was redesigned. You pick Pair This iPhone (iOS 27 and later) or I have an RP Pairing file, then press Continue, and each path has short steps. Mobile Data Mode works from here too, so a new install can get connected without Wi-Fi.\nThere is also an Add the file manually option for the pairing file. ByeTunes creates a Pairing File folder the first time you open it, and the screen shows you where to save the file and what it has to be named. Save it from the Files app, come back, and ByeTunes picks it up on its own.\niPhone Duo\nByeTunes now has proper support for the iPhone Duo and for wide screens in general.\n\nThe Music tab uses two panes on wide screens.\nThe Download tab shows two columns of results, and the queue opens as a side panel.\nSettings becomes a list with the detail next to it.\nLandscape and comfortable edge spacing are supported, and all tabs keep a top margin on the outer screen.\nPicture in Picture now starts by itself on the inner screen. It already worked on the outer screen, but it never started on the inner one until this update.\n\nDownloads\n\nYou can now download 3 songs at a time, for MP3 and for FLAC. It used to be 2 for MP3 and 1 for FLAC.\nThe short wait between song starts was removed, so downloads begin right away.\nAlbums with several discs now keep every disc, with the disc number, the disc total and the track count of each disc.\nDeezer albums load every track, not just the first 25.\nSongs that are already in the injection queue are skipped.\nClear All now asks for confirmation.\nFinished downloads always reach your song list, even if you were on another tab or the app was in the background.\nLock screen artwork is sharper: 3000px from Apple Music and iTunes and 1900px from Deezer, falling back to the smaller size when the bigger one is not available.\n\nAdd Songs now uses the same file picker as the pairing file. Any file can be selected, you can still select several at once, and files ByeTunes cannot use are skipped.\nIn-App Updates\nThe update card now has a Download Update button. It downloads the new IPA inside ByeTunes, shows the progress, and opens the share sheet so you can pick your installer. You no longer get sent to GitHub. Open Releases Instead is still there if you prefer it.\nThe Version row in Settings does the same when an update is available.\nStorage\nThere is a new ByeTunes Storage screen in Settings. It shows what the app uses and lets you delete things by category: queued songs, queue artwork, kept downloads, and backups and snapshots. Each one explains what it removes and asks before deleting.\nQueue artwork is now stored on disk instead of in memory, so a big queue uses less memory.\nFixes\n\nRecently Added order. Imported songs always stayed at the top of Recently Added because their dates were written in the wrong format. They now get the right dates, and songs imported before are corrected on the next import or repair.\nClean & Repair no longer deletes Apple Music songs. It treated every file outside the music folder as missing and removed the song, including anything Apple Music had downloaded. It now only checks songs stored in that folder, and it stops if a folder cannot be read.\nIf the library fails its integrity check because it was busy, ByeTunes now reads it again instead of giving up, and tells you it is trying again.\n\nDownload Server\nI also worked on the download server. It now allows 3 downloads at once, which the app follows. Audio processing is faster and no longer freezes other requests while a song is being prepared, each download uses less memory, and the server has memory and CPU limits so a spike cannot take it down.\nThank you\nA special thank you to @nedymax, who found why imported songs never left the top of Recently Added and why Clean & Repair was deleting Apple Music songs, and sent the fix for both (#85, fixing #84). \nThanks as always to everyone testing ByeTunes, sending logs and reporting what breaks. Hope you guys enjoy this update.",
+          "downloadURL": "https://github.com/EduAlexxis/ByeTunes/releases/download/v3.0/ByeTunes-3.0.ipa",
+          "size": 16509640,
+          "buildVersion": "3.0"
+        },
+        {
           "version": "2.7",
           "date": "2026-11-05T01:15:04Z",
           "localizedDescription": "Hi guys, here is the 2.7 update for ByeTunes. This one is mostly about playlists. You can now create real smart playlists that Music keeps up to date by itself, pin albums and artists, see your playlist folders, and set covers and descriptions for your playlists. There are also fixes for Apple Music matching, favorites and library safety.\nSmart Playlists\nNew Smart Playlist in the Playlists tab now opens an editor that works like the one in Music. You choose if songs must match all or any of your rules, add as many rules as you want, group them, and optionally limit the playlist to a number of songs. Rules can use Artist, Genre, Title, Album, Album Artist, Year, Plays and Favorite.\nThese are real smart playlists, not a fixed list of songs. When you inject a new song that fits the rules, Music adds it to the playlist on its own.\nSmart playlists that are already on your device now show up in the Playlists tab too. Open one to see its rules and the songs that match right now. Smart playlists you made with an older version can be converted with Convert to Live Smart Playlist (long-press them).\nThere is also a Smart Playlist Files row in the Playlists tab:\n\nSave a smart playlist inside ByeTunes and add it back to a device later.\nExport smart playlists to a file.\nImport smart playlists from a file.\nImport smart playlists straight from a MediaLibrary.sqlitedb.\n\nPinning\nYou can now pin albums, artists and smart playlists to Music, as well as playlists. Long-press them in the Albums, Artists and Playlists tabs, or use the Pin button inside a smart playlist. Pinned ones show a small pin.\nAll pins share the limit of six that Music has, and pinning closes the Music app first so it shows up properly.\nFolders, Covers & Descriptions\nThe Playlists tab now shows your folders and the playlists inside them, and you can move playlists in and out of folders. Folder changes close the Music app first, like pins do.\nThe playlist screen now shows the playlist cover. Tap it to:\n\nGenerate a gradient cover.\nChoose a photo.\nRemove the cover and go back to the automatic collage.\n\nYou can also generate a cover when you create a new playlist. Playlists can have a description too.\nLibrary Tools\n\nAdd Favoriting Capabilities prepares every song in your library so you can favorite it from the Music app. Use it for songs injected with an older version.\nRemove Ghost Songs deletes the unplayable duplicates that could show up in Favorite Songs.\nFix Missing Favorites was also fixed. It no longer creates those unplayable duplicates.\n\nOn-Device Library & Queue\nSongs in the On-Device Library now show LOSSLESS, HI-RES and E badges.\nSongs the Apple Music lookup could not match now show a NO MATCH tag in the queue. Tap it to open the editor and search by hand.\nApple Music Matching\nArtist names with brackets were breaking the search so nothing was found. That is fixed.\nWhen the album name from the source does not match Apple's, a song can now still match if the title, artist and length agree. Standard versions are also preferred over instrumental, karaoke, live and similar versions.\nStability, Backups & Database Safety\nLibrary uploads are now checked before they replace your library, so a damaged database or a missing batch of songs no longer gets uploaded. Snapshot folders are visible in the Files app, and the database editor can export your database.\nCancel in the Library Tools repairs now works up until the library is uploaded.\nI also updated the device connection library to idevice 0.1.68. In my tests injecting a song got noticeably faster, from about 6 seconds to about 2.5 for a single song.\nThanks as always to everyone testing ByeTunes, sending logs and reporting what breaks. Hope you guys enjoy this update.",
@@ -180138,10 +180267,10 @@
           "buildVersion": "1.0"
         }
       ],
-      "version": "2.7",
-      "versionDate": "2026-11-05",
-      "size": 13164644,
-      "downloadURL": "https://github.com/EduAlexxis/ByeTunes/releases/download/v2.7/ByeTunes.ipa"
+      "version": "3.0",
+      "versionDate": "2026-12-07",
+      "size": 16509640,
+      "downloadURL": "https://github.com/EduAlexxis/ByeTunes/releases/download/v3.0/ByeTunes-3.0.ipa"
     },
     {
       "name": "SUMEE! Lite",
@@ -203333,6 +203462,17 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1228",
+          "date": "2026-12-08T05:49:17.461Z",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1228.ipa",
+          "size": 146554554,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1195",
           "date": "2026-12-08T00:03:01.856Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
@@ -204448,8 +204588,8 @@
       ],
       "version": "1.0.0",
       "versionDate": "2026-12-08",
-      "size": 146347294,
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1195.ipa"
+      "size": 146554554,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1228.ipa"
     },
     {
       "name": "Dreams (Hacked)",
@@ -204970,6 +205110,39 @@
           "localizedDescription": "iFly 1.0.0 (build 1796616329) for iOS",
           "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796616329/iFly-1.0.0-1796616329.ipa",
           "size": 111302232,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796678731",
+          "buildVersion": "1796678731",
+          "date": "2026-12-07",
+          "localizedDescription": "iFly 1.0.0 (build 1796678731) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796678731/iFly-1.0.0-1796678731.ipa",
+          "size": 111335347,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796641541",
+          "buildVersion": "1796641541",
+          "date": "2026-12-07",
+          "localizedDescription": "iFly 1.0.0 (build 1796641541) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796641541/iFly-1.0.0-1796641541.ipa",
+          "size": 111335381,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796640729",
+          "buildVersion": "1796640729",
+          "date": "2026-12-07",
+          "localizedDescription": "iFly 1.0.0 (build 1796640729) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796640729/iFly-1.0.0-1796640729.ipa",
+          "size": 111333914,
           "minOSVersion": "17.0",
           "platform": "iOS",
           "isBeta": true
@@ -207275,6 +207448,16 @@
       "versions": [
         {
           "version": "3.4.0",
+          "buildVersion": "11573",
+          "marketingVersion": "3.4.0-alpha.20261208.42bbe8f",
+          "date": "2026-12-08",
+          "localizedDescription": "Alpha build 42bbe8f · 2026-12-08\n\nChanges in this build:\n• build(deps): emulator-content-server 0.1.10\n\nInstalls alongside the stable app. Built automatically from develop — expect rough edges.",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 793567441,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "3.4.0",
           "buildVersion": "11529",
           "marketingVersion": "3.4.0-alpha.20261207.ff63178",
           "date": "2026-12-07",
@@ -207528,8 +207711,8 @@
         ]
       },
       "version": "3.4.0",
-      "versionDate": "2026-12-07",
-      "size": 790194445,
+      "versionDate": "2026-12-08",
+      "size": 793567441,
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
     },
     {
