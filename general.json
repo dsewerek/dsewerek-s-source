@@ -58959,17 +58959,26 @@
       "type": 1,
       "bundleID": "com.facebook.Facebook",
       "bundleIdentifier": "com.facebook.Facebook",
-      "version": "589.0.0",
-      "versionDate": "2026-12-04",
+      "version": "590.0.0",
+      "versionDate": "2026-12-08",
       "fullDate": "20260722185618",
-      "size": 246320527,
+      "size": 268336634,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-07-2026/Facebook_570.0.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Facebook_589.0.0_Plus_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v590.0.0.+.iQFace.v1.2.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.facebook.Facebook.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.facebook.Facebook.png",
       "versions": [
+        {
+          "version": "590.0.0",
+          "date": "2026-12-08",
+          "localizedDescription": "• Facebook updated to v590.0.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v590.0.0.+.iQFace.v1.2.ipa",
+          "size": 268336634,
+          "sha256": "c686e9e374e02b37c6f046e20b3030f48bf11136d688c451fed928187c27589c",
+          "buildVersion": "590.0.0"
+        },
         {
           "version": "589.0.0",
           "date": "2026-12-04",
@@ -130438,17 +130447,24 @@
       "type": 1,
       "bundleID": "thewonderofyou.Feather",
       "bundleIdentifier": "thewonderofyou.Feather",
-      "version": "2.9.0",
-      "versionDate": "2026-07-05",
+      "version": "2.10.1",
+      "versionDate": "2026-12-09",
       "fullDate": "20251223130753",
       "size": 12598584,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2025/Feather_2.5.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/claration/Feather/releases/download/v2.9.0/Feather.ipa",
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/thewonderofyou.Feather.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/thewonderofyou.Feather.png",
       "versions": [
+        {
+          "version": "2.10.1",
+          "date": "2026-12-09T05:49:34Z",
+          "size": 12598584,
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "buildVersion": "2.10.1"
+        },
         {
           "version": "2.9.0",
           "date": "2026-07-05T02:11:53Z",
@@ -149619,6 +149635,15 @@
       ],
       "versions": [
         {
+          "version": "2026.49.0",
+          "date": "2026-12-08",
+          "localizedDescription": "• Reddit updated to v2026.49.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.49.0.+.RedditFilter.ipa",
+          "size": 149192595,
+          "sha256": "ea97c4e891471fe5513c0f0605444132b98c6e1944e11806057e81668159058c",
+          "buildVersion": "2026.49.0"
+        },
+        {
           "version": "2026.48.1",
           "date": "2026-12-02",
           "localizedDescription": "• Reddit updated to v2026.48.1",
@@ -149979,10 +150004,10 @@
       },
       "beta": false,
       "appID": "com.reddit.Reddit",
-      "version": "2026.48.1",
-      "versionDate": "2026-12-02",
-      "size": 148794622,
-      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.48.1.+.RedditFilter.ipa"
+      "version": "2026.49.0",
+      "versionDate": "2026-12-08",
+      "size": 149192595,
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.49.0.+.RedditFilter.ipa"
     },
     {
       "beta": false,
@@ -203608,6 +203633,17 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1240",
+          "date": "2026-12-09T16:32:02.919Z",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1240.ipa",
+          "size": 146563951,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1228",
           "date": "2026-12-08T05:49:17.461Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
@@ -204733,9 +204769,9 @@
         }
       ],
       "version": "1.0.0",
-      "versionDate": "2026-12-08",
-      "size": 146554554,
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1228.ipa"
+      "versionDate": "2026-12-09",
+      "size": 146563951,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1240.ipa"
     },
     {
       "name": "Dreams (Hacked)",
@@ -205216,6 +205252,28 @@
         "https://ifly-emu.com/screenshots/iphone/import.jpg"
       ],
       "versions": [
+        {
+          "version": "1.0.0+1796752269",
+          "buildVersion": "1796752269",
+          "date": "2026-12-08",
+          "localizedDescription": "iFly 1.0.0 (build 1796752269) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796752269/iFly-1.0.0-1796752269.ipa",
+          "size": 111349465,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0+1796705802",
+          "buildVersion": "1796705802",
+          "date": "2026-12-08",
+          "localizedDescription": "iFly 1.0.0 (build 1796705802) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796705802/iFly-1.0.0-1796705802.ipa",
+          "size": 111339236,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
         {
           "version": "1.0.0+1796632990",
           "buildVersion": "1796632990",
@@ -206834,10 +206892,10 @@
           "isBeta": true
         }
       ],
-      "version": "1.0.0+1796632990",
-      "versionDate": "2026-12-07",
-      "size": 111328605,
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796632990/iFly-1.0.0-1796632990.ipa"
+      "version": "1.0.0+1796752269",
+      "versionDate": "2026-12-08",
+      "size": 111349465,
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796752269/iFly-1.0.0-1796752269.ipa"
     },
     {
       "name": "SceneBox",
