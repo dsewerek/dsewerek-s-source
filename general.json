@@ -2133,17 +2133,25 @@
       "type": 1,
       "bundleID": "com.risesci.nyx",
       "bundleIdentifier": "com.risesci.nyx",
-      "version": "0.1.659",
-      "versionDate": "2026-12-09",
+      "version": "0.1.660",
+      "versionDate": "2026-12-10",
       "fullDate": "20260807020601",
-      "size": 136362401,
+      "size": 138539834,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-08-2026/RiseSleep_0.1.618_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/RiseSleep_0.1.659_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/RiseSleep_0.1.660_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
       "versions": [
+        {
+          "version": "0.1.660",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/RiseSleep_0.1.660_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 138539834,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "0.1.660"
+        },
         {
           "version": "0.1.659",
           "date": "2026-12-09",
@@ -5665,17 +5673,25 @@
       "type": 1,
       "bundleID": "com.campmobile.snow",
       "bundleIdentifier": "com.campmobile.snow",
-      "version": "15.5.6",
-      "versionDate": "2026-11-27",
+      "version": "15.5.10",
+      "versionDate": "2026-12-11",
       "fullDate": "20260807002951",
-      "size": 186435694,
+      "size": 186485513,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-08-2026/SNOW_15.3.5_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-11-2026/SNOW_15.5.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/SNOW_15.5.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.campmobile.snow.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.campmobile.snow.png",
       "versions": [
+        {
+          "version": "15.5.10",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/SNOW_15.5.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 186485513,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "15.5.10"
+        },
         {
           "version": "15.5.6",
           "date": "2026-11-27",
@@ -6333,17 +6349,25 @@
       "type": 1,
       "bundleID": "co.visualsupply.cam",
       "bundleIdentifier": "co.visualsupply.cam",
-      "version": "463.1.0",
-      "versionDate": "2026-12-04",
+      "version": "464.0.0",
+      "versionDate": "2026-12-11",
       "fullDate": "20260806233910",
-      "size": 158684243,
+      "size": 159186827,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-08-2026/VSCO_461.6.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/VSCO_463.1.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/VSCO_464.0.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.visualsupply.cam.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.visualsupply.cam.png",
       "versions": [
+        {
+          "version": "464.0.0",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/VSCO_464.0.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 159186827,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "464.0.0"
+        },
         {
           "version": "463.1.0",
           "date": "2026-12-04",
@@ -9299,17 +9323,25 @@
       "type": 1,
       "bundleID": "eu.gowod",
       "bundleIdentifier": "eu.gowod",
-      "version": "5.13.0",
-      "versionDate": "2026-12-07",
+      "version": "5.13.1",
+      "versionDate": "2026-12-11",
       "fullDate": "20260806125125",
-      "size": 70628246,
+      "size": 70627946,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-08-2026/GOWOD_5.11.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/GOWOD_5.13.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/GOWOD_5.13.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/eu.gowod.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/eu.gowod.png",
       "versions": [
+        {
+          "version": "5.13.1",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/GOWOD_5.13.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 70627946,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "5.13.1"
+        },
         {
           "version": "5.13.0",
           "date": "2026-12-07",
@@ -37768,17 +37800,25 @@
       "type": 1,
       "bundleID": "com.evolve.helm",
       "bundleIdentifier": "com.evolve.helm",
-      "version": "3.213.1",
-      "versionDate": "2026-12-04",
+      "version": "3.214.0",
+      "versionDate": "2026-12-10",
       "fullDate": "20260731194820",
-      "size": 134602947,
+      "size": 134747700,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-07-2026/Rest_3.197.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Rest_3.213.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Rest_3.214.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.evolve.helm.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.evolve.helm.png",
       "versions": [
+        {
+          "version": "3.214.0",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Rest_3.214.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 134747700,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "3.214.0"
+        },
         {
           "version": "3.213.1",
           "date": "2026-12-04",
@@ -49711,17 +49751,25 @@
       "type": 1,
       "bundleID": "health.sleep.sounds.tracker.alarm.calm",
       "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
-      "version": "3.6.5",
-      "versionDate": "2026-12-05",
+      "version": "3.6.6",
+      "versionDate": "2026-12-11",
       "fullDate": "20260727205325",
-      "size": 643086517,
+      "size": 643225607,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-07-2026/ShutEye_3.4.9_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/ShutEye_3.6.5_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/ShutEye_3.6.6_Premium_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
       "versions": [
+        {
+          "version": "3.6.6",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/ShutEye_3.6.6_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 643225607,
+          "localizedDescription": "Injected with Premium",
+          "buildVersion": "3.6.6"
+        },
         {
           "version": "3.6.5",
           "date": "2026-12-05",
@@ -53721,17 +53769,25 @@
       "type": 1,
       "bundleID": "ru.routes.peakvisor",
       "bundleIdentifier": "ru.routes.peakvisor",
-      "version": "5.129",
-      "versionDate": "2026-12-10",
+      "version": "5.130",
+      "versionDate": "2026-12-11",
       "fullDate": "20260724205645",
-      "size": 168038735,
+      "size": 169958787,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-07-2026/PeakVisor_5.103_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/PeakVisor_5.129_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/PeakVisor_5.130_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ru.routes.peakvisor.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ru.routes.peakvisor.png",
       "versions": [
+        {
+          "version": "5.130",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/PeakVisor_5.130_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 169958787,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "5.130"
+        },
         {
           "version": "5.129",
           "date": "2026-12-10",
@@ -55209,17 +55265,25 @@
       "type": 1,
       "bundleID": "com.abishkking.maleworkout",
       "bundleIdentifier": "com.abishkking.maleworkout",
-      "version": "1.55.0",
-      "versionDate": "2026-11-15",
+      "version": "1.56.0",
+      "versionDate": "2026-12-11",
       "fullDate": "20260724121440",
-      "size": 192791439,
+      "size": 195114420,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-07-2026/Homeworkouts_1.53.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-11-2026/Homeworkouts_1.55.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Homeworkouts_1.56.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.abishkking.maleworkout.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.abishkking.maleworkout.png",
       "versions": [
+        {
+          "version": "1.56.0",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Homeworkouts_1.56.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 195114420,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "1.56.0"
+        },
         {
           "version": "1.55.0",
           "date": "2026-11-15",
@@ -59135,17 +59199,26 @@
       "type": 1,
       "bundleID": "com.facebook.Facebook",
       "bundleIdentifier": "com.facebook.Facebook",
-      "version": "590.0.0",
-      "versionDate": "2026-12-08",
+      "version": "590.1.0",
+      "versionDate": "2026-12-10",
       "fullDate": "20260722185618",
-      "size": 268336634,
+      "size": 268295707,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-07-2026/Facebook_570.0.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v590.0.0.+.iQFace.v1.2.ipa",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v590.1.0.+.iQFace.v1.2.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.facebook.Facebook.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.facebook.Facebook.png",
       "versions": [
+        {
+          "version": "590.1.0",
+          "date": "2026-12-10",
+          "localizedDescription": "• Facebook updated to v590.1.0",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v590.1.0.+.iQFace.v1.2.ipa",
+          "size": 268295707,
+          "sha256": "62689ad536ca172d1c60cb7453bcfc4d8dda3ee71ee7209ba437ad02c5bfde82",
+          "buildVersion": "590.1.0"
+        },
         {
           "version": "590.0.0",
           "date": "2026-12-08",
@@ -63839,17 +63912,25 @@
       "type": 1,
       "bundleID": "com.dreamer.Habits",
       "bundleIdentifier": "com.dreamer.Habits",
-      "version": "8.1.3",
-      "versionDate": "2026-11-28",
+      "version": "3.39",
+      "versionDate": "2026-12-10",
       "fullDate": "20260720221708",
-      "size": 30098778,
+      "size": 252328867,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-07-2026/Habits_3.35_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/212/app_217_nabzclan_sidelix.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Habits_3.39_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png",
       "versions": [
+        {
+          "version": "3.39",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Habits_3.39_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 252328867,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "3.39"
+        },
         {
           "version": "8.1.3",
           "buildVersion": "596",
@@ -68630,17 +68711,25 @@
       "type": 1,
       "bundleID": "dazz.camera.vintagecamera",
       "bundleIdentifier": "dazz.camera.vintagecamera",
-      "version": "2.18",
-      "versionDate": "2026-11-10",
+      "version": "2.18.1",
+      "versionDate": "2026-12-11",
       "fullDate": "20260713235456",
-      "size": 123296225,
+      "size": 123487164,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-07-2026/Dazz_2.17.4_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-11-2026/Dazz_2.18_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Dazz_2.18.1_Pro_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/dazz.camera.vintagecamera.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/dazz.camera.vintagecamera.png",
       "versions": [
+        {
+          "version": "2.18.1",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/Dazz_2.18.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 123487164,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "2.18.1"
+        },
         {
           "version": "2.18",
           "date": "2026-11-10",
@@ -85432,17 +85521,26 @@
       "type": 1,
       "bundleID": "com.burbn.instagram",
       "bundleIdentifier": "com.burbn.instagram",
-      "version": "456.0.0",
-      "versionDate": "2026-11-24",
+      "version": "458.0.0",
+      "versionDate": "2026-12-10",
       "fullDate": "20260610115226",
-      "size": 384199752,
+      "size": 347981101,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-06-2026/Instagram_433.0.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/174/app_23_nabzclan_sidelix.ipa",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796924957495-ufrnb/com.burbn.instagram_458.0.0_regram_7.4_sl_noplugs.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.burbn.instagram.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.burbn.instagram.png",
       "versions": [
+        {
+          "version": "458.0.0",
+          "marketingVersion": "7.4",
+          "date": "2026-12-10T17:41:47+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- Bug fixes and compatibility updates for IG 458.\n- Hidden Chats: new Notifications option: Discreet (just \"New message\") or Off; Regram's own alerts skip hidden chats too. Opening a hidden chat from a profile, link or notification now shows a cover first (Face ID or passcode if lock is on), and the app switcher hides it.\n- New Sound option for Stories, Reels and Feed videos: always start with sound on (even when your iPhone is on silent) or always muted. Find Start With Sound in Stories › Playback Controls, Reels › Playback Controls and Feed.\n- New Silent Shutter (General > Camera): turn off the camera click sound when taking photos, even when your phone isn't on silent.\n- Feature Flags: new Try These pick \"Friends Row in Inbox\" (notes, stories and instants from friends in one row at the top of your inbox).\n- Feature Flags: new Try These pick \"Story Super Likes\": hold the heart on a story to send a super like, without Instagram Plus.\n- Backups: new Restore All restores every item from Google Drive at once (pick the device, untick what you don't want).\n- Profile Spoofing: spoof your profile picture (from Photos, Media Vault or Files), your bio and your profile background color (like Instagram's Rings look). Counts can now be a multiplier of your real count (for example 5×).\n- Profile Spoofing: clone another profile (by username, link, from your followers / following, or Clone Profile in a profile's action menu): pick which fields to copy, and Clear Clone takes you back.\n- Profile Spoofing: save several spoofs as presets and switch between them.\n- New \"Report to Regram\" action for feed and reels (off by default, add it in Customize Menu): send us an ad or post that isn't hidden, so we can hide it.\n- New section for Ways to Open Regram in App Utilities: make the Regram button in Instagram's Settings and on the shake menu invisible or hide it, and copy a link to open Regram settings from Shortcuts.\n- Send Audio: 3 new voice effects: Megaphone, Alien and Underwater.\n- Direct Update: fixed \"Unable to Install\" with duplicate, seller-signed or new-certificate installs, and a \"Free space\" check that wrongly blocked Update Now. Adding a certificate now warns if its profile is for another app.\n- New language: Traditional Chinese.\n- Fixed Send Audio playing and sending silence on iOS 17 for videos and clips that start silent.\n- Stories: fixed Mark Seen sometimes failing with \"Could not find media\" on some accounts.\n- Fixed Filters › Search and Hide Search History not working on Instagram's new search screen.\n- Fixed the Audio Download Button missing on Instagram's new audio page.\n- Fixed Instagram not opening on jailbroken devices after updating to 7.3.\n- Fixed the Mark Seen button in chats not using the chat theme's icon color.\n- Fixed Hide Suggested Accounts in the stories bar also hiding muted accounts and leaving a loading spinner at the end.\n- Hide Suggested Posts and Hide Ads now also hide groups of several ads shown together in the feed.\n- Stories Archive: fixed a crash when loading viewers of a story with a slider nobody has voted on yet.\n- Fixed Profile Analyzer crashing on open when a custom app font is set.\n- Stories: the playback button now shows the speed when it isn't 1× (Show Speed in Stories › Playback Controls).\n\nBased on Instagram 458.0.0.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796924957495-ufrnb/com.burbn.instagram_458.0.0_regram_7.4_sl_noplugs.ipa",
+          "size": 347981101,
+          "buildVersion": "458.0.0"
+        },
         {
           "version": "456.0.0",
           "buildVersion": "1114925422",
@@ -113649,17 +113747,25 @@
       "type": 1,
       "bundleID": "com.internet-rocks.codescanner",
       "bundleIdentifier": "com.internet-rocks.codescanner",
-      "version": "2026.11.13",
-      "versionDate": "2026-12-04",
+      "version": "2026.11.14",
+      "versionDate": "2026-12-10",
       "fullDate": "20260408204118",
-      "size": 62004939,
+      "size": 62567938,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-04-2026/QrCode_2026.3.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/QrCode_2026.11.13_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/QrCode_2026.11.14_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.internet-rocks.codescanner.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.internet-rocks.codescanner.png",
       "versions": [
+        {
+          "version": "2026.11.14",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/QrCode_2026.11.14_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 62567938,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "2026.11.14"
+        },
         {
           "version": "2026.11.13",
           "date": "2026-12-04",
@@ -117942,17 +118048,25 @@
       "type": 1,
       "bundleID": "at.stefanstangl.CuteWeather",
       "bundleIdentifier": "at.stefanstangl.CuteWeather",
-      "version": "6.0.4",
-      "versionDate": "2026-12-10",
+      "version": "6.0.5",
+      "versionDate": "2026-12-11",
       "fullDate": "20260318023700",
-      "size": 792353604,
+      "size": 789750197,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-03-2026/CuteWeather_5.2.31_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/CuteWeather_6.0.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/CuteWeather_6.0.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
       "versions": [
+        {
+          "version": "6.0.5",
+          "date": "2026-12-11",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-12-2026/CuteWeather_6.0.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 789750197,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "6.0.5"
+        },
         {
           "version": "6.0.4",
           "date": "2026-12-10",
@@ -156631,6 +156745,16 @@
       "developerName": "Riley Testut",
       "versions": [
         {
+          "version": "2.3.4",
+          "date": "2026-12-10T13:00:00-04:00",
+          "localizedDescription": "• Fixed installing apps with Remote AltServer when installed via AltStore PAL (thanks @pamplemouche!)\n• Fixed repeated 2FA prompts when using Remote AltServer (thanks @sshane & @ehfreema!)\n• Fixed 2FA failing for Apple IDs with Advanced Data Protection enabled (thanks @Daan-25!)\n• Fixed additional 503 errors when sideloading and refreshing apps with AltServer\n• Fixed \"A Mac with macOS version 10.13 or later is required\" error when signing in",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4.ipa",
+          "size": 40617151,
+          "sha256": "7ca9d0a62155dea2d5c34a6713483a70c50438a6406a05cff1981146c11151ac",
+          "minOSVersion": "17.4",
+          "buildVersion": "2.3.4"
+        },
+        {
           "version": "1.0",
           "buildVersion": "1",
           "date": "2026-11-14T01:28:40+00:00",
@@ -156789,14 +156913,14 @@
           "buildVersion": "1.5.1"
         }
       ],
-      "version": "1.0",
-      "versionDate": "2026-11-14",
+      "version": "2.3.4",
+      "versionDate": "2026-12-10",
       "versionDescription": "• Fixed error fetching Friend Zone patrons due to unexpected nil name\n• Fixed incorrect cell height for some News items",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/1/app_1_nabzclan_sidelix.ipa",
+      "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4.ipa",
       "localizedDescription": "AltStore is an alternative app store for non-jailbroken devices. \n\nThis version of AltStore allows you to install Delta, an all-in-one emulator for iOS, as well as sideload other .ipa files from the Files app.",
       "iconURL": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
       "tintColor": "018084",
-      "size": 15728640,
+      "size": 40617151,
       "category": "utilities",
       "screenshots": [
         "https://user-images.githubusercontent.com/705880/277757391-76c02f48-be2a-485a-ba75-277480c99356.jpeg",
@@ -156850,6 +156974,16 @@
       "developerName": "Riley Testut",
       "subtitle": "An alternative App Store for iOS.",
       "versions": [
+        {
+          "version": "2.3.4b",
+          "date": "2026-12-10T13:00:00-04:00",
+          "localizedDescription": "• Fixed installing apps with Remote AltServer when installed via AltStore PAL (thanks @pamplemouche!)\n• Fixed repeated 2FA prompts when using Remote AltServer (thanks @sshane & @ehfreema!)\n• Fixed 2FA failing for Apple IDs with Advanced Data Protection enabled (thanks @Daan-25!)\n• Fixed additional 503 errors when sideloading and refreshing apps with AltServer\n• Fixed \"A Mac with macOS version 10.13 or later is required\" error when signing in",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4_b.ipa",
+          "size": 40617151,
+          "sha256": "d6d5538d1aaf63db5802421bdd3e14495b07e997e410e7a85d59f8f189cdd1c9",
+          "minOSVersion": "17.4",
+          "buildVersion": "2.3.4b"
+        },
         {
           "version": "2.3.3b",
           "date": "2026-11-09T13:00:00-04:00",
@@ -157146,14 +157280,14 @@
           "buildVersion": "1.6b1"
         }
       ],
-      "version": "2.3.3b",
-      "versionDate": "2026-11-09",
+      "version": "2.3.4b",
+      "versionDate": "2026-12-10",
       "versionDescription": "This beta fixes the \"no provisioning profile with the requested identifier…\" error when sideloading or refreshing apps.\n\n⚠️ You must manually install this update by downloading the latest AltServer beta from Patreon and using it to re-reinstall AltStore. You do not need to delete AltStore first.",
-      "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_3_b.ipa",
+      "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4_b.ipa",
       "localizedDescription": "AltStore is an alternative app store for non-jailbroken devices. \n\nThis beta release of AltStore adds support for 3rd party sources, allowing you to download apps from other developers directly through AltStore.",
       "iconURL": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
       "tintColor": "018084",
-      "size": 40615449,
+      "size": 40617151,
       "category": "utilities",
       "beta": true,
       "patreon": {
@@ -182005,6 +182139,15 @@
       },
       "versions": [
         {
+          "version": "458.0.0",
+          "marketingVersion": "7.4",
+          "date": "2026-12-10T17:41:47+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- Bug fixes and compatibility updates for IG 458.\n- Hidden Chats: new Notifications option: Discreet (just \"New message\") or Off; Regram's own alerts skip hidden chats too. Opening a hidden chat from a profile, link or notification now shows a cover first (Face ID or passcode if lock is on), and the app switcher hides it.\n- New Sound option for Stories, Reels and Feed videos: always start with sound on (even when your iPhone is on silent) or always muted. Find Start With Sound in Stories › Playback Controls, Reels › Playback Controls and Feed.\n- New Silent Shutter (General > Camera): turn off the camera click sound when taking photos, even when your phone isn't on silent.\n- Feature Flags: new Try These pick \"Friends Row in Inbox\" (notes, stories and instants from friends in one row at the top of your inbox).\n- Feature Flags: new Try These pick \"Story Super Likes\": hold the heart on a story to send a super like, without Instagram Plus.\n- Backups: new Restore All restores every item from Google Drive at once (pick the device, untick what you don't want).\n- Profile Spoofing: spoof your profile picture (from Photos, Media Vault or Files), your bio and your profile background color (like Instagram's Rings look). Counts can now be a multiplier of your real count (for example 5×).\n- Profile Spoofing: clone another profile (by username, link, from your followers / following, or Clone Profile in a profile's action menu): pick which fields to copy, and Clear Clone takes you back.\n- Profile Spoofing: save several spoofs as presets and switch between them.\n- New \"Report to Regram\" action for feed and reels (off by default, add it in Customize Menu): send us an ad or post that isn't hidden, so we can hide it.\n- New section for Ways to Open Regram in App Utilities: make the Regram button in Instagram's Settings and on the shake menu invisible or hide it, and copy a link to open Regram settings from Shortcuts.\n- Send Audio: 3 new voice effects: Megaphone, Alien and Underwater.\n- Direct Update: fixed \"Unable to Install\" with duplicate, seller-signed or new-certificate installs, and a \"Free space\" check that wrongly blocked Update Now. Adding a certificate now warns if its profile is for another app.\n- New language: Traditional Chinese.\n- Fixed Send Audio playing and sending silence on iOS 17 for videos and clips that start silent.\n- Stories: fixed Mark Seen sometimes failing with \"Could not find media\" on some accounts.\n- Fixed Filters › Search and Hide Search History not working on Instagram's new search screen.\n- Fixed the Audio Download Button missing on Instagram's new audio page.\n- Fixed Instagram not opening on jailbroken devices after updating to 7.3.\n- Fixed the Mark Seen button in chats not using the chat theme's icon color.\n- Fixed Hide Suggested Accounts in the stories bar also hiding muted accounts and leaving a loading spinner at the end.\n- Hide Suggested Posts and Hide Ads now also hide groups of several ads shown together in the feed.\n- Stories Archive: fixed a crash when loading viewers of a story with a slider nobody has voted on yet.\n- Fixed Profile Analyzer crashing on open when a custom app font is set.\n- Stories: the playback button now shows the speed when it isn't 1× (Show Speed in Stories › Playback Controls).\n\nBased on base app 458.0.0.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796924957495-wmfwz/com.fouadraheb.regram_458.0.0_regram_7.4_sl.ipa",
+          "size": 344632562,
+          "buildVersion": "458.0.0"
+        },
+        {
           "version": "457.0.0",
           "marketingVersion": "7.2",
           "date": "2026-11-26T19:15:48+00:00",
@@ -182191,13 +182334,13 @@
           "buildVersion": "413.0.0"
         }
       ],
-      "version": "457.0.0",
-      "versionDate": "2026-11-26",
+      "version": "458.0.0",
+      "versionDate": "2026-12-10",
       "versionDescription": "",
       "fullDate": "20260721194857",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1795720947721-cdfej/com.fouadraheb.regram_457.0.0_regram_7.2_sl.ipa",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796924957495-wmfwz/com.fouadraheb.regram_458.0.0_regram_7.4_sl.ipa",
       "down": "https://fouadraheb.com/dl/storage/ipa/1784664131112-9uylf/com.fouadraheb.regram_439.0.0_regram_5.2.1_sl.ipa",
-      "size": 336342888
+      "size": 344632562
     },
     {
       "id": "WA-SL-Duplicate",
@@ -203989,6 +204132,17 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1246",
+          "date": "2026-12-11T07:33:06.234Z",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1246.ipa",
+          "size": 146576967,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1240",
           "date": "2026-12-09T16:32:02.919Z",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
@@ -205125,9 +205279,9 @@
         }
       ],
       "version": "1.0.0",
-      "versionDate": "2026-12-09",
-      "size": 146563951,
-      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1240.ipa"
+      "versionDate": "2026-12-11",
+      "size": 146576967,
+      "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1246.ipa"
     },
     {
       "name": "Dreams (Hacked)",
@@ -205608,6 +205762,17 @@
         "https://ifly-emu.com/screenshots/iphone/import.jpg"
       ],
       "versions": [
+        {
+          "version": "1.0.0+1796810519",
+          "buildVersion": "1796810519",
+          "date": "2026-12-09",
+          "localizedDescription": "iFly 1.0.0 (build 1796810519) for iOS",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796810519/iFly-1.0.0-1796810519.ipa",
+          "size": 111357619,
+          "minOSVersion": "17.0",
+          "platform": "iOS",
+          "isBeta": true
+        },
         {
           "version": "1.0.0+1796752269",
           "buildVersion": "1796752269",
@@ -207248,10 +207413,10 @@
           "isBeta": true
         }
       ],
-      "version": "1.0.0+1796752269",
-      "versionDate": "2026-12-08",
-      "size": 111349465,
-      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796752269/iFly-1.0.0-1796752269.ipa"
+      "version": "1.0.0+1796810519",
+      "versionDate": "2026-12-09",
+      "size": 111357619,
+      "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796810519/iFly-1.0.0-1796810519.ipa"
     },
     {
       "name": "SceneBox",
