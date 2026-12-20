@@ -86945,17 +86945,26 @@
       "type": 1,
       "bundleID": "com.burbn.instagram",
       "bundleIdentifier": "com.burbn.instagram",
-      "version": "458.0.0",
-      "versionDate": "2026-12-18",
+      "version": "459.1.0",
+      "versionDate": "2026-12-20",
       "fullDate": "20260610115226",
-      "size": 342053814,
+      "size": 397920492,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-06-2026/Instagram_433.0.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/274/app_23_nabzclan_sidelix.ipa",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/340/app_23_nabzclan_sidelix.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.burbn.instagram.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.burbn.instagram.png",
       "versions": [
+        {
+          "version": "459.1.0",
+          "buildVersion": "1141424969",
+          "date": "2026-12-20T14:21:01-05:00",
+          "localizedDescription": "Ryukgram (Hacked) v459.1.0 (379.49 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/340/app_23_nabzclan_sidelix.ipa",
+          "size": 397920492,
+          "minOSVersion": "16.3"
+        },
         {
           "version": "458.0.0",
           "buildVersion": "1131889781",
@@ -86964,6 +86973,15 @@
           "downloadURL": "https://appstore.sidelix.vip/repos/download/274/app_23_nabzclan_sidelix.ipa",
           "size": 342053814,
           "minOSVersion": "16.3"
+        },
+        {
+          "version": "458.0.0",
+          "buildVersion": "3",
+          "date": "2026-12-18T01:09:19-05:00",
+          "localizedDescription": "Ryukgram (Hacked) v458.0.0 (326.21 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/274/app_23_nabzclan_sidelix.ipa",
+          "size": 397920492,
+          "minOSVersion": "14.0"
         },
         {
           "version": "458.0.0",
@@ -118283,17 +118301,26 @@
       "type": 1,
       "bundleID": "net.whatsapp.WhatsApp",
       "bundleIdentifier": "net.whatsapp.WhatsApp",
-      "version": "26.47.74",
-      "versionDate": "2026-12-07",
+      "version": "26.49.75",
+      "versionDate": "2026-12-20",
       "fullDate": "20260319003304",
-      "size": 195830822,
+      "size": 213952719,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-03-2026/WhatsApp_26.10.73_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796672928953-tha6k/net.whatsapp.WhatsApp_26.47.74_watusi_1.2_sl.ipa",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-ca58r/net.whatsapp.WhatsApp_26.49.75_watusi_2.0_sl.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.whatsapp.WhatsApp.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.whatsapp.WhatsApp.png",
       "versions": [
+        {
+          "version": "26.49.75",
+          "marketingVersion": "2.0",
+          "date": "2026-12-20T16:35:23+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- Bug fixes and compatibility updates for 26.49.\n- New WhatsApp Flags: turn on WhatsApp's hidden and unreleased features. Search every flag, try ready-made picks in Try These, see what a screen uses with Watch a Screen, and share your flags with a link. In Settings > WhatsApp Flags\n- New Media Quality: send sharper photos and videos in chats and status (up to 4K video). Pick Standard, High or Max, or set each limit yourself. Wi-Fi Only and Always Send in HD options. In Settings > Media > Media Quality\n- New Contact Lists: make your own lists of people (like Family) and use them in any feature’s contact list. Edit a list once and every feature using it updates. Add someone from their Contact Info › Add to Contact List.\n- New Translation: translate messages inside the bubble, auto-translate chats, and translate your reply as you type. Use Apple's on-device translation, Google, or your own Claude, OpenAI or Gemini key. In Settings > Chats Add-ons > Translation\n- New Voice Changer: change your voice in calls (pick it from the call button) and in voice notes before you send them. In Settings > Voice Changer\n- Statuses Filter: pick whose statuses to show from the filter button: My Filter, a Contact List, Pinned or Everyone. Your pick is remembered and its name shows on the button. Viewed, Muted, Group and Channel statuses can be toggled there too\n- Statuses Filter: hold someone's status in the Updates tab or the Statuses Bar › Filter to hide them, add them to a Contact List, or show only one of their lists. New Snooze hides them for a day, a week or until they post again. Undo hiding or snoozing from the banner\n- Message Scheduler: new Send With WhatsApp hands schedules to WhatsApp's own scheduled messages, so they send on time even with your phone off or WhatsApp closed. Unsend or edit them from Watusi\n- Direct Update: new Name & Icon gives WhatsApp your own name and icon (from your photos), or disguises it as Calculator, Notes, Weather and more. Updates keep it.\n- Backups: new Restore All restores every item from Google Drive at once (pick the device, untick what you don't want)\n- Sticker Studio: tapping a sticker now shows a Watusi button to edit it in Sticker Studio or add it to a Studio pack\n- New Hold Call Buttons: hold a call button in a chat, Contact Info or Calls to choose Phone Call, FaceTime, Message or Copy Number, or call right away. A tap still makes a WhatsApp call. In Settings > Calls\n- Ask Before Calling: Phone Call no longer shows for contacts whose number WhatsApp hides, so it can't dial a wrong number\n- Backups: WhatsApp backups now also keep your stickers, saved GIFs, custom chat wallpaper, quick reply attachments and WhatsApp's own settings, like WhatsApp's iCloud backup\n- Info pages: the Read, Typing and Recording buttons now match WhatsApp's new round buttons. A filled button means it's on\n- Locks: new Use Face ID switch for each lock (Protection, Hidden Chats, Message Tools, Media Vault). Turn it off to open that lock with its passcode only\n- Full Screenshot: choose the last 25, 50 or 100 messages, or from where you are to the newest. Fixed repeated or missing messages and blank photos, GIFs and stickers. Very long chats save as several images\n- Notifications: Pill notifications now sit centered at their text width instead of stretching edge to edge, stacked ones line up, and banners are at most 500pt wide on iPad\n- Custom Chat Actions: fixed the actions missing from WhatsApp's new attach menu that some accounts have\n- Media Vault: removing the passcode now asks for it first\n- Quick Controls: fixed it missing from the long-press menu of archived chats\n- Message History: Keep For can now be set for only some chats without removing kept messages from every chat first\n- Shortcuts & Links: Copy Link on a setting now opens from any chat app and shows the setting's name. Copy App Link and the app switch links are for Shortcuts\n- Shortcuts & Links: new links to turn Watusi off and back on, for Focus and time automations that switch to plain WhatsApp\n- Message Tools: new Passcode and Decoy Passcode. The decoy opens Message Tools with no changed or added messages in it\n- Hide Read Receipts: fixed blue ticks being sent when replying from a notification or using Mark as Read\n- Backups: fixed restoring a WhatsApp backup with two numbers signed in putting one number's chats into the other's\n- About On Chat: now a small glass pill under the chat header on WhatsApp's Liquid Glass design\n- Audio trimmers (Send Audio, ringtones, stickers): quiet audio now shows a full-height waveform\n- Call Recording: new 1080p quality for video calls\n- Backups: choose which backup notifications you get (All, Only Problems or Off) in Notifications > General Notifications\n- Statuses Bar: fixed My Status showing the other account's photo after switching accounts\n- Linking: fixed Share QR Code saying the QR code isn't ready before you sign in to Watusi\n- Upload to Video Note: fixed the sheet being cut off on iPad, hiding the source buttons and Send\n- Tab Bar: fixed the editor showing no tabs, and changes doing nothing, with WhatsApp's new tab bar\n- Hide Read Receipts: removed Send for Voice Messages. Voice messages you play now stay hidden too, and still show as played once you send your blue ticks\n- Message History: messages deleted for everyone show the 🚫 icon again in chats, instead of an X\n- Themes: fixed the mic button keeping WhatsApp's colour when a chat opens with WhatsApp's Liquid Glass chat bar\n\nBased on WhatsApp 26.49.75.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-ca58r/net.whatsapp.WhatsApp_26.49.75_watusi_2.0_sl.ipa",
+          "size": 213952719,
+          "buildVersion": "26.49.75"
+        },
         {
           "version": "26.47.74",
           "marketingVersion": "1.2",
@@ -119291,17 +119318,26 @@
       "type": 1,
       "bundleID": "net.whatsapp.WhatsAppSMB",
       "bundleIdentifier": "net.whatsapp.WhatsAppSMB",
-      "version": "26.47.74",
-      "versionDate": "2026-12-07",
+      "version": "26.49.75",
+      "versionDate": "2026-12-20",
       "fullDate": "20260319003256",
-      "size": 204723852,
+      "size": 223900218,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-03-2026/WABusiness_26.9.75_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796672928952-hbgnd/net.whatsapp.WhatsAppSMB_26.47.74_watusi_1.2_sl.ipa",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-ga0fu/net.whatsapp.WhatsAppSMB_26.49.75_watusi_2.0_sl.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.whatsapp.WhatsAppSMB.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.whatsapp.WhatsAppSMB.png",
       "versions": [
+        {
+          "version": "26.49.75",
+          "marketingVersion": "2.0",
+          "date": "2026-12-20T16:35:23+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- Bug fixes and compatibility updates for 26.49.\n- New WhatsApp Flags: turn on WhatsApp's hidden and unreleased features. Search every flag, try ready-made picks in Try These, see what a screen uses with Watch a Screen, and share your flags with a link. In Settings > WhatsApp Flags\n- New Media Quality: send sharper photos and videos in chats and status (up to 4K video). Pick Standard, High or Max, or set each limit yourself. Wi-Fi Only and Always Send in HD options. In Settings > Media > Media Quality\n- New Contact Lists: make your own lists of people (like Family) and use them in any feature’s contact list. Edit a list once and every feature using it updates. Add someone from their Contact Info › Add to Contact List.\n- New Translation: translate messages inside the bubble, auto-translate chats, and translate your reply as you type. Use Apple's on-device translation, Google, or your own Claude, OpenAI or Gemini key. In Settings > Chats Add-ons > Translation\n- New Voice Changer: change your voice in calls (pick it from the call button) and in voice notes before you send them. In Settings > Voice Changer\n- Statuses Filter: pick whose statuses to show from the filter button: My Filter, a Contact List, Pinned or Everyone. Your pick is remembered and its name shows on the button. Viewed, Muted, Group and Channel statuses can be toggled there too\n- Statuses Filter: hold someone's status in the Updates tab or the Statuses Bar › Filter to hide them, add them to a Contact List, or show only one of their lists. New Snooze hides them for a day, a week or until they post again. Undo hiding or snoozing from the banner\n- Message Scheduler: new Send With WhatsApp hands schedules to WhatsApp's own scheduled messages, so they send on time even with your phone off or WhatsApp closed. Unsend or edit them from Watusi\n- Direct Update: new Name & Icon gives WhatsApp your own name and icon (from your photos), or disguises it as Calculator, Notes, Weather and more. Updates keep it.\n- Backups: new Restore All restores every item from Google Drive at once (pick the device, untick what you don't want)\n- Sticker Studio: tapping a sticker now shows a Watusi button to edit it in Sticker Studio or add it to a Studio pack\n- New Hold Call Buttons: hold a call button in a chat, Contact Info or Calls to choose Phone Call, FaceTime, Message or Copy Number, or call right away. A tap still makes a WhatsApp call. In Settings > Calls\n- Ask Before Calling: Phone Call no longer shows for contacts whose number WhatsApp hides, so it can't dial a wrong number\n- Backups: WhatsApp backups now also keep your stickers, saved GIFs, custom chat wallpaper, quick reply attachments and WhatsApp's own settings, like WhatsApp's iCloud backup\n- Info pages: the Read, Typing and Recording buttons now match WhatsApp's new round buttons. A filled button means it's on\n- Locks: new Use Face ID switch for each lock (Protection, Hidden Chats, Message Tools, Media Vault). Turn it off to open that lock with its passcode only\n- Full Screenshot: choose the last 25, 50 or 100 messages, or from where you are to the newest. Fixed repeated or missing messages and blank photos, GIFs and stickers. Very long chats save as several images\n- Notifications: Pill notifications now sit centered at their text width instead of stretching edge to edge, stacked ones line up, and banners are at most 500pt wide on iPad\n- Custom Chat Actions: fixed the actions missing from WhatsApp's new attach menu that some accounts have\n- Media Vault: removing the passcode now asks for it first\n- Quick Controls: fixed it missing from the long-press menu of archived chats\n- Message History: Keep For can now be set for only some chats without removing kept messages from every chat first\n- Shortcuts & Links: Copy Link on a setting now opens from any chat app and shows the setting's name. Copy App Link and the app switch links are for Shortcuts\n- Shortcuts & Links: new links to turn Watusi off and back on, for Focus and time automations that switch to plain WhatsApp\n- Message Tools: new Passcode and Decoy Passcode. The decoy opens Message Tools with no changed or added messages in it\n- Hide Read Receipts: fixed blue ticks being sent when replying from a notification or using Mark as Read\n- Backups: fixed restoring a WhatsApp backup with two numbers signed in putting one number's chats into the other's\n- About On Chat: now a small glass pill under the chat header on WhatsApp's Liquid Glass design\n- Audio trimmers (Send Audio, ringtones, stickers): quiet audio now shows a full-height waveform\n- Call Recording: new 1080p quality for video calls\n- Backups: choose which backup notifications you get (All, Only Problems or Off) in Notifications > General Notifications\n- Statuses Bar: fixed My Status showing the other account's photo after switching accounts\n- Linking: fixed Share QR Code saying the QR code isn't ready before you sign in to Watusi\n- Upload to Video Note: fixed the sheet being cut off on iPad, hiding the source buttons and Send\n- Tab Bar: fixed the editor showing no tabs, and changes doing nothing, with WhatsApp's new tab bar\n- Hide Read Receipts: removed Send for Voice Messages. Voice messages you play now stay hidden too, and still show as played once you send your blue ticks\n- Message History: messages deleted for everyone show the 🚫 icon again in chats, instead of an X\n- Themes: fixed the mic button keeping WhatsApp's colour when a chat opens with WhatsApp's Liquid Glass chat bar\n\nBased on WhatsApp Business 26.49.75.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-ga0fu/net.whatsapp.WhatsAppSMB_26.49.75_watusi_2.0_sl.ipa",
+          "size": 223900218,
+          "buildVersion": "26.49.75"
+        },
         {
           "version": "26.47.74",
           "marketingVersion": "1.2",
@@ -184310,6 +184346,15 @@
       },
       "versions": [
         {
+          "version": "26.49.75",
+          "marketingVersion": "2.0",
+          "date": "2026-12-20T16:35:23+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- Bug fixes and compatibility updates for 26.49.\n- New WhatsApp Flags: turn on WhatsApp's hidden and unreleased features. Search every flag, try ready-made picks in Try These, see what a screen uses with Watch a Screen, and share your flags with a link. In Settings > WhatsApp Flags\n- New Media Quality: send sharper photos and videos in chats and status (up to 4K video). Pick Standard, High or Max, or set each limit yourself. Wi-Fi Only and Always Send in HD options. In Settings > Media > Media Quality\n- New Contact Lists: make your own lists of people (like Family) and use them in any feature’s contact list. Edit a list once and every feature using it updates. Add someone from their Contact Info › Add to Contact List.\n- New Translation: translate messages inside the bubble, auto-translate chats, and translate your reply as you type. Use Apple's on-device translation, Google, or your own Claude, OpenAI or Gemini key. In Settings > Chats Add-ons > Translation\n- New Voice Changer: change your voice in calls (pick it from the call button) and in voice notes before you send them. In Settings > Voice Changer\n- Statuses Filter: pick whose statuses to show from the filter button: My Filter, a Contact List, Pinned or Everyone. Your pick is remembered and its name shows on the button. Viewed, Muted, Group and Channel statuses can be toggled there too\n- Statuses Filter: hold someone's status in the Updates tab or the Statuses Bar › Filter to hide them, add them to a Contact List, or show only one of their lists. New Snooze hides them for a day, a week or until they post again. Undo hiding or snoozing from the banner\n- Message Scheduler: new Send With WhatsApp hands schedules to WhatsApp's own scheduled messages, so they send on time even with your phone off or WhatsApp closed. Unsend or edit them from Watusi\n- Direct Update: new Name & Icon gives WhatsApp your own name and icon (from your photos), or disguises it as Calculator, Notes, Weather and more. Updates keep it.\n- Backups: new Restore All restores every item from Google Drive at once (pick the device, untick what you don't want)\n- Sticker Studio: tapping a sticker now shows a Watusi button to edit it in Sticker Studio or add it to a Studio pack\n- New Hold Call Buttons: hold a call button in a chat, Contact Info or Calls to choose Phone Call, FaceTime, Message or Copy Number, or call right away. A tap still makes a WhatsApp call. In Settings > Calls\n- Ask Before Calling: Phone Call no longer shows for contacts whose number WhatsApp hides, so it can't dial a wrong number\n- Backups: WhatsApp backups now also keep your stickers, saved GIFs, custom chat wallpaper, quick reply attachments and WhatsApp's own settings, like WhatsApp's iCloud backup\n- Info pages: the Read, Typing and Recording buttons now match WhatsApp's new round buttons. A filled button means it's on\n- Locks: new Use Face ID switch for each lock (Protection, Hidden Chats, Message Tools, Media Vault). Turn it off to open that lock with its passcode only\n- Full Screenshot: choose the last 25, 50 or 100 messages, or from where you are to the newest. Fixed repeated or missing messages and blank photos, GIFs and stickers. Very long chats save as several images\n- Notifications: Pill notifications now sit centered at their text width instead of stretching edge to edge, stacked ones line up, and banners are at most 500pt wide on iPad\n- Custom Chat Actions: fixed the actions missing from WhatsApp's new attach menu that some accounts have\n- Media Vault: removing the passcode now asks for it first\n- Quick Controls: fixed it missing from the long-press menu of archived chats\n- Message History: Keep For can now be set for only some chats without removing kept messages from every chat first\n- Shortcuts & Links: Copy Link on a setting now opens from any chat app and shows the setting's name. Copy App Link and the app switch links are for Shortcuts\n- Shortcuts & Links: new links to turn Watusi off and back on, for Focus and time automations that switch to plain WhatsApp\n- Message Tools: new Passcode and Decoy Passcode. The decoy opens Message Tools with no changed or added messages in it\n- Hide Read Receipts: fixed blue ticks being sent when replying from a notification or using Mark as Read\n- Backups: fixed restoring a WhatsApp backup with two numbers signed in putting one number's chats into the other's\n- About On Chat: now a small glass pill under the chat header on WhatsApp's Liquid Glass design\n- Audio trimmers (Send Audio, ringtones, stickers): quiet audio now shows a full-height waveform\n- Call Recording: new 1080p quality for video calls\n- Backups: choose which backup notifications you get (All, Only Problems or Off) in Notifications > General Notifications\n- Statuses Bar: fixed My Status showing the other account's photo after switching accounts\n- Linking: fixed Share QR Code saying the QR code isn't ready before you sign in to Watusi\n- Upload to Video Note: fixed the sheet being cut off on iPad, hiding the source buttons and Send\n- Tab Bar: fixed the editor showing no tabs, and changes doing nothing, with WhatsApp's new tab bar\n- Hide Read Receipts: removed Send for Voice Messages. Voice messages you play now stay hidden too, and still show as played once you send your blue ticks\n- Message History: messages deleted for everyone show the 🚫 icon again in chats, instead of an X\n- Themes: fixed the mic button keeping WhatsApp's colour when a chat opens with WhatsApp's Liquid Glass chat bar\n\nBased on base app 26.49.75.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-90193/com.fouadraheb.watusi_26.49.75_watusi_2.0_sl.ipa",
+          "size": 210883135,
+          "buildVersion": "26.49.75"
+        },
+        {
           "version": "26.47.74",
           "marketingVersion": "1.2",
           "date": "2026-12-07T19:34:22+00:00",
@@ -184491,13 +184536,13 @@
           "buildVersion": "26.2.74"
         }
       ],
-      "version": "26.47.74",
-      "versionDate": "2026-12-07",
+      "version": "26.49.75",
+      "versionDate": "2026-12-20",
       "versionDescription": "",
       "fullDate": "20260805222207",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796672928953-kurc0/com.fouadraheb.watusi_26.47.74_watusi_1.2_sl.ipa",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-90193/com.fouadraheb.watusi_26.49.75_watusi_2.0_sl.ipa",
       "down": "https://fouadraheb.com/dl/storage/ipa/1786012073110-ujq9m/com.fouadraheb.watusi_26.30.78_watusi3_1.3.21_sl.ipa",
-      "size": 192820018
+      "size": 210883135
     },
     {
       "id": "SMB-SL-Duplicate",
@@ -184539,6 +184584,15 @@
         }
       },
       "versions": [
+        {
+          "version": "26.49.75",
+          "marketingVersion": "2.0",
+          "date": "2026-12-20T16:35:23+00:00",
+          "localizedDescription": "This update contains the following changes:\n\n- Bug fixes and compatibility updates for 26.49.\n- New WhatsApp Flags: turn on WhatsApp's hidden and unreleased features. Search every flag, try ready-made picks in Try These, see what a screen uses with Watch a Screen, and share your flags with a link. In Settings > WhatsApp Flags\n- New Media Quality: send sharper photos and videos in chats and status (up to 4K video). Pick Standard, High or Max, or set each limit yourself. Wi-Fi Only and Always Send in HD options. In Settings > Media > Media Quality\n- New Contact Lists: make your own lists of people (like Family) and use them in any feature’s contact list. Edit a list once and every feature using it updates. Add someone from their Contact Info › Add to Contact List.\n- New Translation: translate messages inside the bubble, auto-translate chats, and translate your reply as you type. Use Apple's on-device translation, Google, or your own Claude, OpenAI or Gemini key. In Settings > Chats Add-ons > Translation\n- New Voice Changer: change your voice in calls (pick it from the call button) and in voice notes before you send them. In Settings > Voice Changer\n- Statuses Filter: pick whose statuses to show from the filter button: My Filter, a Contact List, Pinned or Everyone. Your pick is remembered and its name shows on the button. Viewed, Muted, Group and Channel statuses can be toggled there too\n- Statuses Filter: hold someone's status in the Updates tab or the Statuses Bar › Filter to hide them, add them to a Contact List, or show only one of their lists. New Snooze hides them for a day, a week or until they post again. Undo hiding or snoozing from the banner\n- Message Scheduler: new Send With WhatsApp hands schedules to WhatsApp's own scheduled messages, so they send on time even with your phone off or WhatsApp closed. Unsend or edit them from Watusi\n- Direct Update: new Name & Icon gives WhatsApp your own name and icon (from your photos), or disguises it as Calculator, Notes, Weather and more. Updates keep it.\n- Backups: new Restore All restores every item from Google Drive at once (pick the device, untick what you don't want)\n- Sticker Studio: tapping a sticker now shows a Watusi button to edit it in Sticker Studio or add it to a Studio pack\n- New Hold Call Buttons: hold a call button in a chat, Contact Info or Calls to choose Phone Call, FaceTime, Message or Copy Number, or call right away. A tap still makes a WhatsApp call. In Settings > Calls\n- Ask Before Calling: Phone Call no longer shows for contacts whose number WhatsApp hides, so it can't dial a wrong number\n- Backups: WhatsApp backups now also keep your stickers, saved GIFs, custom chat wallpaper, quick reply attachments and WhatsApp's own settings, like WhatsApp's iCloud backup\n- Info pages: the Read, Typing and Recording buttons now match WhatsApp's new round buttons. A filled button means it's on\n- Locks: new Use Face ID switch for each lock (Protection, Hidden Chats, Message Tools, Media Vault). Turn it off to open that lock with its passcode only\n- Full Screenshot: choose the last 25, 50 or 100 messages, or from where you are to the newest. Fixed repeated or missing messages and blank photos, GIFs and stickers. Very long chats save as several images\n- Notifications: Pill notifications now sit centered at their text width instead of stretching edge to edge, stacked ones line up, and banners are at most 500pt wide on iPad\n- Custom Chat Actions: fixed the actions missing from WhatsApp's new attach menu that some accounts have\n- Media Vault: removing the passcode now asks for it first\n- Quick Controls: fixed it missing from the long-press menu of archived chats\n- Message History: Keep For can now be set for only some chats without removing kept messages from every chat first\n- Shortcuts & Links: Copy Link on a setting now opens from any chat app and shows the setting's name. Copy App Link and the app switch links are for Shortcuts\n- Shortcuts & Links: new links to turn Watusi off and back on, for Focus and time automations that switch to plain WhatsApp\n- Message Tools: new Passcode and Decoy Passcode. The decoy opens Message Tools with no changed or added messages in it\n- Hide Read Receipts: fixed blue ticks being sent when replying from a notification or using Mark as Read\n- Backups: fixed restoring a WhatsApp backup with two numbers signed in putting one number's chats into the other's\n- About On Chat: now a small glass pill under the chat header on WhatsApp's Liquid Glass design\n- Audio trimmers (Send Audio, ringtones, stickers): quiet audio now shows a full-height waveform\n- Call Recording: new 1080p quality for video calls\n- Backups: choose which backup notifications you get (All, Only Problems or Off) in Notifications > General Notifications\n- Statuses Bar: fixed My Status showing the other account's photo after switching accounts\n- Linking: fixed Share QR Code saying the QR code isn't ready before you sign in to Watusi\n- Upload to Video Note: fixed the sheet being cut off on iPad, hiding the source buttons and Send\n- Tab Bar: fixed the editor showing no tabs, and changes doing nothing, with WhatsApp's new tab bar\n- Hide Read Receipts: removed Send for Voice Messages. Voice messages you play now stay hidden too, and still show as played once you send your blue ticks\n- Message History: messages deleted for everyone show the 🚫 icon again in chats, instead of an X\n- Themes: fixed the mic button keeping WhatsApp's colour when a chat opens with WhatsApp's Liquid Glass chat bar\n\nBased on base app 26.49.75.",
+          "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-6o6on/com.fouadraheb.watusiSMB_26.49.75_watusi_2.0_sl.ipa",
+          "size": 220791240,
+          "buildVersion": "26.49.75"
+        },
         {
           "version": "26.47.74",
           "marketingVersion": "1.2",
@@ -184721,13 +184775,13 @@
           "buildVersion": "26.2.74"
         }
       ],
-      "version": "26.47.74",
-      "versionDate": "2026-12-07",
+      "version": "26.49.75",
+      "versionDate": "2026-12-20",
       "versionDescription": "",
       "fullDate": "20260805222207",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1796672928952-5yjbx/com.fouadraheb.watusiSMB_26.47.74_watusi_1.2_sl.ipa",
+      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-6o6on/com.fouadraheb.watusiSMB_26.49.75_watusi_2.0_sl.ipa",
       "down": "https://fouadraheb.com/dl/storage/ipa/1786012073109-rwea7/com.fouadraheb.watusiSMB_26.30.78_watusi3_1.3.21_sl.ipa",
-      "size": 201683226
+      "size": 220791240
     },
     {
       "appPermissions": {
@@ -191538,12 +191592,12 @@
       "type": 1,
       "bundleID": "com.giants-software.fs23",
       "bundleIdentifier": "com.giants-software.fs23",
-      "version": "1.7",
-      "versionDate": "2026-07-17",
+      "version": "1.7.0",
+      "versionDate": "2026-12-20",
       "fullDate": "20260717214346",
-      "size": 1096928557,
+      "size": 1096797603,
       "down": "https://appstore.sidelix.vip/download-repo-source/2258",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2258",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/334/app_324_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2495",
       "appstore_download_count": 279,
       "developerName": "sidelix",
@@ -191559,6 +191613,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "1.7.0",
+          "buildVersion": "4.16.61",
+          "date": "2026-12-20T14:10:57-05:00",
+          "localizedDescription": "Farming Simulator 23 Mobile v1.7.0 (1.02 GB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/334/app_324_nabzclan_sidelix.ipa",
+          "size": 1096797603,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "1.7",
           "date": "2026-07-17",
@@ -194561,12 +194624,12 @@
       "type": 1,
       "bundleID": "com.stephangauch.BimmerDash",
       "bundleIdentifier": "com.stephangauch.BimmerDash",
-      "version": "5.0.5",
-      "versionDate": "2026-05-19",
+      "version": "4.7",
+      "versionDate": "2026-12-20",
       "fullDate": "20260519084031",
-      "size": 27677087,
+      "size": 25176277,
       "down": "https://appstore.sidelix.vip/download-repo-source/2006",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2006",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/333/app_323_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2243",
       "appstore_download_count": 436,
       "developerName": "sidelix",
@@ -194583,6 +194646,15 @@
       ],
       "versions": [
         {
+          "version": "4.7",
+          "buildVersion": "10805",
+          "date": "2026-12-20T14:04:08-05:00",
+          "localizedDescription": "BimmerLink v4.7 (24.01 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/333/app_323_nabzclan_sidelix.ipa",
+          "size": 25176277,
+          "minOSVersion": "10.0"
+        },
+        {
           "version": "5.0.5",
           "date": "2026-05-19",
           "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2006",
@@ -194597,12 +194669,12 @@
       "type": 1,
       "bundleID": "com.bimmerlink.BimmerLinkCoder",
       "bundleIdentifier": "com.bimmerlink.BimmerLinkCoder",
-      "version": "4.4",
-      "versionDate": "2026-05-19",
+      "version": "4.3",
+      "versionDate": "2026-12-20",
       "fullDate": "20260519083906",
-      "size": 80349367,
+      "size": 72145789,
       "down": "https://appstore.sidelix.vip/download-repo-source/2007",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2007",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/332/app_322_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2244",
       "appstore_download_count": 520,
       "developerName": "sidelix",
@@ -194618,6 +194690,15 @@
         "Tweaked App"
       ],
       "versions": [
+        {
+          "version": "4.3",
+          "buildVersion": "14092",
+          "date": "2026-12-20T14:03:47-05:00",
+          "localizedDescription": "BimmerCode v4.3 (68.80 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/332/app_322_nabzclan_sidelix.ipa",
+          "size": 72145789,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "4.4",
           "date": "2026-05-19",
@@ -195146,12 +195227,12 @@
       "type": 1,
       "bundleID": "net.tampermonkey.SafariWebExt",
       "bundleIdentifier": "net.tampermonkey.SafariWebExt",
-      "version": "5.4.6229",
-      "versionDate": "2026-03-27",
+      "version": "5.3.6220",
+      "versionDate": "2026-12-20",
       "fullDate": "20260327014919",
-      "size": 2416180,
+      "size": 5031062,
       "down": "https://appstore.sidelix.vip/download-repo-source/1981",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1981",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/331/app_321_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2218",
       "appstore_download_count": 893,
       "developerName": "sidelix",
@@ -195167,6 +195248,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "5.3.6220",
+          "buildVersion": "1",
+          "date": "2026-12-20T14:00:34-05:00",
+          "localizedDescription": "Tampermonkey v5.3.6220 (4.80 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/331/app_321_nabzclan_sidelix.ipa",
+          "size": 5031062,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "5.4.6229",
           "date": "2026-03-27",
@@ -200583,14 +200673,32 @@
     {
       "name": "Shadowrocket",
       "bundleIdentifier": "com.liguangming.Shadowrocket",
-      "version": "2.2.93",
-      "versionDate": "2026-11-16",
-      "size": 24073937,
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/6/app_6_nabzclan_sidelix.ipa",
+      "version": "Pending",
+      "versionDate": "2026-12-20",
+      "size": 26666960,
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/339/app_6_nabzclan_sidelix.ipa",
       "developerName": "Qamislo - Apps",
       "localizedDescription": "This link allow to use or potentially unlock the premium functions of many applications. Use only if you're well-versed with the process.\nLast updated: 12-19-2023\nStatus: ⚠️",
       "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.liguangming.Shadowrocket.png",
       "versions": [
+        {
+          "version": "Pending",
+          "buildVersion": "3445",
+          "date": "2026-12-20T14:14:13-05:00",
+          "localizedDescription": "Shadowrocket (Free paid) vPending (Downloading...) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/339/app_6_nabzclan_sidelix.ipa",
+          "size": 26666960,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "2.2.93",
+          "buildVersion": "1",
+          "date": "2026-11-16T06:27:27-05:00",
+          "localizedDescription": "Shadowrocket (Free paid) v2.2.93 (22.96 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/6/app_6_nabzclan_sidelix.ipa",
+          "size": 26666960,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "2.2.93",
           "buildVersion": "3445",
@@ -207647,11 +207755,11 @@
       "bundleID": "com.sigma-team.AlienShooter",
       "bundleIdentifier": "com.sigma-team.AlienShooter",
       "version": "1.2.4",
-      "versionDate": "2026-09-30",
+      "versionDate": "2026-12-20",
       "fullDate": "20260930232928",
-      "size": 49553835,
+      "size": 49857242,
       "down": "https://appstore.sidelix.vip/download-repo-source/2415",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2415",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/338/app_328_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2651",
       "appstore_download_count": 3,
       "developerName": "sidelix",
@@ -207667,6 +207775,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "1.2.4",
+          "buildVersion": "620",
+          "date": "2026-12-20T14:12:04-05:00",
+          "localizedDescription": "Alien Shooter - Survive v1.2.4 (47.55 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/338/app_328_nabzclan_sidelix.ipa",
+          "size": 49857242,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "1.2.4",
           "date": "2026-09-30",
@@ -207872,17 +207989,25 @@
       "type": 1,
       "bundleID": "com.chromanoir.Zeit",
       "bundleIdentifier": "com.chromanoir.Zeit",
-      "version": "3.5.0",
-      "versionDate": "2026-12-16",
+      "version": "3.5.1",
+      "versionDate": "2026-12-20",
       "fullDate": "20261006004205",
-      "size": 62550492,
+      "size": 62597103,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-10-2026/Halide_3.2.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Halide_3.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/Halide_3.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.chromanoir.Zeit.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.chromanoir.Zeit.png",
       "versions": [
+        {
+          "version": "3.5.1",
+          "date": "2026-12-20",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/Halide_3.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 62597103,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "3.5.1"
+        },
         {
           "version": "3.5.0",
           "date": "2026-12-16",
@@ -213924,6 +214049,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "0.17.1",
+          "buildVersion": "0.17.1",
+          "date": "2026-12-20T13:55:23-05:00",
+          "localizedDescription": "Voxel (Minecraft Java Edition) v0.17.1 (65.22 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/327/app_295_nabzclan_sidelix.ipa",
+          "size": 68391380,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.17.0",
           "buildVersion": "0.17.0",
           "date": "2026-12-19T20:52:01-05:00",
@@ -213931,6 +214065,15 @@
           "downloadURL": "https://appstore.sidelix.vip/repos/download/303/app_295_nabzclan_sidelix.ipa",
           "size": 68329777,
           "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.17.0",
+          "buildVersion": "1",
+          "date": "2026-12-19T20:52:01-05:00",
+          "localizedDescription": "Voxel (Minecraft Java Edition) v0.17.0 (65.16 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/303/app_295_nabzclan_sidelix.ipa",
+          "size": 68391380,
+          "minOSVersion": "14.0"
         }
       ],
       "appPermissions": {
@@ -213941,11 +214084,11 @@
           "NSPhotoLibraryUsageDescription": "Voxel uses your photo library to import custom Minecraft skins."
         }
       },
-      "version": "0.17.0",
-      "versionDate": "2026-12-19",
+      "version": "0.17.1",
+      "versionDate": "2026-12-20",
       "versionDescription": "Voxel (Minecraft Java Edition) v0.17.0 (65.16 MB) — Sidelix App Store release.",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/303/app_295_nabzclan_sidelix.ipa",
-      "size": 68329777,
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/327/app_295_nabzclan_sidelix.ipa",
+      "size": 68391380,
       "type": 1,
       "badges": [
         {
@@ -213991,6 +214134,560 @@
       "releaseType": "added",
       "addedDate": "2026-12-19T20:52:01-05:00",
       "updatedDate": "2026-12-19T20:52:01-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Kingdom Rush 5: Alliance TD+ (Apple Arcade)",
+      "bundleIdentifier": "com.ironhidegames.kingdomrush.alliance.universal.premium",
+      "developerName": "Ironhide S.A.",
+      "subtitle": "With greater power and menace than ever before, Kingdom Rush 5: Alliance brings forth a fresh, exhilarating ex",
+      "localizedDescription": "With greater power and menace than ever before, Kingdom Rush 5: Alliance brings forth a fresh, exhilarating experience, building upon the lightning-paced and captivating gameplay that propelled its predecessors to award-winning status.\n\nWhile a formidable evil emerges, an unexpected alliance is taking shape! It will take the finest warriors of Linirea and the relentless Dark Army to stop it. Beware! Though they may journey side by side the ever-changing winds of fate could swiftly alter their course.\n\r\n\n\r\n\n\r\nPrepare to harness the formidable might of dual heroes on the battlefield!\n\r\nYES, now you can play not only with one dragon but with TWO! Double the fire-breathing fun, double the chaos—just make sure they don't argue over who gets to hoard the most gold!\n\r\nAll the heavy hitters like Paladins, Archers, Mages, Necromancers, and a bunch more are yours to boss around. But watch out; they might start arguing about who the real hero of the party is while the enemies sneak by!\n\r\nAre you poised for the ultimate clash? Embark on an epic journey alongside the brave warriors of Linirea and the relentless Dark Army as they unite to conquer a colossal foe.\n\r\n\n\r\n\n\r\nFeatures:\n\r\n- 32 upgradeable characters\n\r\n- 17 Towers with special skills. You can create a wide range of strategies by utilizing towers such as those with accurate archers, lethal paladins, and even demon pits.\n\r\n- 15 Epic Heroes; now, you can play with 2 heroes in each stage, upgrading them to unleash all their power and abilities to bolster their defense. Who knew heroes could be such close roommates? It's like a buddy comedy with more magic and monsters!\n\r\n- Face action-packed challenges across 5 different exotic landscapes\n\r\n- 22 Campaign stages, with different terrains and challenges. Explore diverse landscapes while defending against hordes of enemies. Each stage offers a new adventure!\n\r\n- 3 different game modes. Who doesn't love a good challenge?\n\r\n- 56+ Achievements, show off your skills, and unlock rewards!\n\r\n- 40+ different enemies to test your mettle: 4 enemy races and 5 epic boss fights. It's like a monster mash-up of epic proportions. Who will prevail: you or the baddies?\n\r\n- Easter eggs and the usual lighthearted humor of Ironhide. Because what's a game without a few hidden surprises and a good laugh?",
+      "iconURL": "https://apps.nabzclan.vip/images/1797793905_5171.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17977939056957468.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939052510523.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939052636962.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939051339112.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939058290529.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939068527707.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939062140664.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17977939056957468.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939052510523.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939052636962.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939051339112.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939058290529.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939068527707.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939062140664.webp"
+      ],
+      "versions": [
+        {
+          "version": "7.00.62",
+          "buildVersion": "1",
+          "date": "2026-12-20T14:11:45-05:00",
+          "localizedDescription": "Kingdom Rush 5: Alliance TD+ (Apple Arcade) v7.00.62 (916.81 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/336/app_326_nabzclan_sidelix.ipa",
+          "size": 961342600,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Gamepad connection",
+          "NSBluetoothPeripheralUsageDescription": "Gamepad connection",
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "7.00.62",
+      "versionDate": "2026-12-20",
+      "versionDescription": "Kingdom Rush 5: Alliance TD+ (Apple Arcade) v7.00.62 (916.81 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/336/app_326_nabzclan_sidelix.ipa",
+      "size": 961342600,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "latest",
+          "label": "Latest Version",
+          "color": "#2ecc71",
+          "icon": "checkmark.seal.fill"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.ironhidegames.kingdomrush.alliance.universal.premium",
+        "latest_version": "7.00.62",
+        "repo_version": "7.00.62",
+        "up_to_date": true,
+        "update_available": false,
+        "status": "up_to_date",
+        "price": "Free",
+        "is_paid": false,
+        "store_url": "https://apps.apple.com/us/app/kingdom-rush-5-alliance-td/id6741771054",
+        "release_date": "2026-03-16T19:06:08Z",
+        "checked_at": "2026-12-20T14:21:09-05:00",
+        "track_id": 6741771054,
+        "track_name": "Kingdom Rush 5: Alliance TD+"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-20T14:07:46-05:00",
+      "updatedDate": "2026-12-20T14:11:46-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Alien Shooter - The Beginning",
+      "bundleIdentifier": "com.sigma-team.alienshootermobile",
+      "developerName": "SIGMA TEAM COMPANY LIMITED",
+      "subtitle": "\"With a wonderful array of weapons, non-stop action, splendid graphics, eerie music and a wonderful adventure",
+      "localizedDescription": "\"With a wonderful array of weapons, non-stop action, splendid graphics, eerie music and a wonderful adventure setting, Alien Shooter is a game that delivers on every front.\" - Game Tunnel\n\nLegendary PC Alien Shooter is now available on your iPhone, iPad and iPod touch!\n\r\n\n\r\nDeserted military complex. Hordes of merciless creatures. Here you are. Your mission is simple – clear the base so there are just dead monsters' corpses left around. \n\r\n \n\r\n - burst through 10 missions and find out the reason of alien invasion!\n\r\n - Enjoy user friendly control schemes with auto-aim option available!\n\r\n - stand up to the huge crowds of monsters appearing on one screen at a time\n\r\n - level up, try out superhuman fighting abilities in an intense battle \n\r\n - corpses of the monsters eliminated do not disappear - check out what happens at the end of every level!\n\r\n - compete with the gamers from all over the world use Game Center!\n\r\n\n\r\nMow them down and stay alive!\n\r\n\n\r\n\n\r\nREVIEWS:\n\r\n\n\r\n - \"A thoroughly enjoyable game, I totally recommend it.\" - binaryjoy.co.uk\n\r\n\n\r\n- \"It's hard to stop once you start.\" - AG.ru\n\r\n\n\r\n- \"All in all, I highly recommend Alien Shooter, especially if you loved the old Doom by ID's because, although substantially different, they share the same frenzy and the same immediacy of play. Definitely a great title.\" - retrogaminghistory.com\n\r\n\n\r\n\"Step forward Alien Shooter, which in the absence of any empirical studies, I'm happy to stake has a higher body count than all the Dooms, Dukes and Gauntlets put together. It's also a bloody good game with an arsenal of weapons any FPS would be proud of.\" - PC Zone Magazine\n\r\n\n\r\nCUSTOMER REVIEWS:\n\r\n\n\r\nby earthcreator\n\r\na really good game, totally old school and totally classic \n\r\n\n\r\nby Alien Gonzo\n\r\nAlien Shooter is the best! It is full of action and it just keeps coming at you, you can hardly stop playing until you complete the game. The harder it gets the more you will try.\n\r\n\n\r\nby I Ain't Afraid of No Aliens\n\r\nAlien Shooter is a MUST HAVE for people who can stand a 'little' bit of gore, blood, bodies and a horror scene.\n\r\n\n\r\nby Gaming Grownup\n\r\nGo Ahead - Have Some Grownup Fun.",
+      "iconURL": "https://apps.nabzclan.vip/images/1797793900_6637.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17977939007312312.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939009308711.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939006388499.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939006279146.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17977939007312312.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939009308711.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939006388499.webp",
+        "https://apps.nabzclan.vip/screenshots/17977939006279146.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.2.7",
+          "buildVersion": "2015",
+          "date": "2026-12-20T14:11:40-05:00",
+          "localizedDescription": "Alien Shooter - The Beginning v1.2.7 (58.33 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/337/app_327_nabzclan_sidelix.ipa",
+          "size": 61164186,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.2.7",
+      "versionDate": "2026-12-20",
+      "versionDescription": "Alien Shooter - The Beginning v1.2.7 (58.33 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/337/app_327_nabzclan_sidelix.ipa",
+      "size": 61164186,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "latest",
+          "label": "Latest Version",
+          "color": "#2ecc71",
+          "icon": "checkmark.seal.fill"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($4.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.sigma-team.alienshootermobile",
+        "latest_version": "1.2.7",
+        "repo_version": "1.2.7",
+        "up_to_date": true,
+        "update_available": false,
+        "status": "up_to_date",
+        "price": "$4.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/alien-shooter-the-beginning/id616415678",
+        "release_date": "2016-05-12T19:18:25Z",
+        "checked_at": "2026-12-20T15:21:10-05:00",
+        "track_id": 616415678,
+        "track_name": "Alien Shooter - The Beginning"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-20T14:11:14-05:00",
+      "updatedDate": "2026-12-20T14:11:40-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Kingdom Two Crowns",
+      "bundleIdentifier": "se.raw-fury.kingdom-two-crown",
+      "developerName": "Raw Fury",
+      "subtitle": "A shroud of mystery envelops these uncharted medieval lands where ancient monuments, relics and mythical creat",
+      "localizedDescription": "A shroud of mystery envelops these uncharted medieval lands where ancient monuments, relics and mythical creatures await. Echoes of bygone eras speak of past greatness and in Kingdom Two Crowns, part of the award-winning franchise Kingdom, you embark on an adventure as the Monarch. In this side-scrolling journey atop your steed, you recruit loyal subjects, build your Kingdom and protect your crown from the Greed, monstrous creatures looking to steal your Kingdom's treasures.\n\nBUILD\n\r\nLay the foundation of a mighty Kingdom with towering walls, protecting towers while cultivating prosperity through building farms and recruiting villagers. In Kingdom Two Crowns expanding and growing your Kingdom grants access to new units and technologies. \n\r\n\n\r\nEXPLORE\n\r\nVenture into the unknown beyond the protection of your borders, through secluded forests and ancient ruins to seek treasures and hidden knowledge to aid your quest. Who knows what legendary artifacts or mythological beings you will find. \n\r\n\n\r\nDEFEND\n\r\nAs the night falls, shadows come to life and the monstrous Greed assault your kingdom. Rally your troops, muster your courage, and steel yourself, for each night will demand ever-growing feats of tactical mastermind. Deploy archers, knights, siege weapons, and even newfound Monarch abilities and artifacts to hold against the waves of Greed. \n\r\n\n\r\nCONQUER\n\r\nAs the Monarch, lead assaults against the source of the Greed to secure your islands. Send your groups of soldiers to clash with the enemy. A word of caution: make sure your troops are prepared and sufficient in numbers, as the Greed will not go down without a fight. \n\r\n\n\r\nUNCHARTED ISLES\n\r\nKingdom Two Crowns is an evolving experience that includes several free content updates:\n\r\n\n\r\n• Shogun: Journey to lands inspired by the architecture and culture of feudal Japan. Play as the mighty Shogun or Onna-bugeisha, enlist the ninja, lead your soldiers to battle atop the mythological Kirin, and form new strategies as you brave the Greed hiding in thick bamboo forests. \n\r\n\n\r\n• Dead Lands: Enter the dark lands of Kingdom. Play as unique Monarchs, including the Shardbinder Miriam, with powerful traits from the gothic horror action-RPG Bloodstained. \n\r\n\n\r\n• Challenge Islands: Representing the greatest challenge ever seen for hardened veteran monarchs. Take on five challenges with different rules and objectives. Can you survive long enough to claim the gold crown? \n\r\n\n\r\nAdditional DLC available via in-app purchase:\n\r\n\n\r\n• Norse Lands: Set in a domain inspired by Norse Viking culture 1000 C.E, the Norse Lands DLC is a full new campaign that expands the world of Kingdom Two Crowns with a unique setting to build, defend, explore, and conquer.\n\r\n\n\r\n• Call of Olympus: Explore islands of ancient legends and mythos, seek the favors of the gods to challenge and defend against Greed of epic scales in this major expansion. \n\r\n\n\r\nYour adventure is only the beginning. Oh Monarch, stay vigilant for dark nights are still to come, protect your crown!",
+      "iconURL": "https://apps.nabzclan.vip/images/1797793601_6221.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17977936017498812.webp",
+        "https://apps.nabzclan.vip/screenshots/17977936016722829.webp",
+        "https://apps.nabzclan.vip/screenshots/17977936028770131.webp",
+        "https://apps.nabzclan.vip/screenshots/17977936027633689.webp",
+        "https://apps.nabzclan.vip/screenshots/17977936024141037.webp",
+        "https://apps.nabzclan.vip/screenshots/17977936029797937.webp",
+        "https://apps.nabzclan.vip/screenshots/17977936024376768.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17977936017498812.webp",
+        "https://apps.nabzclan.vip/screenshots/17977936016722829.webp",
+        "https://apps.nabzclan.vip/screenshots/17977936028770131.webp",
+        "https://apps.nabzclan.vip/screenshots/17977936027633689.webp",
+        "https://apps.nabzclan.vip/screenshots/17977936024141037.webp",
+        "https://apps.nabzclan.vip/screenshots/17977936029797937.webp",
+        "https://apps.nabzclan.vip/screenshots/17977936024376768.webp"
+      ],
+      "versions": [
+        {
+          "version": "2.3.0",
+          "buildVersion": "23066",
+          "date": "2026-12-20T14:06:32-05:00",
+          "localizedDescription": "Kingdom Two Crowns v2.3.0 (1.29 GB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/330/app_320_nabzclan_sidelix.ipa",
+          "size": 1381082094,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "2.3.0",
+      "versionDate": "2026-12-20",
+      "versionDescription": "Kingdom Two Crowns v2.3.0 (1.29 GB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/330/app_320_nabzclan_sidelix.ipa",
+      "size": 1381082094,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "needs_update",
+          "label": "Needs Update (v2.4.7)",
+          "color": "#f39c12",
+          "icon": "arrow.triangle.2.circlepath"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($6.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "se.raw-fury.kingdom-two-crown",
+        "latest_version": "2.4.7",
+        "repo_version": "2.3.0",
+        "up_to_date": false,
+        "update_available": true,
+        "status": "update_available",
+        "price": "$6.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/kingdom-two-crowns/id1477991646",
+        "release_date": "2026-12-17T21:53:01Z",
+        "checked_at": "2026-12-20T14:21:09-05:00",
+        "track_id": 1477991646,
+        "track_name": "Kingdom Two Crowns"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-20T13:59:58-05:00",
+      "updatedDate": "2026-12-20T14:06:42-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Castlevania: SotN",
+      "bundleIdentifier": "jp.konami.epjCastlevania2.312",
+      "developerName": "KONAMI",
+      "subtitle": "The iconic game from the beloved Castlevania series finally comes to mobile. This direct port of the classic c",
+      "localizedDescription": "The iconic game from the beloved Castlevania series finally comes to mobile. This direct port of the classic console action RPG lets you jump, dash and slash your way through Dracula’s vast castle as Alucard while encountering a unique array of enemies and characters along the way.\n\nRediscover the world of Castlevania with one of its original groundbreaking games and renowned music and graphics.\n\r\n\n\r\n□Features\n\r\n\n\r\nFully compatible with game controllers\n\r\n\n\r\nNew continue feature\n\r\n\n\r\nUnlock achievements with hard-fought battle milestones\n\r\n\n\r\nAvailable in 6 languages: English, Japanese, German, French, Italian, Spanish",
+      "iconURL": "https://apps.nabzclan.vip/images/1797733184_2807.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17977331845255874.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331845033331.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331847886638.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331844219047.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331841871369.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331847671194.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331846500359.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17977331845255874.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331845033331.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331847886638.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331844219047.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331841871369.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331847671194.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331846500359.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.0.5",
+          "buildVersion": "49",
+          "date": "2026-12-19T21:19:43-05:00",
+          "localizedDescription": "Castlevania: SotN v1.0.5 (229.66 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/320/app_312_nabzclan_sidelix.ipa",
+          "size": 240818514,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.0.5",
+      "versionDate": "2026-12-19",
+      "versionDescription": "Castlevania: SotN v1.0.5 (229.66 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/320/app_312_nabzclan_sidelix.ipa",
+      "size": 240818514,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "sideload_exclusive",
+          "label": "Exclusive / Sideload",
+          "color": "#8e44ad",
+          "icon": "sparkles"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid App Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": false,
+        "bundleIdentifier": "jp.konami.epjCastlevania2.312",
+        "latest_version": null,
+        "repo_version": "1.0.5",
+        "up_to_date": null,
+        "update_available": false,
+        "status": "custom_sideload",
+        "price": null,
+        "is_paid": false,
+        "store_url": null,
+        "release_date": null,
+        "checked_at": "2026-12-20T15:21:11-05:00"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-19T21:18:33-05:00",
+      "updatedDate": "2026-12-19T21:19:44-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "FLStudioMobile (Hacked)",
+      "bundleIdentifier": "com.imageline.FLStudioMobileHD.262",
+      "developerName": "NabzClan",
+      "subtitle": "Hack feature: In-App Purchases Unlocked",
+      "localizedDescription": "Hack feature: In-App Purchases Unlocked\n\nAbout FLStudioMobile\n\nCreate and save complete multi-track music projects on your iPad, iPhone or Mac. Record, sequence, edit, mix and render complete songs.\n\nFEATURE HIGHLIGHTS\n\n* Audio recording, track-length stem/wav import\n\n* Browse sample and presets with preview\n\n* Effects modules (see Included Content)\n\n* Full-screen MacBook and iMac Trackpad and Mouse support.\n\n* High quality synthesizers, sampler, drum kits & sliced-loop beats\n\n* Instrument modules (see Included Content)\n\n* Load projects in the FL STUDIO** FREE Plugin version of this App\n\n* MIDI controller support (class compliant). Automation support.\n\n* MIDI file import and Export (Single-track or Multi-track)\n\n* Mixer: Per-track mute, solo, effect bus, pan and volume adjustment\n\n* Piano roll. Edit notes or capture recorded performances.\n\n* Save and load WAV, MP3, AAC*, FLAC, MIDI\n\n* Share your songs via Wi-Fi or Cloud to other Mobile 3 installations\n\n* Step sequencer\n\n* User interface configurable with all screen resolutions and sizes.\n\n* Virtual piano-keyboard & Drumpads\n\n* IAA App support (In/Out), Audiobus support (In/Out)\n\n* Audio recording (external and internal sources)\n\n* Share your songs via Sync to other Mobile 3 devices / installations\n\n* Load your projects in the FL STUDIO* FREE 'Plugin' Version of this App#\n\nIN APP PURCHASES & INCLUDED CONTENT\n\nFL Studio Mobile includes in-app purchases for the DirectWave sample player. You can install your own samples and don’t need to buy content.\n\nAll Instrument modules are included: Drum Sampler, DirectWave Sample Player, GMS (Groove Machine Synth), Transistor Bass, MiniSynth & SuperSaw.\n\nAll Effect modules are included: Analyzer (visual), Auto Ducker, Auto-Pitch (pitch correction), Chorus, Compressor, Limiter, Distortion, Parametric Equalizer, Graphic Equalizer, Flanger, Reverb, Tuner (Guitar/Vocal/Inst), High-Pass/Low-Pass/Band-Pass/Formant (Vox) Filters, Delays, Phaser and Stereoizer.\n\nIncluded Drum Samples: Cymbals, Hats, Kicks, Snares, Toms, Percussion, Risers, SFX\n\nIncluded DirectWave Instruments: Guitars, Keyboards, Orchestral, Synth, Bass, Synth Keyboards, Synth Leads, Synth Pads, Sliced, Drums, Drum Kits and Effects.\n\nIncluded MiniSynth Presets: Bass, Keys, Leads, Pads, SFX, Synths\n\nIncluded SuperSaw Presets: Arps, Bass, Bells, SFX, Leads, Pads, Sequences, Synths\n\nWANT TO TRY BEFORE YOU BUY?\n\nInstall FL STUDIO 20 for macOS / Windows and you can use the FL Studio Mobile Plugin. This is identical to the App, as a plugin inside FL Studio. Get it here: http://www.image-line.com/downloads/flstudiodownload.html\n\nMANUAL / TRAINING / VIDEOS\n\nhttp://support.image-line.com/redirect/flstudiomobile_help\n\nhttp://support.image-line.com/redirect/flstudiomobile_videos\n\nSUPPORT\n\nPlease help us to help you! In the App, tap 'Help > Users & Support Forums' to register FL Studio Mobile to your Image-Line account and gain access to the forum. You can then report bugs, make feature requests and access free downloadable content: http://support.image-line.com/redirect/flmobile_forum",
+      "iconURL": "https://apps.nabzclan.vip/images/1795965829_1711.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17959658296880185.webp",
+        "https://apps.nabzclan.vip/screenshots/17959658299212417.webp",
+        "https://apps.nabzclan.vip/screenshots/17959658293176674.webp",
+        "https://apps.nabzclan.vip/screenshots/17959658295239292.webp",
+        "https://apps.nabzclan.vip/screenshots/17959658299420729.webp",
+        "https://apps.nabzclan.vip/screenshots/17959658294095362.webp",
+        "https://apps.nabzclan.vip/screenshots/17959658294624076.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17959658296880185.webp",
+        "https://apps.nabzclan.vip/screenshots/17959658299212417.webp",
+        "https://apps.nabzclan.vip/screenshots/17959658293176674.webp",
+        "https://apps.nabzclan.vip/screenshots/17959658295239292.webp",
+        "https://apps.nabzclan.vip/screenshots/17959658299420729.webp",
+        "https://apps.nabzclan.vip/screenshots/17959658294095362.webp",
+        "https://apps.nabzclan.vip/screenshots/17959658294624076.webp"
+      ],
+      "versions": [
+        {
+          "version": "4.10.1",
+          "buildVersion": "1152",
+          "date": "2026-11-29T10:23:49-05:00",
+          "localizedDescription": "In-app purchases unlocked.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/258/app_262_nabzclan_sidelix.ipa",
+          "size": 375051890,
+          "minOSVersion": "12.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "FL Studio Mobile uses Bluetooth to discover Bluetooth MIDI devices.",
+          "NSBluetoothPeripheralUsageDescription": "FL Studio Mobile uses Bluetooth to discover Bluetooth MIDI devices.",
+          "NSLocalNetworkUsageDescription": "FL Studio Mobile uses networking to communicate with Audiobus and other music apps.",
+          "NSMicrophoneUsageDescription": "FL Studio Mobile uses the microphone for recording vocal &amp; instrument tracks."
+        }
+      },
+      "version": "4.10.1",
+      "versionDate": "2026-11-29",
+      "versionDescription": "In-app purchases unlocked.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/258/app_262_nabzclan_sidelix.ipa",
+      "size": 375051890,
+      "type": 1,
+      "badges": [
+        {
+          "key": "sideload_exclusive",
+          "label": "Exclusive / Sideload",
+          "color": "#8e44ad",
+          "icon": "sparkles"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid App Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": false,
+        "bundleIdentifier": "com.imageline.FLStudioMobileHD.262",
+        "latest_version": null,
+        "repo_version": "4.10.1",
+        "up_to_date": null,
+        "update_available": false,
+        "status": "custom_sideload",
+        "price": null,
+        "is_paid": false,
+        "store_url": null,
+        "release_date": null,
+        "checked_at": "2026-12-20T15:21:15-05:00"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-11-29T10:23:18-05:00",
+      "updatedDate": "2026-11-29T10:23:49-05:00",
       "vipOnly": false,
       "vipMinTier": 0,
       "freeAccess": false,
