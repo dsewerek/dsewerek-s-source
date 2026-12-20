@@ -144163,17 +144163,26 @@
       "type": 2,
       "bundleID": "com.ndemiccreations.survivors",
       "bundleIdentifier": "com.ndemiccreations.survivors",
-      "version": "1.12.0",
-      "versionDate": "2026-07-18",
+      "version": "1.7.3",
+      "versionDate": "2026-12-19",
       "fullDate": "20250825205513",
-      "size": 123626212,
+      "size": 122872671,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-08-2025/AfterInc_1.6.1_Mods_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1906",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/313/app_305_nabzclan_sidelix.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Mods",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ndemiccreations.survivors.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ndemiccreations.survivors.png",
       "versions": [
+        {
+          "version": "1.7.3",
+          "buildVersion": "146754360",
+          "date": "2026-12-19T21:13:08-05:00",
+          "localizedDescription": "After Inc. v1.7.3 (117.18 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/313/app_305_nabzclan_sidelix.ipa",
+          "size": 122872671,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "1.12.0",
           "date": "2026-07-18",
@@ -191177,11 +191186,11 @@
       "bundleID": "com.gabama.monoposto",
       "bundleIdentifier": "com.gabama.monoposto",
       "version": "4.93",
-      "versionDate": "2026-07-18",
+      "versionDate": "2026-12-19",
       "fullDate": "20260718193408",
-      "size": 284674724,
+      "size": 283976388,
       "down": "https://appstore.sidelix.vip/download-repo-source/1823",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1823",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/323/app_315_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2060",
       "appstore_download_count": 988,
       "developerName": "sidelix",
@@ -191199,6 +191208,15 @@
       "versions": [
         {
           "version": "4.93",
+          "buildVersion": "1",
+          "date": "2026-12-19T21:22:49-05:00",
+          "localizedDescription": "Monoposto v4.93 (270.82 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/323/app_315_nabzclan_sidelix.ipa",
+          "size": 283976388,
+          "minOSVersion": "10.0"
+        },
+        {
+          "version": "4.93",
           "date": "2026-07-18",
           "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1823",
           "size": 284674724,
@@ -191213,11 +191231,11 @@
       "bundleID": "co.3909.papersplease",
       "bundleIdentifier": "co.3909.papersplease",
       "version": "1.4.12",
-      "versionDate": "2026-07-18",
+      "versionDate": "2026-12-19",
       "fullDate": "20260718193326",
-      "size": 30916527,
+      "size": 40525936,
       "down": "https://appstore.sidelix.vip/download-repo-source/2263",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2263",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/322/app_314_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2500",
       "appstore_download_count": 53,
       "developerName": "sidelix",
@@ -191233,6 +191251,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "1.4.12",
+          "buildVersion": "125",
+          "date": "2026-12-19T21:20:06-05:00",
+          "localizedDescription": "Papers, Please v1.4.12 (38.65 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/322/app_314_nabzclan_sidelix.ipa",
+          "size": 40525936,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "1.4.12",
           "date": "2026-07-18",
@@ -191320,12 +191347,12 @@
       "type": 1,
       "bundleID": "com.ndemiccreations.peaceinc",
       "bundleIdentifier": "com.ndemiccreations.peaceinc",
-      "version": "1.16",
-      "versionDate": "2026-07-18",
+      "version": "1.16.1",
+      "versionDate": "2026-12-19",
       "fullDate": "20260718192832",
-      "size": 130550471,
+      "size": 130016010,
       "down": "https://appstore.sidelix.vip/download-repo-source/2260",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2260",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/312/app_304_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2497",
       "appstore_download_count": 56,
       "developerName": "sidelix",
@@ -191341,6 +191368,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "1.16.1",
+          "buildVersion": "87144550",
+          "date": "2026-12-19T21:12:42-05:00",
+          "localizedDescription": "Rebel Inc. v1.16.1 (123.99 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/312/app_304_nabzclan_sidelix.ipa",
+          "size": 130016010,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "1.16",
           "date": "2026-07-18",
@@ -191925,11 +191961,11 @@
       "bundleID": "com.snowman.skatecitynewyork",
       "bundleIdentifier": "com.snowman.skatecitynewyork",
       "version": "1.82",
-      "versionDate": "2026-07-11",
+      "versionDate": "2026-12-19",
       "fullDate": "20260711202219",
-      "size": 397616150,
+      "size": 396536893,
       "down": "https://appstore.sidelix.vip/download-repo-source/2204",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2204",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/325/app_317_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2441",
       "appstore_download_count": 63,
       "developerName": "sidelix",
@@ -191945,6 +191981,15 @@
         "Apple - Arcade Games"
       ],
       "versions": [
+        {
+          "version": "1.82",
+          "buildVersion": "9819",
+          "date": "2026-12-19T21:25:25-05:00",
+          "localizedDescription": "Skate City: New York (Apple Arcade) v1.82 (378.17 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/325/app_317_nabzclan_sidelix.ipa",
+          "size": 396536893,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "1.82",
           "date": "2026-07-11",
@@ -192105,12 +192150,12 @@
       "type": 1,
       "bundleID": "com.andreasilliger.tinywingsarcade",
       "bundleIdentifier": "com.andreasilliger.tinywingsarcade",
-      "version": "1.2.1",
-      "versionDate": "2026-07-11",
+      "version": "1.2",
+      "versionDate": "2026-12-19",
       "fullDate": "20260711194350",
-      "size": 50330100,
+      "size": 48905873,
       "down": "https://appstore.sidelix.vip/download-repo-source/2202",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2202",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/324/app_316_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2439",
       "appstore_download_count": 75,
       "developerName": "sidelix",
@@ -192127,6 +192172,15 @@
       ],
       "versions": [
         {
+          "version": "1.2",
+          "buildVersion": "2",
+          "date": "2026-12-19T21:21:29-05:00",
+          "localizedDescription": "Tiny Wings+ (Apple Arcade) v1.2 (46.64 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/324/app_316_nabzclan_sidelix.ipa",
+          "size": 48905873,
+          "minOSVersion": "10.0"
+        },
+        {
           "version": "1.2.1",
           "date": "2026-07-11",
           "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2202",
@@ -192141,12 +192195,12 @@
       "type": 1,
       "bundleID": "net.triband.what-the-speed",
       "bundleIdentifier": "net.triband.what-the-speed",
-      "version": "5.19.0",
-      "versionDate": "2026-07-11",
+      "version": "6.3.1",
+      "versionDate": "2026-12-19",
       "fullDate": "20260711194334",
-      "size": 400431206,
+      "size": 839594803,
       "down": "https://appstore.sidelix.vip/download-repo-source/2201",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2201",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/309/app_301_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2438",
       "appstore_download_count": 64,
       "developerName": "sidelix",
@@ -192162,6 +192216,15 @@
         "Apple - Arcade Games"
       ],
       "versions": [
+        {
+          "version": "6.3.1",
+          "buildVersion": "1",
+          "date": "2026-12-19T21:07:58-05:00",
+          "localizedDescription": "WHAT THE CAR? (Apple Arcade) v6.3.1 (800.70 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/309/app_301_nabzclan_sidelix.ipa",
+          "size": 839594803,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "5.19.0",
           "date": "2026-07-11",
@@ -192275,12 +192338,12 @@
       "type": 1,
       "bundleID": "com.rac7.SneakySasquatch",
       "bundleIdentifier": "com.rac7.SneakySasquatch",
-      "version": "2.1.9",
-      "versionDate": "2026-07-11",
+      "version": "2.1.6",
+      "versionDate": "2026-12-19",
       "fullDate": "20260711193810",
-      "size": 340246961,
+      "size": 337640909,
       "down": "https://appstore.sidelix.vip/download-repo-source/2199",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2199",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/308/app_300_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2436",
       "appstore_download_count": 206,
       "developerName": "sidelix",
@@ -192296,6 +192359,15 @@
         "Apple - Arcade Games"
       ],
       "versions": [
+        {
+          "version": "2.1.6",
+          "buildVersion": "1031",
+          "date": "2026-12-19T21:08:35-05:00",
+          "localizedDescription": "Sneaky Sasquatch (Apple Arcade) v2.1.6 (322.00 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/308/app_300_nabzclan_sidelix.ipa",
+          "size": 337640909,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "2.1.9",
           "date": "2026-07-11",
@@ -196494,11 +196566,11 @@
       "bundleID": "com.rockstargames.gta3sa",
       "bundleIdentifier": "com.rockstargames.gta3sa",
       "version": "2.2.21",
-      "versionDate": "2025-10-30",
+      "versionDate": "2026-12-19",
       "fullDate": "20251030143609",
-      "size": 1916738551,
+      "size": 1921346242,
       "down": "https://appstore.sidelix.vip/download-repo-source/1876",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1876",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/319/app_311_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2113",
       "appstore_download_count": 21921,
       "developerName": "sidelix",
@@ -196514,6 +196586,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "2.2.21",
+          "buildVersion": "2025.0311.1526",
+          "date": "2026-12-19T21:27:11-05:00",
+          "localizedDescription": "Grand Theft Auto: San Andreas v2.2.21 (1.79 GB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/319/app_311_nabzclan_sidelix.ipa",
+          "size": 1921346242,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "2.2.21",
           "date": "2025-10-30",
@@ -205441,11 +205522,11 @@
       "bundleID": "com.playdigious.slimerancher",
       "bundleIdentifier": "com.playdigious.slimerancher",
       "version": "1.0.5",
-      "versionDate": "2026-08-21",
+      "versionDate": "2026-12-19",
       "fullDate": "20260821102244",
-      "size": 0,
+      "size": 514961835,
       "down": "https://appstore.sidelix.vip/download-repo-source/2376",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2376",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/306/app_298_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2612",
       "appstore_download_count": 7,
       "developerName": "sidelix",
@@ -205461,6 +205542,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "1.0.5",
+          "buildVersion": "75",
+          "date": "2026-12-19T21:03:15-05:00",
+          "localizedDescription": "Slime Rancher v1.0.5 (491.11 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/306/app_298_nabzclan_sidelix.ipa",
+          "size": 514961835,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "1.0.5",
           "date": "2026-08-21",
@@ -211575,16 +211665,25 @@
       "bundleID": "com.dedsec.mafia2",
       "bundleIdentifier": "com.dedsec.mafia2",
       "version": "1.2.16",
-      "versionDate": "2026-12-08",
+      "versionDate": "2026-12-19",
       "fullDate": "20261208030053",
-      "size": 49692808,
+      "size": 53737246,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/MafiaIIPORTbyfree_1.2.16_Unlocked_All_Functions_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/MafiaIIPORTbyfree_1.2.16_Unlocked_All_Functions_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/304/app_296_nabzclan_sidelix.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Unlocked All Functions",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dedsec.mafia2.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dedsec.mafia2.png",
       "versions": [
+        {
+          "version": "1.2.16",
+          "buildVersion": "136",
+          "date": "2026-12-19T20:54:52-05:00",
+          "localizedDescription": "Mafia 2 Port v1.2.16 (51.25 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/304/app_296_nabzclan_sidelix.ipa",
+          "size": 53737246,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.2.16",
           "date": "2026-12-08",
@@ -211612,6 +211711,15 @@
       ],
       "versions": [
         {
+          "version": "beta 1.1",
+          "buildVersion": "1.1.0",
+          "date": "2026-12-19T21:41:23-05:00",
+          "localizedDescription": "Ally AI vbeta 1.1 (5.74 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/326/app_271_nabzclan_sidelix.ipa",
+          "size": 6022878,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0 Beta",
           "buildVersion": "1.1.0",
           "date": "2026-12-14T14:39:04-05:00",
@@ -211619,6 +211727,15 @@
           "downloadURL": "https://appstore.sidelix.vip/repos/download/271/app_271_ally_ai_sidelix.ipa",
           "size": 5623919,
           "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0 Beta",
+          "buildVersion": "1",
+          "date": "2026-12-14T14:39:04-05:00",
+          "localizedDescription": "Beta 1.0 Release:\n• Native iOS & iPadOS shell for Ally AI with Live Voice & Vision Calls, animated avatars, and Living Memory.\n• Simultaneous Camera + HD Screen Share and Smart Friends Co-Call (Web & Native App join).\n• Hardened system-browser Sign in with NabzClan deep-link flow (allyai://auth).\n• Cross-device relay to control and inspect your paired Mac & Windows Ally Desktop right from your iPhone.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/271/app_271_ally_ai_sidelix.ipa",
+          "size": 5902772,
+          "minOSVersion": "14.0"
         }
       ],
       "appPermissions": {
@@ -211632,11 +211749,11 @@
           "NSScreenCaptureUsageDescription": "Ally AI needs Screen Recording access so you can share your displays and windows during live vision and friend calls."
         }
       },
-      "version": "1.0 Beta",
-      "versionDate": "2026-12-14",
+      "version": "beta 1.1",
+      "versionDate": "2026-12-19",
       "versionDescription": "Beta 1.0 Release:\n• Native iOS & iPadOS shell for Ally AI with Live Voice & Vision Calls, animated avatars, and Living Memory.\n• Simultaneous Camera + HD Screen Share and Smart Friends Co-Call (Web & Native App join).\n• Hardened system-browser Sign in with NabzClan deep-link flow (allyai://auth).\n• Cross-device relay to control and inspect your paired Mac & Windows Ally Desktop right from your iPhone.",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/271/app_271_ally_ai_sidelix.ipa",
-      "size": 5623919,
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/326/app_271_nabzclan_sidelix.ipa",
+      "size": 6022878,
       "type": 1,
       "badges": [
         {
@@ -212608,6 +212725,1207 @@
       "releaseType": "added",
       "addedDate": "2026-12-18T01:13:26-05:00",
       "updatedDate": "2026-12-18T01:15:11-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Jade Empire:Special Edition (paid app)",
+      "bundleIdentifier": "com.aspyr.jadeempire.ios",
+      "developerName": "Aspyr Media, Inc.",
+      "subtitle": "Jade Empire: Special Edition is an award-winning action RPG from the makers of Dragon Age and Mass Effect. Exp",
+      "localizedDescription": "Jade Empire: Special Edition is an award-winning action RPG from the makers of Dragon Age and Mass Effect. Experience a unique combination of fast paced martial arts action with a gripping, character driven story set in a mythical land. Each decision builds your reputation, changing the course of interactions with other characters and followers. Take the role of a master of martial arts, and recruit followers to your cause in an interactive, living world.",
+      "iconURL": "https://apps.nabzclan.vip/images/1797733643_2702.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17977336435750880.webp",
+        "https://apps.nabzclan.vip/screenshots/17977336439021135.webp",
+        "https://apps.nabzclan.vip/screenshots/17977336436930912.webp",
+        "https://apps.nabzclan.vip/screenshots/17977336439924508.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17977336435750880.webp",
+        "https://apps.nabzclan.vip/screenshots/17977336439021135.webp",
+        "https://apps.nabzclan.vip/screenshots/17977336436930912.webp",
+        "https://apps.nabzclan.vip/screenshots/17977336439924508.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "144330",
+          "date": "2026-12-19T21:27:23-05:00",
+          "localizedDescription": "Jade Empire:Special Edition (paid app) v1.0.2 (3.60 GB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/310/app_302_nabzclan_sidelix.ipa",
+          "size": 3863631320,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.0.2",
+      "versionDate": "2026-12-19",
+      "versionDescription": "Jade Empire:Special Edition (paid app) v1.0.2 (3.60 GB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/310/app_302_nabzclan_sidelix.ipa",
+      "size": 3863631320,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "latest",
+          "label": "Latest Version",
+          "color": "#2ecc71",
+          "icon": "checkmark.seal.fill"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($1.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "no_guest",
+          "label": "Account Required · No Guest",
+          "color": "#6366f1",
+          "icon": "person.crop.circle.badge.xmark"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.aspyr.jadeempire.ios",
+        "latest_version": "1.0.2",
+        "repo_version": "1.0.2",
+        "up_to_date": true,
+        "update_available": false,
+        "status": "up_to_date",
+        "price": "$1.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/jade-empire-special-edition/id1108475553",
+        "release_date": "2016-12-05T17:10:01Z",
+        "checked_at": "2026-12-19T21:42:40-05:00",
+        "track_id": 1108475553,
+        "track_name": "Jade Empire™: Special Edition"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-19T21:09:28-05:00",
+      "updatedDate": "2026-12-19T21:27:24-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": true,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": true,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Hyper Light Drifter",
+      "bundleIdentifier": "com.abylight.hyperlightdrifter",
+      "developerName": "Fictions",
+      "subtitle": "Finally, Heart Machine's award winning slash-'em-up arrives to iOS in the most polished and refined version ye",
+      "localizedDescription": "Finally, Heart Machine's award winning slash-'em-up arrives to iOS in the most polished and refined version yet, the Special Edition.\n\n► Winner of the Audience Award and Excellence in Visual Art awards of the prestigious Independent Games Festival.\n\r\n\n\r\n► 14 + nominations among the Best Visual Design, Best Audio and Best original Game categories.\n\r\n\n\r\n► 9/10 Destructoid - A hallmark of excellence. There may be flaws, but they are negligible and won't cause massive damage.\n\r\n\n\r\n► 9.5/10 Game Informer - The combination of soundtrack, art, and combat creates a rabbit hole worth your full exploration.\n\r\n\n\r\n► Eurogamer Recommended - Heart Machine's slash-'em-up is punishing and precise - and incredibly beautiful.\n\r\n\n\r\n► 9/10 GameSpot - It is more than simply pretty; Hyper Light Drifter uses its visuals to both guide and relax you. The grandest vistas calm your pulse between difficult, breathless combat sequences.\n\r\n\n\r\n► 8.5 Polygon - Hyper Light Drifter deftly mixes contemplative moments with breakneck action.\n\r\n\n\r\n► 5 Stars Darkstation - The top-down action-RPG Hyper Light Drifter is an amazing game: gorgeous, a fascinating world to explore, tight controls, beautiful music, and the faith in the player for you to figure things out on your own.\n\r\n\n\r\n\n\r\nEchoes of a dark and violent past resonate throughout a savage land, steeped in treasure and blood. Drifters of this world are the collectors of forgotten knowledge, lost technologies and broken histories. Our Drifter is haunted by an insatiable illness, traveling further into the lands of Buried Time, hoping to discover a way to quiet the vicious disease.\n\r\n\n\r\nHyper Light Drifter is an action adventure RPG in the vein of the best 16-bit classics, with modernized mechanics and designs on a much grander scale. Explore a beautiful, vast and ruined world riddled with dangers and lost technologies.\n\r\n\n\r\n\n\r\nFeatures:\n\r\n\n\r\n● 120 fps gameplay on iPad Pro / 60 fps on iPhone and iPad.\n\r\n● Compatible with MFi controllers.\n\r\n● Game Center achievements.\n\r\n● Haptic Vibration.\n\r\n● From each character to subtle background elements, everything is lovingly hand-animated.\n\r\n● Easy to pick up, difficult to master; enemies are vicious and numerous, hazards will easily crush your frail body, and friendly faces remain rare.\n\r\n● Upgrade weapons, learn new skills, discover equipment and traverse a dark, detailed world with branching paths and secrets abound.\n\r\n● Evocative soundtrack composed by Disasterpeace.\n\r\n● All the content from the original game + more weapons, enemies and areas from the Special edition.",
+      "iconURL": "https://apps.nabzclan.vip/images/1797733398_1002.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17977333987550966.webp",
+        "https://apps.nabzclan.vip/screenshots/17977333988037046.webp",
+        "https://apps.nabzclan.vip/screenshots/17977333983290684.webp",
+        "https://apps.nabzclan.vip/screenshots/17977333989270177.webp",
+        "https://apps.nabzclan.vip/screenshots/17977333985737009.webp",
+        "https://apps.nabzclan.vip/screenshots/17977333994810565.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17977333987550966.webp",
+        "https://apps.nabzclan.vip/screenshots/17977333988037046.webp",
+        "https://apps.nabzclan.vip/screenshots/17977333983290684.webp",
+        "https://apps.nabzclan.vip/screenshots/17977333989270177.webp",
+        "https://apps.nabzclan.vip/screenshots/17977333985737009.webp",
+        "https://apps.nabzclan.vip/screenshots/17977333994810565.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.1.7",
+          "buildVersion": "58",
+          "date": "2026-12-19T21:23:18-05:00",
+          "localizedDescription": "Hyper Light Drifter v1.1.7 (690.31 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/321/app_313_nabzclan_sidelix.ipa",
+          "size": 723840000,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.1.7",
+      "versionDate": "2026-12-19",
+      "versionDescription": "Hyper Light Drifter v1.1.7 (690.31 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/321/app_313_nabzclan_sidelix.ipa",
+      "size": 723840000,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "latest",
+          "label": "Latest Version",
+          "color": "#2ecc71",
+          "icon": "checkmark.seal.fill"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($4.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.abylight.hyperlightdrifter",
+        "latest_version": "1.1.7",
+        "repo_version": "1.1.7",
+        "up_to_date": true,
+        "update_available": false,
+        "status": "up_to_date",
+        "price": "$4.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/hyper-light-drifter/id1453875289",
+        "release_date": "2021-10-30T15:56:55Z",
+        "checked_at": "2026-12-19T21:42:40-05:00",
+        "track_id": 1453875289,
+        "track_name": "Hyper Light Drifter"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-19T21:18:58-05:00",
+      "updatedDate": "2026-12-19T21:23:19-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Castlevania: SotN",
+      "bundleIdentifier": "jp.konami.epjCastlevania2",
+      "developerName": "KONAMI",
+      "subtitle": "The iconic game from the beloved Castlevania series finally comes to mobile. This direct port of the classic c",
+      "localizedDescription": "The iconic game from the beloved Castlevania series finally comes to mobile. This direct port of the classic console action RPG lets you jump, dash and slash your way through Dracula’s vast castle as Alucard while encountering a unique array of enemies and characters along the way.\n\nRediscover the world of Castlevania with one of its original groundbreaking games and renowned music and graphics.\n\r\n\n\r\n□Features\n\r\n\n\r\nFully compatible with game controllers\n\r\n\n\r\nNew continue feature\n\r\n\n\r\nUnlock achievements with hard-fought battle milestones\n\r\n\n\r\nAvailable in 6 languages: English, Japanese, German, French, Italian, Spanish",
+      "iconURL": "https://apps.nabzclan.vip/images/1797733184_2807.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17977331845255874.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331845033331.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331847886638.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331844219047.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331841871369.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331847671194.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331846500359.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17977331845255874.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331845033331.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331847886638.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331844219047.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331841871369.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331847671194.webp",
+        "https://apps.nabzclan.vip/screenshots/17977331846500359.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.0.5",
+          "buildVersion": "49",
+          "date": "2026-12-19T21:19:43-05:00",
+          "localizedDescription": "Castlevania: SotN v1.0.5 (229.66 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/320/app_312_nabzclan_sidelix.ipa",
+          "size": 240818514,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.0.5",
+      "versionDate": "2026-12-19",
+      "versionDescription": "Castlevania: SotN v1.0.5 (229.66 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/320/app_312_nabzclan_sidelix.ipa",
+      "size": 240818514,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "latest",
+          "label": "Latest Version",
+          "color": "#2ecc71",
+          "icon": "checkmark.seal.fill"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($2.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "jp.konami.epjCastlevania2",
+        "latest_version": "1.0.5",
+        "repo_version": "1.0.5",
+        "up_to_date": true,
+        "update_available": false,
+        "status": "up_to_date",
+        "price": "$2.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/castlevania-sotn/id1435456830",
+        "release_date": "2025-02-14T02:12:34Z",
+        "checked_at": "2026-12-19T21:42:40-05:00",
+        "track_id": 1435456830,
+        "track_name": "Castlevania: SotN"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-19T21:18:33-05:00",
+      "updatedDate": "2026-12-19T21:19:44-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Human: Fall Flat",
+      "bundleIdentifier": "com.505games.humanfallflat",
+      "developerName": "505 Games (US), Inc.",
+      "subtitle": "Human Fall Flat is a hilarious, light-hearted physics platformer set in floating dreamscapes that can be playe",
+      "localizedDescription": "Human Fall Flat is a hilarious, light-hearted physics platformer set in floating dreamscapes that can be played solo or with up to 4 players. Free new levels keep its vibrant community rewarded. Each dream level provides a new environment to navigate, from mansions, castles and Aztec adventures to snowy mountains, eerie nightscapes and industrial locations. Multiple routes through each level, and perfectly playful puzzles ensure exploration and ingenuity are rewarded.\n\nMORE HUMANS, MORE MAYHEM - Need a hand getting that boulder on to a catapult, or need someone to break that wall? Online multiplayer for up to 4 players transforms the way Human Fall Flat is played.\n\r\n\n\r\nMIND BENDING PUZZLES - Explore open-ended levels full of challenging puzzles and hilarious distractions. Try new paths and discover all the secrets!\n\r\n\n\r\nA BLANK CANVAS - Your Human is yours to customize. With outfits from builder to chef, skydiver, miner, astronaut and ninja. Choose your head, upper and lower body and get creative with the colors!\n\r\n\n\r\nFREE GREAT CONTENT - Since launch more than four brand new levels have launched free of charge with even more on the horizon. What could the next dreamscape have in store?\n\r\n\n\r\nA VIBRANT COMMUNITY - Streamers and YouTubers flock to Human Fall Flat for its unique, hilarious gameplay. Fans have watched these videos more than 3 Billion times!",
+      "iconURL": "https://apps.nabzclan.vip/images/1797733063_5498.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17977330635485266.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330632326096.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330643102502.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330646374551.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330647742542.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330644013119.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330648240806.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17977330635485266.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330632326096.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330643102502.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330646374551.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330647742542.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330644013119.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330648240806.webp"
+      ],
+      "versions": [
+        {
+          "version": "2.5",
+          "buildVersion": "337",
+          "date": "2026-12-19T21:17:43-05:00",
+          "localizedDescription": "Human: Fall Flat v2.5 (600.24 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/316/app_308_nabzclan_sidelix.ipa",
+          "size": 629400139,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Used for character customization",
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
+          "NSPhotoLibraryAddUsageDescription": "The app requires access to Photos to save media to it.",
+          "NSPhotoLibraryUsageDescription": "The app requires access to Photos to save media to it."
+        }
+      },
+      "version": "2.5",
+      "versionDate": "2026-12-19",
+      "versionDescription": "Human: Fall Flat v2.5 (600.24 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/316/app_308_nabzclan_sidelix.ipa",
+      "size": 629400139,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "needs_update",
+          "label": "Needs Update (v2.7)",
+          "color": "#f39c12",
+          "icon": "arrow.triangle.2.circlepath"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($4.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.505games.humanfallflat",
+        "latest_version": "2.7",
+        "repo_version": "2.5",
+        "up_to_date": false,
+        "update_available": true,
+        "status": "update_available",
+        "price": "$4.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/human-fall-flat/id1438091392",
+        "release_date": "2026-09-24T15:02:04Z",
+        "checked_at": "2026-12-19T21:42:40-05:00",
+        "track_id": 1438091392,
+        "track_name": "Human: Fall Flat"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-19T21:14:20-05:00",
+      "updatedDate": "2026-12-19T21:17:44-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Wonder Boy: The Dragon's Trap",
+      "bundleIdentifier": "com.dotemu.dragonstrap",
+      "developerName": "DotEmu",
+      "subtitle": "Boasting beautiful, hand-drawn animations and a re-orchestrated soundtrack, the cult classic returns with a un",
+      "localizedDescription": "Boasting beautiful, hand-drawn animations and a re-orchestrated soundtrack, the cult classic returns with a unique blend of exploration, action, and adventure!\n\nCursed into a half-human, half-lizard monstrosity by the Meka-Dragon, you are in search for a cure! The only way you can return to human form is to find the Salamander Cross, a magical item with the power to remove curses...\n\r\n\n\r\nWith each dragon slain, the curse intensifies, transforming you into different animals! Explore large, interconnected locations populated with grumpy monsters and exotic dragons!\n\r\n\n\r\nPlay as the game’s classic character, Hu-Man, or as his brand-new, long-awaited co-star Hu-Girl. You can also inhabit Lizard-Man, Mouse-Man, Piranha-Man, Lion-Man, and Hawk-Man, and use their unique abilities to uncover the land’s deepest secrets.\n\r\n\n\r\nEnjoy 3 difficulty levels catering to players of all types, and switch from modern graphics and sound to 8-bit graphics/audio at any time - even during gameplay!",
+      "iconURL": "https://apps.nabzclan.vip/images/1797733007_4294.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17977330073865582.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330072433945.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330079464434.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330078546456.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330074159069.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330072766069.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17977330073865582.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330072433945.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330079464434.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330078546456.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330074159069.webp",
+        "https://apps.nabzclan.vip/screenshots/17977330072766069.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.1.8",
+          "buildVersion": "2",
+          "date": "2026-12-19T21:16:47-05:00",
+          "localizedDescription": "Wonder Boy: The Dragon's Trap v1.1.8 (616.92 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/315/app_307_nabzclan_sidelix.ipa",
+          "size": 646883292,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.1.8",
+      "versionDate": "2026-12-19",
+      "versionDescription": "Wonder Boy: The Dragon's Trap v1.1.8 (616.92 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/315/app_307_nabzclan_sidelix.ipa",
+      "size": 646883292,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "latest",
+          "label": "Latest Version",
+          "color": "#2ecc71",
+          "icon": "checkmark.seal.fill"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($7.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.dotemu.dragonstrap",
+        "latest_version": "1.1.4",
+        "repo_version": "1.1.8",
+        "up_to_date": true,
+        "update_available": false,
+        "status": "up_to_date",
+        "price": "$7.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/wonder-boy-the-dragons-trap/id1442204561",
+        "release_date": "2021-07-07T08:32:58Z",
+        "checked_at": "2026-12-19T21:42:40-05:00",
+        "track_id": 1442204561,
+        "track_name": "Wonder Boy: The Dragon's Trap"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-19T21:13:35-05:00",
+      "updatedDate": "2026-12-19T21:16:47-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Bloons TD 5",
+      "bundleIdentifier": "com.ninjakiwi.bloonstd5",
+      "developerName": "Ninja Kiwi",
+      "subtitle": "Five-star tower defense with unrivaled depth and replayability. Now with rewarded leaderboards for even more f",
+      "localizedDescription": "Five-star tower defense with unrivaled depth and replayability. Now with rewarded leaderboards for even more fun and challenge!\n\nThe Bloons are back and this time they mean business! Build awesome towers, choose your favorite upgrades, hire cool new Special Agents, and pop every last invading Bloon!\n\r\n\n\r\nFeaturing 2 brand new Towers, cool Special Agents, glorious retina graphics, original Tracks and Special Missions, a whole new tier of Specialty Building upgrades, and the powerful Monkey Lab to further upgrade your towers, Bloons TD 5 delivers hours and hours of fun, challenging play to fans and new players alike.\n\r\n\n\r\nHours and Hours of Awesome Gameplay:\n\r\n* 90+ Tracks\n\r\n* 21 powerful towers with Activated Abilities and 2 upgrade paths\n\r\n* 10 Special Agents\n\r\n* Online Co-op play\n\r\n* Multi-track Odyssey Challenges\n\r\n* Boss Bloon Special Events\n\r\n* 10 Special Missions\n\r\n* 250+ Random Missions\n\r\n* Daily Challenges\n\r\n* New Bloon enemies - tougher Camos, Regrow Bloons, and the fearsome ZOMG\n\r\n* 50+ Game Center Achievements and Challenges\n\r\n* iCloud Support\n\r\n* 3 different game modes\n\r\n* Freeplay mode after mastering a track\n\r\n* 4 difficulty settings and family-friendly theme so anyone can play\n\r\n\n\r\nAnd that's just the beginning - regular planned updates will keep Bloons TD 5 fresh, fun, and challenging for many months to come. Now it's time to pop some Bloons!\n\r\n\n\r\nRemember to save to iCloud after each victory or purchase to save your progress. \n\r\n\n\r\niPad version also available - check out Bloons TD 5 HD for full screen UI awesomeness!\n\r\n\n\r\nhttps://ninjakiwi.com/terms",
+      "iconURL": "https://apps.nabzclan.vip/images/1797732959_8097.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17977329605126024.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329603980833.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329607622435.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329605806776.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329606965741.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17977329605126024.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329603980833.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329607622435.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329605806776.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329606965741.webp"
+      ],
+      "versions": [
+        {
+          "version": "4.6",
+          "buildVersion": "22496",
+          "date": "2026-12-19T21:15:59-05:00",
+          "localizedDescription": "Bloons TD 5 v4.6 (109.67 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/318/app_310_nabzclan_sidelix.ipa",
+          "size": 114992890,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCalendarsUsageDescription": "Adding events",
+          "NSCameraUsageDescription": "Contacting Support",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Used by a third party system",
+          "NSLocationWhenInUseUsageDescription": "Used by a third party system",
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
+          "NSMotionUsageDescription": "Interactive ad controls",
+          "NSPhotoLibraryUsageDescription": "Contacting Support"
+        }
+      },
+      "version": "4.6",
+      "versionDate": "2026-12-19",
+      "versionDescription": "Bloons TD 5 v4.6 (109.67 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/318/app_310_nabzclan_sidelix.ipa",
+      "size": 114992890,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "needs_update",
+          "label": "Needs Update (v4.8)",
+          "color": "#f39c12",
+          "icon": "arrow.triangle.2.circlepath"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($2.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.ninjakiwi.bloonstd5",
+        "latest_version": "4.8",
+        "repo_version": "4.6",
+        "up_to_date": false,
+        "update_available": true,
+        "status": "update_available",
+        "price": "$2.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/bloons-td-5/id563718995",
+        "release_date": "2026-08-11T14:37:15Z",
+        "checked_at": "2026-12-19T21:42:40-05:00",
+        "track_id": 563718995,
+        "track_name": "Bloons TD 5"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-19T21:15:27-05:00",
+      "updatedDate": "2026-12-19T21:16:00-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Bloons TD 6+ (Apple Arcade)",
+      "bundleIdentifier": "com.ninjakiwi.bloonstd6plus",
+      "developerName": "Ninja Kiwi",
+      "subtitle": "Craft your perfect defense from a combination of powerful Monkey Towers and awesome Heroes, then pop every las",
+      "localizedDescription": "Craft your perfect defense from a combination of powerful Monkey Towers and awesome Heroes, then pop every last invading Bloon!\n\nOver a decade of tower defense pedigree and regular massive updates makes Bloons TD 6+ a favorite game for millions of players. Enjoy endless hours of strategy gaming with Bloons TD 6+!\n\r\n\n\r\nHUGE CONTENT!\n\r\n* Regular updates! We release several updates every year with new characters, features, and gameplay.\n\r\n* Boss Events! Fearsome Boss Bloons will challenge even the strongest defenses.\n\r\n* Odysseys! Battle through a series of maps connected by their theme, rules, and rewards.\n\r\n* Contested Territory! Join forces with other players and battle for territory against five other teams. Capture tiles on a shared map and compete on the leaderboards.\n\r\n* Quests! Delve into what makes the Monkeys tick with Quests, crafted to tell tales and share knowledge.\n\r\n* Trophy Store! Earn Trophies to unlock dozens of cosmetic items that let you customize your Monkeys, Bloons, animations, music, and more.\n\r\n* Content Browser! Create your own Challenges and Odysseys, then share them with other players and check out the most liked and played community content.\n\r\n\n\r\nEPIC MONKEY TOWERS & HEROES!\n\r\n* 25 powerful Monkey Towers, each with 3 upgrade paths and unique activated abilities.\n\r\n* Paragons! Explore the incredible power of the newest Paragon upgrades.\n\r\n* 17 diverse Heroes, with 20 signature upgrades and 2 special abilities. Plus, unlockable skins and voiceovers!\n\r\n\n\r\nENDLESS AWESOMENESS!\n\r\n* 4-Player Co-Op! Play every map and mode with up to 3 other players in public or private games.\n\r\n* Play anywhere - single player offline works even when your WiFi doesn’t!\n\r\n* 70+ handcrafted maps, with more added every update.\n\r\n* Monkey Knowledge! Over 100 meta-upgrades to add power where you need it.\n\r\n* Powers and Insta Monkeys! Earned through gameplay, events, and achievements. Instantly add power for tricky maps and modes.\n\r\n\n\r\nWe pack as much content and polish into each update as possible, and we’ll continue to add new features, content, and challenges in regular updates.\n\r\n\n\r\nWe truly respect your time and support, and we hope Bloons TD 6+ will be the best strategy game you’ve ever played. If it’s not, please contact us at https://support.ninjakiwi.com and tell us what we can do better!\n\r\n\n\r\nNow those Bloons aren't going to pop themselves... sharpen your darts and go play Bloons TD 6+!",
+      "iconURL": "https://apps.nabzclan.vip/images/1797732926_8828.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17977329261808386.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329261905531.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329274665002.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329275043992.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329272602354.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329275686182.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329278205210.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17977329261808386.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329261905531.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329274665002.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329275043992.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329272602354.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329275686182.webp",
+        "https://apps.nabzclan.vip/screenshots/17977329278205210.webp"
+      ],
+      "versions": [
+        {
+          "version": "51.2",
+          "buildVersion": "9998",
+          "date": "2026-12-19T21:15:26-05:00",
+          "localizedDescription": "Bloons TD 6+ (Apple Arcade) v51.2 (72.02 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/317/app_309_nabzclan_sidelix.ipa",
+          "size": 75517551,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "51.2",
+      "versionDate": "2026-12-19",
+      "versionDescription": "Bloons TD 6+ (Apple Arcade) v51.2 (72.02 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/317/app_309_nabzclan_sidelix.ipa",
+      "size": 75517551,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "needs_update",
+          "label": "Needs Update (v58.2)",
+          "color": "#f39c12",
+          "icon": "arrow.triangle.2.circlepath"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.ninjakiwi.bloonstd6plus",
+        "latest_version": "58.2",
+        "repo_version": "51.2",
+        "up_to_date": false,
+        "update_available": true,
+        "status": "update_available",
+        "price": "Free",
+        "is_paid": false,
+        "store_url": "https://apps.apple.com/us/app/bloons-td-6/id1584423325",
+        "release_date": "2026-12-10T00:27:45Z",
+        "checked_at": "2026-12-19T21:42:40-05:00",
+        "track_id": 1584423325,
+        "track_name": "Bloons TD 6+"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-19T21:14:56-05:00",
+      "updatedDate": "2026-12-19T21:15:27-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Rebel Inc: Scenario Creator",
+      "bundleIdentifier": "com.ndemiccreations.rebelsc",
+      "developerName": "Ndemic Creations",
+      "subtitle": "A tool that allows you to create your own scenarios for the game Rebel Inc: set governors and tactics, edit re",
+      "localizedDescription": "A tool that allows you to create your own scenarios for the game Rebel Inc: set governors and tactics, edit regions, structures, and initiatives, and then share them with other players.",
+      "iconURL": "https://apps.nabzclan.vip/images/1797732703_4192.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17977327032657321.webp",
+        "https://apps.nabzclan.vip/screenshots/17977327039517655.webp",
+        "https://apps.nabzclan.vip/screenshots/17977327034780579.webp",
+        "https://apps.nabzclan.vip/screenshots/17977327036508939.webp",
+        "https://apps.nabzclan.vip/screenshots/17977327036749091.webp",
+        "https://apps.nabzclan.vip/screenshots/17977327037556353.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17977327032657321.webp",
+        "https://apps.nabzclan.vip/screenshots/17977327039517655.webp",
+        "https://apps.nabzclan.vip/screenshots/17977327034780579.webp",
+        "https://apps.nabzclan.vip/screenshots/17977327036508939.webp",
+        "https://apps.nabzclan.vip/screenshots/17977327036749091.webp",
+        "https://apps.nabzclan.vip/screenshots/17977327037556353.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "39791976",
+          "date": "2026-12-19T21:11:43-05:00",
+          "localizedDescription": "Rebel Inc: Scenario Creator v1.1.0 (60.50 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/311/app_303_nabzclan_sidelix.ipa",
+          "size": 63443835,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
+          "NSPhotoLibraryUsageDescription": "Required to use custom images in a scenario."
+        }
+      },
+      "version": "1.1.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "Rebel Inc: Scenario Creator v1.1.0 (60.50 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/311/app_303_nabzclan_sidelix.ipa",
+      "size": 63443835,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "needs_update",
+          "label": "Needs Update (v1.3.2)",
+          "color": "#f39c12",
+          "icon": "arrow.triangle.2.circlepath"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($2.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.ndemiccreations.rebelsc",
+        "latest_version": "1.3.2",
+        "repo_version": "1.1.0",
+        "up_to_date": false,
+        "update_available": true,
+        "status": "update_available",
+        "price": "$2.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/rebel-inc-scenario-creator/id1603239519",
+        "release_date": "2026-04-28T09:17:42Z",
+        "checked_at": "2026-12-19T21:42:40-05:00",
+        "track_id": 1603239519,
+        "track_name": "Rebel Inc: Scenario Creator"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-19T21:11:19-05:00",
+      "updatedDate": "2026-12-19T21:11:43-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Magicka",
+      "bundleIdentifier": "com.hhimhira.magicka",
+      "developerName": "NabzClan",
+      "subtitle": "Ported to iPhone - A fantasy action game with cooperative gameplay, where you need to combine different elemen",
+      "localizedDescription": "Ported to iPhone - A fantasy action game with cooperative gameplay, where you need to combine different elements to create spells, fight enemies, explore the world, and use magical abilities in dynamic battles.",
+      "iconURL": "https://apps.nabzclan.vip/images/1797732223_5982.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [],
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.3.2",
+          "buildVersion": "1",
+          "date": "2026-12-19T21:03:43-05:00",
+          "localizedDescription": "Magicka v1.3.2 (82.66 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/307/app_299_nabzclan_sidelix.ipa",
+          "size": 86672485,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.3.2",
+      "versionDate": "2026-12-19",
+      "versionDescription": "Magicka v1.3.2 (82.66 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/307/app_299_nabzclan_sidelix.ipa",
+      "size": 86672485,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "sideload_exclusive",
+          "label": "Exclusive / Sideload",
+          "color": "#8e44ad",
+          "icon": "sparkles"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": false,
+        "bundleIdentifier": "com.hhimhira.magicka",
+        "latest_version": null,
+        "repo_version": "1.3.2",
+        "up_to_date": null,
+        "update_available": false,
+        "status": "custom_sideload",
+        "price": null,
+        "is_paid": false,
+        "store_url": null,
+        "release_date": null,
+        "checked_at": "2026-12-19T22:42:43-05:00"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-19T21:03:43-05:00",
+      "updatedDate": "2026-12-19T21:03:43-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Jerkgram",
+      "bundleIdentifier": "com.jerkgram.ios",
+      "developerName": "Jerkgram team",
+      "subtitle": "Telegram client with enhanced functionality.",
+      "localizedDescription": "Telegram client with enhanced functionality.",
+      "iconURL": "https://apps.nabzclan.vip/images/1797731919_1489.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [],
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "13.5",
+          "buildVersion": "202",
+          "date": "2026-12-19T20:58:39-05:00",
+          "localizedDescription": "Jerkgram v13.5 (108.96 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/305/app_297_nabzclan_sidelix.ipa",
+          "size": 114248746,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "We need this so that you can take and share photos and videos.",
+          "NSContactsUsageDescription": "Telegram stores your contacts heavily encrypted in the cloud to let you connect with your friends across all your devices.",
+          "NSFaceIDUsageDescription": "You can use Face ID to unlock the app.",
+          "NSLocationAlwaysUsageDescription": "When you send your location to your friends, Telegram needs access to show them a map. You also need this to send locations from an Apple Watch.",
+          "NSLocationWhenInUseUsageDescription": "When you send your location to your friends, Telegram needs access to show them a map.",
+          "NSMicrophoneUsageDescription": "We need this so that you can record and share voice messages and videos with sound.",
+          "NSMotionUsageDescription": "When you send your location to your friends, Telegram needs access to show them a map.",
+          "NSPhotoLibraryAddUsageDescription": "We need this so that you can share photos and videos from your photo library.",
+          "NSPhotoLibraryUsageDescription": "We need this so that you can share photos and videos from your photo library.",
+          "NSSiriUsageDescription": "You can use Siri to send messages.",
+          "NSSpeechRecognitionUsageDescription": "We need this to transcribe audio messages on your request."
+        }
+      },
+      "version": "13.5",
+      "versionDate": "2026-12-19",
+      "versionDescription": "Jerkgram v13.5 (108.96 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/305/app_297_nabzclan_sidelix.ipa",
+      "size": 114248746,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "sideload_exclusive",
+          "label": "Exclusive / Sideload",
+          "color": "#8e44ad",
+          "icon": "sparkles"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": false,
+        "bundleIdentifier": "com.jerkgram.ios",
+        "latest_version": null,
+        "repo_version": "13.5",
+        "up_to_date": null,
+        "update_available": false,
+        "status": "custom_sideload",
+        "price": null,
+        "is_paid": false,
+        "store_url": null,
+        "release_date": null,
+        "checked_at": "2026-12-19T22:42:43-05:00"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-19T20:58:39-05:00",
+      "updatedDate": "2026-12-19T20:58:39-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Voxel (Minecraft Java Edition)",
+      "bundleIdentifier": "dev.voxel.game",
+      "developerName": "Voxel team",
+      "subtitle": "A native Minecraft Java Edition client for iOS, without JIT or jailbreak. It runs on the Rust engine and Metal",
+      "localizedDescription": "A native Minecraft Java Edition client for iOS, without JIT or jailbreak. It runs on the Rust engine and Metal graphics, and supports two versions of the game: 26.3 and 1.12.2 (Beta), as well as skins, shaders, resource packs, and online multiplayer with friends.",
+      "iconURL": "https://apps.nabzclan.vip/images/1797731521_6641.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [],
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.17.0",
+          "buildVersion": "0.17.0",
+          "date": "2026-12-19T20:52:01-05:00",
+          "localizedDescription": "Voxel (Minecraft Java Edition) v0.17.0 (65.16 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/303/app_295_nabzclan_sidelix.ipa",
+          "size": 68329777,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Voxel finds and joins games on your local network.",
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
+          "NSPhotoLibraryUsageDescription": "Voxel uses your photo library to import custom Minecraft skins."
+        }
+      },
+      "version": "0.17.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "Voxel (Minecraft Java Edition) v0.17.0 (65.16 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/303/app_295_nabzclan_sidelix.ipa",
+      "size": 68329777,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "sideload_exclusive",
+          "label": "Exclusive / Sideload",
+          "color": "#8e44ad",
+          "icon": "sparkles"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": false,
+        "bundleIdentifier": "dev.voxel.game",
+        "latest_version": null,
+        "repo_version": "0.17.0",
+        "up_to_date": null,
+        "update_available": false,
+        "status": "custom_sideload",
+        "price": null,
+        "is_paid": false,
+        "store_url": null,
+        "release_date": null,
+        "checked_at": "2026-12-19T22:42:43-05:00"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-19T20:52:01-05:00",
+      "updatedDate": "2026-12-19T20:52:01-05:00",
       "vipOnly": false,
       "vipMinTier": 0,
       "freeAccess": false,
