@@ -5180,17 +5180,25 @@
       "type": 1,
       "bundleID": "myndarc.newFitnessApp",
       "bundleIdentifier": "myndarc.newFitnessApp",
-      "version": "27.1.2",
-      "versionDate": "2026-12-09",
+      "version": "27.1.3",
+      "versionDate": "2026-12-22",
       "fullDate": "20260807003514",
-      "size": 48431322,
+      "size": 49993395,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-08-2026/Athlytic_26.5.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Athlytic_27.1.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Athlytic_27.1.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/myndarc.newFitnessApp.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/myndarc.newFitnessApp.png",
       "versions": [
+        {
+          "version": "27.1.3",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Athlytic_27.1.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 49993395,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "27.1.3"
+        },
         {
           "version": "27.1.2",
           "date": "2026-12-09",
@@ -12681,17 +12689,25 @@
       "type": 2,
       "bundleID": "com.elevateapp.elevate",
       "bundleIdentifier": "com.elevateapp.elevate",
-      "version": "5.270.0",
-      "versionDate": "2026-12-14",
+      "version": "5.271.0",
+      "versionDate": "2026-12-22",
       "fullDate": "20260806035354",
-      "size": 491714102,
+      "size": 482628517,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-08-2026/Elevate_5.251.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Elevate_5.270.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Elevate_5.271.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.elevate.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.elevate.png",
       "versions": [
+        {
+          "version": "5.271.0",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Elevate_5.271.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 482628517,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "5.271.0"
+        },
         {
           "version": "5.270.0",
           "date": "2026-12-14",
@@ -14016,17 +14032,25 @@
       "type": 1,
       "bundleID": "com.adobe.premiere.ios",
       "bundleIdentifier": "com.adobe.premiere.ios",
-      "version": "26.26.0",
-      "versionDate": "2026-12-16",
+      "version": "26.27.0",
+      "versionDate": "2026-12-21",
       "fullDate": "20260806031820",
-      "size": 126521833,
+      "size": 129568069,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-08-2026/Premiere_26.17.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Premiere_26.26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Premiere_26.27.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.premiere.ios.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.adobe.premiere.ios.png",
       "versions": [
+        {
+          "version": "26.27.0",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Premiere_26.27.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 129568069,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "26.27.0"
+        },
         {
           "version": "26.26.0",
           "date": "2026-12-16",
@@ -16655,17 +16679,25 @@
       "type": 1,
       "bundleID": "com.elevateapp.kamino.kamino",
       "bundleIdentifier": "com.elevateapp.kamino.kamino",
-      "version": "1.217.0",
-      "versionDate": "2026-12-14",
+      "version": "1.218.0",
+      "versionDate": "2026-12-21",
       "fullDate": "20260805212852",
-      "size": 137277078,
+      "size": 137284422,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-08-2026/Balance_1.207.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Balance_1.217.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Balance_1.218.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.kamino.kamino.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.kamino.kamino.png",
       "versions": [
+        {
+          "version": "1.218.0",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Balance_1.218.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 137284422,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "1.218.0"
+        },
         {
           "version": "1.217.0",
           "date": "2026-12-14",
@@ -17122,17 +17154,25 @@
       "type": 1,
       "bundleID": "com.wikiloc.wikiloc",
       "bundleIdentifier": "com.wikiloc.wikiloc",
-      "version": "3.31.5",
-      "versionDate": "2026-12-17",
+      "version": "3.31.6",
+      "versionDate": "2026-12-21",
       "fullDate": "20260805211338",
-      "size": 137115118,
+      "size": 137115994,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-08-2026/Wikiloc_3.30.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Wikiloc_3.31.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Wikiloc_3.31.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wikiloc.wikiloc.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wikiloc.wikiloc.png",
       "versions": [
+        {
+          "version": "3.31.6",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Wikiloc_3.31.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 137115994,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "3.31.6"
+        },
         {
           "version": "3.31.5",
           "date": "2026-12-17",
@@ -24187,17 +24227,25 @@
       "type": 1,
       "bundleID": "com.tripleglazedstudios.Weather",
       "bundleIdentifier": "com.tripleglazedstudios.Weather",
-      "version": "3.8.3",
-      "versionDate": "2026-11-19",
+      "version": "3.8.4",
+      "versionDate": "2026-12-22",
       "fullDate": "20260805005143",
-      "size": 80101153,
+      "size": 80211689,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-08-2026/Mercury_3.6.1_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-11-2026/Mercury_3.8.3_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Mercury_3.8.4_Premium_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tripleglazedstudios.Weather.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tripleglazedstudios.Weather.png",
       "versions": [
+        {
+          "version": "3.8.4",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Mercury_3.8.4_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 80211689,
+          "localizedDescription": "Injected with Premium",
+          "buildVersion": "3.8.4"
+        },
         {
           "version": "3.8.3",
           "date": "2026-11-19",
@@ -24525,17 +24573,25 @@
       "type": 1,
       "bundleID": "me.imgbase.videoday",
       "bundleIdentifier": "me.imgbase.videoday",
-      "version": "5.1.1",
-      "versionDate": "2026-12-18",
+      "version": "5.1.2",
+      "versionDate": "2026-12-22",
       "fullDate": "20260804223051",
-      "size": 233949508,
+      "size": 233994362,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-08-2026/VDIT_4.2.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/VDIT_5.1.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/VDIT_5.1.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/me.imgbase.videoday.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/me.imgbase.videoday.png",
       "versions": [
+        {
+          "version": "5.1.2",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/VDIT_5.1.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 233994362,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "5.1.2"
+        },
         {
           "version": "5.1.1",
           "date": "2026-12-18",
@@ -27932,17 +27988,25 @@
       "type": 1,
       "bundleID": "com.gingerlabs.Notability",
       "bundleIdentifier": "com.gingerlabs.Notability",
-      "version": "16.16.1",
-      "versionDate": "2026-12-15",
+      "version": "16.16.2",
+      "versionDate": "2026-12-22",
       "fullDate": "20260804034043",
-      "size": 317272377,
+      "size": 321383275,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-08-2026/Notability_16.8.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-12-2026/Notability_16.16.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Notability_16.16.2_Pro_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.gingerlabs.Notability.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.gingerlabs.Notability.png",
       "versions": [
+        {
+          "version": "16.16.2",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/Notability_16.16.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 321383275,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "16.16.2"
+        },
         {
           "version": "16.16.1",
           "date": "2026-12-15",
@@ -41039,17 +41103,25 @@
       "type": 1,
       "bundleID": "com.firecore.infuse",
       "bundleIdentifier": "com.firecore.infuse",
-      "version": "8.5.12",
-      "versionDate": "2026-12-07",
+      "version": "8.5.13",
+      "versionDate": "2026-12-21",
       "fullDate": "20260730214857",
-      "size": 102640137,
+      "size": 102708703,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-07-2026/Infuse_8.5_Plus_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Infuse_8.5.12_Plus_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Infuse_8.5.13_Plus_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Plus",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.firecore.infuse.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.firecore.infuse.png",
       "versions": [
+        {
+          "version": "8.5.13",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Infuse_8.5.13_Plus_%40thisismanpreets_apptesters.org.ipa",
+          "size": 102708703,
+          "localizedDescription": "Injected with Plus",
+          "buildVersion": "8.5.13"
+        },
         {
           "version": "8.5.12",
           "date": "2026-12-07",
@@ -82144,17 +82216,25 @@
       "type": 1,
       "bundleID": "ventures.slam.minutes",
       "bundleIdentifier": "ventures.slam.minutes",
-      "version": "1.12.10",
-      "versionDate": "2026-11-28",
+      "version": "1.12.11",
+      "versionDate": "2026-12-21",
       "fullDate": "20260625032046",
-      "size": 34627342,
+      "size": 37806241,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-06-2026/Minutes_1.12.3_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/188/app_193_nabzclan_sidelix.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Minutes_1.12.11_Pro_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ventures.slam.minutes.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ventures.slam.minutes.png",
       "versions": [
+        {
+          "version": "1.12.11",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/Minutes_1.12.11_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 37806241,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "1.12.11"
+        },
         {
           "version": "1.12.10",
           "buildVersion": "473",
@@ -118509,17 +118589,26 @@
       "type": 1,
       "bundleID": "net.whatsapp.WhatsApp",
       "bundleIdentifier": "net.whatsapp.WhatsApp",
-      "version": "26.49.75",
-      "versionDate": "2026-12-20",
+      "version": "26.49.74",
+      "versionDate": "2026-12-21",
       "fullDate": "20260319003304",
-      "size": 213952719,
+      "size": 206638546,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-03-2026/WhatsApp_26.10.73_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://fouadraheb.com/dl/storage/ipa/1797786272724-ca58r/net.whatsapp.WhatsApp_26.49.75_watusi_2.0_sl.ipa",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/342/app_330_nabzclan_sidelix.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.whatsapp.WhatsApp.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/net.whatsapp.WhatsApp.png",
       "versions": [
+        {
+          "version": "26.49.74",
+          "buildVersion": "1137757452",
+          "date": "2026-12-21T10:17:56-05:00",
+          "localizedDescription": "WhatsApp WGold (Hacked) v26.49.74 (197.07 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/342/app_330_nabzclan_sidelix.ipa",
+          "size": 206638546,
+          "minOSVersion": "15.5"
+        },
         {
           "version": "26.49.75",
           "marketingVersion": "2.0",
@@ -195812,12 +195901,12 @@
       "type": 1,
       "bundleID": "com.argosy.vb.superatlas",
       "bundleIdentifier": "com.argosy.vb.superatlas",
-      "version": "2026.0.19",
-      "versionDate": "2025-10-30",
+      "version": "2025.00.012",
+      "versionDate": "2026-12-21",
       "fullDate": "20251030171657",
-      "size": 746259427,
+      "size": 758855154,
       "down": "https://appstore.sidelix.vip/download-repo-source/1926",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/1926",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/345/app_333_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2163",
       "appstore_download_count": 1245,
       "developerName": "sidelix",
@@ -195833,6 +195922,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "2025.00.012",
+          "buildVersion": "2025.00.012",
+          "date": "2026-12-21T10:33:41-05:00",
+          "localizedDescription": "Human Anatomy Atlas v2025.00.012 (723.70 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/345/app_333_nabzclan_sidelix.ipa",
+          "size": 758855154,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "2026.0.19",
           "date": "2025-10-30",
@@ -214904,6 +215002,503 @@
       "releaseType": "added",
       "addedDate": "2026-11-29T10:23:18-05:00",
       "updatedDate": "2026-11-29T10:23:49-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Beholder 2",
+      "bundleIdentifier": "com.alawar.beholder2",
+      "developerName": "Alawar Entertainment, Inc",
+      "subtitle": "Every citizen of our great State dreams of working at the Ministry!",
+      "localizedDescription": "Every citizen of our great State dreams of working at the Ministry!\n\nYou're lucky, intern. Your dream has come true! \n\r\n\n\r\nThough you're at the bottom of the career ladder, that's more than many of your fellow citizens will ever achieve! Have you already decided what you're going to become? Will you become a diligent and responsible officer decorated by the Wise Leader himself? Or will you become a hardline careerist capable of destroying anyone who stands between you and the Prime Minister's seat? Or maybe you're just a whistleblower? If so, who sent you? And why?\n\r\n\n\r\nWhatever the case, you are now part of the Ministry! From this moment on, no one beyond these walls has ascendance over you! You are free to shape your own future!\n\r\n\n\r\nSo, what are you going to become?\n\r\n\n\r\nEnjoying Beholder2? Learn more about us at:\n\r\nhttps://beholder2.com/\n\r\nhttps://facebook.com/beholdergame\n\r\nhttps://twitter.com/beholder_game",
+      "iconURL": "https://apps.nabzclan.vip/images/1797867484_9366.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17978674841247814.webp",
+        "https://apps.nabzclan.vip/screenshots/17978674846141187.webp",
+        "https://apps.nabzclan.vip/screenshots/17978674848309980.webp",
+        "https://apps.nabzclan.vip/screenshots/17978674847742510.webp",
+        "https://apps.nabzclan.vip/screenshots/17978674843599040.webp",
+        "https://apps.nabzclan.vip/screenshots/17978674849104516.webp",
+        "https://apps.nabzclan.vip/screenshots/17978674847696528.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17978674841247814.webp",
+        "https://apps.nabzclan.vip/screenshots/17978674846141187.webp",
+        "https://apps.nabzclan.vip/screenshots/17978674848309980.webp",
+        "https://apps.nabzclan.vip/screenshots/17978674847742510.webp",
+        "https://apps.nabzclan.vip/screenshots/17978674843599040.webp",
+        "https://apps.nabzclan.vip/screenshots/17978674849104516.webp",
+        "https://apps.nabzclan.vip/screenshots/17978674847696528.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.7.15902",
+          "buildVersion": "15902",
+          "date": "2026-12-21T10:38:04-05:00",
+          "localizedDescription": "Beholder 2 v1.7.15902 (1.26 GB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/346/app_334_nabzclan_sidelix.ipa",
+          "size": 1357421469,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "camera use",
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
+          "NSPhotoLibraryUsageDescription": "We need access to your photos to attach screenshots to your feedback."
+        }
+      },
+      "version": "1.7.15902",
+      "versionDate": "2026-12-21",
+      "versionDescription": "Beholder 2 v1.7.15902 (1.26 GB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/346/app_334_nabzclan_sidelix.ipa",
+      "size": 1357421469,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "latest",
+          "label": "Latest Version",
+          "color": "#2ecc71",
+          "icon": "checkmark.seal.fill"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($7.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.alawar.beholder2",
+        "latest_version": "1.7.15902",
+        "repo_version": "1.7.15902",
+        "up_to_date": true,
+        "update_available": false,
+        "status": "up_to_date",
+        "price": "$7.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/beholder-2/id1424921366",
+        "release_date": "2021-03-04T06:47:26Z",
+        "checked_at": "2026-12-21T16:38:07-05:00",
+        "track_id": 1424921366,
+        "track_name": "Beholder 2"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-21T10:30:55-05:00",
+      "updatedDate": "2026-12-21T10:38:04-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Horizon Chase 2 (Apple Arcade)",
+      "bundleIdentifier": "com.aquiris.hc2",
+      "developerName": "AQUIRIS GAME STUDIO LLC",
+      "subtitle": "ARCADE RACING FOR EVERYONE",
+      "localizedDescription": "ARCADE RACING FOR EVERYONE\n\nHorizon Chase 2 is the evolution of the award-winning racing franchise. Born under the arcade sign, this game fulfills your senses through immersive and high-speed gameplay. This is the golden era of arcade racing brought to life over a modern and completely evolved experience.\n\r\n\n\r\nTRULY CLASSIC GAMEPLAY \n\r\n\n\r\nThe classic 90's signature gameplay keeps you in complete control of your cars at all times. Forget complex setups: you are one tick away from overtakes, forks, and nitrous. Surpass your rivals in the blink of an eye. Easy to play, but hard to master, this game demands \n\r\nsharp racing skills and quick reflexes to beat your opponents and cross the finish line. \n\r\n\n\r\nALL-IN MULTIPLAYER \n\r\n\n\r\nPlay every game mode with your friends! Join them on the couch with the split-screen multiplayer or assemble an Online Crew to race for bragging rights. You can decide to compete head-to-head for glory or progress together in the World Tour. No matter where you are, it's Arcade racing for everyone. \n\r\n\n\r\nTHRILLING ONLINE RACES & CHALLENGES \n\r\n\n\r\nUnleash the thrill of competition with Playground, our adrenaline-fueled game mode designed for ultimate online racing and exhilarating challenges. Take on opponents from multiple locations in heart-pounding Online Races. Test your mettle with electrifying Challenges where every turn brings new surprises. Step into the driver's seat, embrace the competition, and let your racing prowess shine in the Playground. \n\r\n\n\r\nTHE ART OF TOURING \n\r\n\n\r\nRace through an entirely 3D world, each turn revealing a distinct artistic style. Soak in the pulsating hues of each terrain, from sunlit plains to thunderous storm clouds, all enhanced by a soundtrack from the legendary Barry Leitch. This game takes arcade play and morphs it into an artistic marvel. New horizons will steer you to the beauty of a stunning and inviting visual trip and there's no turning back. \n\r\n\n\r\nYOUR RIDE, YOUR STYLE \n\r\n\n\r\nRed or blue? Solid paint jobs or complex decals? When visiting the Garage Shop, you can customize your car to match your own personal style. Unlock new cosmetic items, and upgrade your stats throughout the World Tour. Race all game modes to achieve your full collection of car customizations. Winning never felt so good.\n\r\n\n\r\nWHY PLAY HORIZON CHASE 2\n\r\n\n\r\n• A True Arcade Spirit Game\n\r\n• Classic Arcade Racing Signature Gameplay\n\r\n• Online Multiplayer: play every game mode with your friends\n\r\n• Local Multiplayer: bring back the classic couch multiplayer experience\n\r\n• Playground: race online against other players in challenging tracks\n\r\n• Unique Art Style and Immersive 3D Environments\n\r\n• Original Soundtrack by Barry Leitch\n\r\n• Race through dynamic weather conditions that alter how you approach each track\n\r\n• Friends and Global Leaderboards competition\n\r\n• Car Customization: cosmetic items for every vehicle\n\r\n• Upgrade your Car's performance in the Garage",
+      "iconURL": "https://apps.nabzclan.vip/images/1797867044_6521.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17978670447081436.webp",
+        "https://apps.nabzclan.vip/screenshots/17978670446206043.webp",
+        "https://apps.nabzclan.vip/screenshots/17978670441313658.webp",
+        "https://apps.nabzclan.vip/screenshots/17978670447665571.webp",
+        "https://apps.nabzclan.vip/screenshots/17978670442254593.webp",
+        "https://apps.nabzclan.vip/screenshots/17978670449632647.webp",
+        "https://apps.nabzclan.vip/screenshots/17978670442244807.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17978670447081436.webp",
+        "https://apps.nabzclan.vip/screenshots/17978670446206043.webp",
+        "https://apps.nabzclan.vip/screenshots/17978670441313658.webp",
+        "https://apps.nabzclan.vip/screenshots/17978670447665571.webp",
+        "https://apps.nabzclan.vip/screenshots/17978670442254593.webp",
+        "https://apps.nabzclan.vip/screenshots/17978670449632647.webp",
+        "https://apps.nabzclan.vip/screenshots/17978670442244807.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.6.8",
+          "buildVersion": "12187",
+          "date": "2026-12-21T10:30:44-05:00",
+          "localizedDescription": "Horizon Chase 2 (Apple Arcade) v1.6.8 (1.89 GB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/343/app_331_nabzclan_sidelix.ipa",
+          "size": 2028783729,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "",
+          "NSLocationWhenInUseUsageDescription": "&gt;",
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.6.8",
+      "versionDate": "2026-12-21",
+      "versionDescription": "Horizon Chase 2 (Apple Arcade) v1.6.8 (1.89 GB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/343/app_331_nabzclan_sidelix.ipa",
+      "size": 2028783729,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "latest",
+          "label": "Latest Version",
+          "color": "#2ecc71",
+          "icon": "checkmark.seal.fill"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.aquiris.hc2",
+        "latest_version": "1.6.8",
+        "repo_version": "1.6.8",
+        "up_to_date": true,
+        "update_available": false,
+        "status": "up_to_date",
+        "price": "Free",
+        "is_paid": false,
+        "store_url": "https://apps.apple.com/us/app/horizon-chase-2/id1534920947",
+        "release_date": "2025-04-10T20:11:01Z",
+        "checked_at": "2026-12-21T16:38:07-05:00",
+        "track_id": 1534920947,
+        "track_name": "Horizon Chase 2"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-21T10:22:15-05:00",
+      "updatedDate": "2026-12-21T10:30:44-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "LIMBO+ (Apple Arcade)",
+      "bundleIdentifier": "com.playdeadgames.limbo.arcade",
+      "developerName": "Playdead",
+      "subtitle": "Limbo, the Apple Design Award winner, is now on Arcade.",
+      "localizedDescription": "Limbo, the Apple Design Award winner, is now on Arcade.\n\nPlaydead’s award-winning indie adventure is critically acclaimed for its captivating puzzle design and immersive sound and visuals. Its dark, misty spaces and haunting narrative will stay with you forever.\n\r\n\n\r\nWhat the press said:\n\r\n\n\r\n“Limbo is as close to perfect at what it does as a game can get.”\n\r\nDestructoid – 10/10\n\r\n\n\r\n“The game is a masterpiece.”\n\r\nGiant Bomb – 5/5\n\r\n\n\r\n“Limbo is genius. Freaky, weird genius. Disturbing, uncomfortable genius.”\n\r\nThe Escapist – 5/5\n\r\n\n\r\n“Dark, disturbing, yet eerily beautiful, Limbo is a world that deserves to be explored.”\n\r\nJoystiq – 5/5\n\r\n\n\r\nLimbo is the winner of more than 100 awards, including: \n\r\n\n\r\n- Best Downloadable (Gameinformer)\n\r\n- Best Puzzle Game (Gamespot)\n\r\n- The Best Indie Game (Kotaku)\n\r\n- Digital Game of the Year (GameReactor)\n\r\n- Best Horror Game (IGN)\n\r\n- Best Visual Arts (Game Developers Choice Awards)\n\r\n- Technical Excellence (Independent Games Festival)\n\r\n- Adventure Game of the Year (D.I.C.E. Awards)\n\r\n- Outstanding Achievement in Sound Design (D.I.C.E. Awards)",
+      "iconURL": "https://apps.nabzclan.vip/images/1797866900_2509.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17978669001494811.webp",
+        "https://apps.nabzclan.vip/screenshots/17978669002596884.webp",
+        "https://apps.nabzclan.vip/screenshots/17978669005956063.webp",
+        "https://apps.nabzclan.vip/screenshots/17978669002791000.webp",
+        "https://apps.nabzclan.vip/screenshots/17978669005343324.webp",
+        "https://apps.nabzclan.vip/screenshots/17978669002152664.webp",
+        "https://apps.nabzclan.vip/screenshots/17978669007347243.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17978669001494811.webp",
+        "https://apps.nabzclan.vip/screenshots/17978669002596884.webp",
+        "https://apps.nabzclan.vip/screenshots/17978669005956063.webp",
+        "https://apps.nabzclan.vip/screenshots/17978669002791000.webp",
+        "https://apps.nabzclan.vip/screenshots/17978669005343324.webp",
+        "https://apps.nabzclan.vip/screenshots/17978669002152664.webp",
+        "https://apps.nabzclan.vip/screenshots/17978669007347243.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "3",
+          "date": "2026-12-21T10:28:20-05:00",
+          "localizedDescription": "LIMBO+ (Apple Arcade) v1.0.1 (126.02 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/344/app_332_nabzclan_sidelix.ipa",
+          "size": 132136812,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.0.1",
+      "versionDate": "2026-12-21",
+      "versionDescription": "LIMBO+ (Apple Arcade) v1.0.1 (126.02 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/344/app_332_nabzclan_sidelix.ipa",
+      "size": 132136812,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "needs_update",
+          "label": "Needs Update (v1.0.2)",
+          "color": "#f39c12",
+          "icon": "arrow.triangle.2.circlepath"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.playdeadgames.limbo.arcade",
+        "latest_version": "1.0.2",
+        "repo_version": "1.0.1",
+        "up_to_date": false,
+        "update_available": true,
+        "status": "update_available",
+        "price": "Free",
+        "is_paid": false,
+        "store_url": "https://apps.apple.com/us/app/limbo/id1618201675",
+        "release_date": "2025-05-14T04:23:17Z",
+        "checked_at": "2026-12-21T16:38:07-05:00",
+        "track_id": 1618201675,
+        "track_name": "LIMBO+"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-21T10:27:47-05:00",
+      "updatedDate": "2026-12-21T10:28:20-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Ryukgram (Hacked)",
+      "bundleIdentifier": "com.burbn.instagram.23",
+      "developerName": "ryukgram team",
+      "subtitle": "Features: General Hide ads and Meta AI Hide the TestFlight popup and turn off app haptics Always mute keeps ev",
+      "localizedDescription": "Features: General Hide ads and Meta AI Hide the TestFlight popup and turn off app haptics Always mute keeps everything silent until you tap a speaker or press volume Copy captions, comments, and profile info, or select just part of the text Download, copy, or expand image and GIF comments Send any Giphy link as a comment GIF and pin your favorites Download audio from the reels audio page or any music picker Audio categories in every music picker: hold a song to file it, then play and pick from a row under the tabs Clean shared links for embeds and strip tracking, with your own param list and many more\n\nFeatures:\n\nGeneral\n\nHide ads and Meta AI\n\nHide the TestFlight popup and turn off app haptics\n\nAlways mute keeps everything silent until you tap a speaker or press volume\n\nCopy captions, comments, and profile info, or select just part of the text\n\nDownload, copy, or expand image and GIF comments\n\nSend any Giphy link as a comment GIF and pin your favorites\n\nDownload audio from the reels audio page or any music picker\n\nAudio categories in every music picker: hold a song to file it, then play and pick from a row under the tabs\n\nClean shared links for embeds and strip tracking, with your own param list\n\nOpen links in an external browser or straight from the clipboard\n\nTappable links, emails and phone numbers in captions, comments and bios\n\nNative color picker, teen app icons, and the bundled app icons\n\nLiquid glass controls with a force off switch\n\nInstagram Plus features, or just hide its upsells\n\nNotes tweaks: hide the tray or friends map, custom themes\n\nHide suggested accounts and searches, trending, the explore grid, sensitive covers, and surveys\n\nCompact save sheet that skips the empty collections prompt\n\nHide reels in explore\n\nStat pills on search and explore, picked and reordered by you\n\nAnonymous live viewing and toggleable live comments\n\nRedact RyukGram's buttons in screenshots and recordings\n\nUpdate checker with release notes\n\nSafari extension that opens any Instagram page in RyukGram and blocks app prompts\n\nCrash logs you can search and share\n\nFeed\n\nGrid feed: your home feed as thumbnails with stats, columns, shapes, spacing, shading, rounded corners and date format of your choice\n\nHold a tile to preview, like, follow, expand, share, or copy the link\n\nSwitch back to Instagram's feed from the header or a floating button\n\nHide the stories tray, suggested stories, highlights, and live streams\n\nView a profile picture from a story tray long press\n\nHide the whole feed, or just suggested posts, accounts, reels, threads, and Facebook cards\n\nCap posts in a row and filter by minimum likes, comments, views, or reposts\n\nTurn off video autoplay\n\nHide the full screen button on feed videos\n\nPlay feed reels in place\n\nLong press any media to open it full screen\n\nCustom date format with relative times\n\nTurn off background and home button refresh\n\nStatus bar tap scrolls up only, or does nothing\n\nStop the feed swipe from opening the camera\n\nConfirm pull to refresh, or refresh only the stories tray\n\nReorder, hide, or drop the counts on post buttons\n\nReels\n\nCustom tap controls and auto scroll that skips sponsored and photo reels\n\nHold controls for pause, the options menu, or picture in picture\n\nPlayback menu for speed, seek, next and previous, sound, and picture in picture\n\nAction button, playback menu and menu button hold in the long video player\n\nAlways visible scrubber, no auto unmute, and refresh confirmation\n\nExpanded view without cropped sides\n\nUnlock password locked reels\n\nReorder, hide, or drop the counts on sidebar buttons\n\nHide the header, friend avatars, promo pills, the comment bar, and live streams\n\nSwipe left to open the author's profile\n\nShow the repost date\n\nDisable reel scrolling\n\nReels limit per session or per day, with time or reel caps, chosen weekdays, reels-free days, a week chart, break nudges, and strict mode\n\nLimited extra time with a daily cap and optional wait\n\nHide feed videos once a limit hits\n\nFilter reels by minimum likes, comments, views, or reposts\n\nEnhanced pause and play mode\n\nAction buttons\n\nContext aware menus on feed, reels, stories, DMs, and profiles\n\nConfigurable default tap and icon browser\n\nBulk download carousels and multiple stories\n\nSave a photo post with its music as a video\n\nSave a photo story as just the image\n\nRepost through Instagram's own flow\n\nFull screen viewer with zoom and swipe\n\nDrag overlay buttons into place on a live preview, with size and spacing controls\n\nProfile\n\nZoom or save the profile picture, and view every picture on the account\n\nView highlight covers from a long press\n\nAction button for info, the picture, and follower stats\n\nFollows you back indicator in lists and on profiles\n\nCopy notes and reveal full counts\n\nSpoof your picture, username, name, bio, Threads handle, stats, badge, post metrics and story views on your device\n\nClone any profile into your spoof and keep it synced\n\nSpoof multipliers that grow with the real count, with an optional base and random daily growth\n\nHide the Threads button\n\nSort and search follower and following lists\n\nFollow request tracker, even for requests canceled before you answer\n\nConfirm or decline follow requests in bulk, with a warning before asking someone who declined you\n\nProfile analyzer\n\nFollower and following scans with mutuals and non followbacks\n\nNew and lost trackers across scans\n\nChange history for name, username, bio, and picture\n\nInline and batch follow, unfollow, and remove\n\nPrivate log of profiles you open, with notes, filters and export\n\nWatchlist that checks accounts on a schedule\n\nTracked changes for username, name, bio, links, picture, privacy, follow back and counts, with alerts per type\n\nWatchlist saves new stories, posts, reels and profile pictures to the gallery\n\nPer check toggles and a badge for gains and losses\n\nSaving\n\nHD downloads up to 1080p with a quality picker and preview\n\nFull resolution photos, or pick the size\n\nAudio only and raw photo options\n\nSave, share, or copy any sticker, animated ones included\n\nSave all media from any profile by count or date range, queued with a daily limit\n\nDownload manager with live speed, filters, and bulk select\n\nDownload history with redownload\n\nDuplicate check before saving the same media twice\n\nAuto retry for dropped downloads\n\nSave into a dedicated RyukGram album\n\nAdvanced encoding for codec, bitrate, and resolution\n\nConsistent filenames stamped with the post date, with an optional ryuk_ prefix\n\nOptional download confirmation\n\nGallery\n\nPrivate in-app library for every download\n\nImages, video, audio, and animated GIFs\n\nFilter by type, source, uploader, date, favorites, and folders\n\nSort by date, name, or size\n\nGroup by user into sections or folders, from 2 to 5 columns\n\nPosts and stories stay one swipeable album, which you can group or split\n\nImport your own photos, videos and files\n\nPick from it inside Instagram to send or post several at once\n\nRepost any photo, video or GIF as a story, post or reel\n\nEdit photos, videos, audio and GIFs, saved as new or over the original\n\nInfo page with source details, camera and codec info, and location removal\n\nUpgrade saved media to HD\n\nSave a folder or the whole view to Photos\n\nDeleted filter for saved posts and stories removed from Instagram\n\nStories and messages\n\nKeep deleted messages, including your own unsends, marked how you like\n\nSearchable log of every unsent message, with a jump to where it sat\n\nCatch view-once media that arrives while Instagram is closed\n\nLog view-once media when you open it\n\nActivity notifications for reads, online, offline, and typing, per person\n\nActivity log as a filterable timeline\n\nAccurate active status\n\nStory playback menu for speed, seek, next and previous, sound, and picture in picture\n\nYour own fonts in the story text tool\n\nManual and automatic mark as seen\n\nHold the eye button to mark a whole story reel seen, or up to where you are\n\nMark chats seen on your device only\n\nSeen stories hide or tint the eye button for 48 hours\n\nSend audio as a file or voice note, with a trim editor\n\nSend an image as your doodle in Draw\n\nDownload voice messages\n\nForce the missing sound toggle in the DM camera\n\nTurn off typing status, the vanish swipe, and view once limits\n\nPick the score you send in the DM emoji game\n\nHide shared reels in chats\n\nToggle your activity status from the DMs inbox\n\nCustom chat backgrounds from an image, video, or GIF\n\nFilter, sort, search, and pin story viewers, with their reactions\n\nArchive your own stories with their viewers, plus story stats\n\nView story mentions and reveal poll and quiz results\n\nBypass Reveal stickers and pick custom sticker colors\n\nCutout stickers from the gallery\n\nStory backgrounds in any color or gradient\n\nLong videos post to stories as back to back parts, not trimmed\n\nDownload disappearing DM media in full quality\n\nHide the views toggle and keep views blocked\n\nSend Instants from your album, with crop and trim\n\nAuto close the Instants viewer\n\nToggle the Instants switch confirmation from the viewer\n\nKeep Instants unseen until you mark them seen\n\nRecord voice and video calls, browsed per person\n\nSave, share, or delete recordings in bulk, or share them as audio only\n\nInterface\n\nCustom notification sounds for DMs and other alerts\n\nHide Instagram's in-app banners\n\nNotification pill you can place anywhere\n\nMirror notifications to the iOS notification center\n\nReorder and hide tab bar icons on a live preview\n\nNative iOS liquid glass tab bar on iOS 26 with 5 tabs or fewer\n\nAdd RyukGram screens, Saved and Activity as tabs, and pick the launch tab\n\nHold any tab to open a RyukGram screen\n\nMessages-only mode on a schedule, for a set time, or from Shortcuts links\n\nShortcuts links to switch Messages-only and Reels limit from iOS automations, or from a file without opening Instagram\n\nForce Instagram into any supported language\n\nHome shortcut button with new item badges, also shown on added tabs\n\nNotification history with filters and search\n\nBring back the old Instagram logo\n\nInstagram feature flags browser to read, change, export and import Instagram's internal MobileConfig settings\n\nEvery MobileConfig config named, with notes, search, and new ones marked per update\n\nRecord which configs Instagram reads during any action\n\nConfirm actions\n\nOptional confirmations for likes, follows, reposts, calls, comments, and more\n\nConfirm DM reactions\n\nFake location\n\nOverride your location with a map picker and saved presets\n\nTheme\n\nOff, light, dark, or OLED, applied to Instagram only\n\nOLED chat theme and matching keyboard\n\nCustom fonts for Instagram, RyukGram, or both\n\nImport your own fonts, or download from thousands online\n\nCustom emoji fonts\n\nManage installed fonts in bulk\n\nSecurity and privacy\n\nMask the device identifiers Instagram reads\n\nPasscode and biometric lock for settings, chats, logs, recordings, and the app\n\nHidden chats with per account lists, optionally kept out of the share sheet\n\nApp switcher shroud and hidden previews for locked chats\n\nBackup and profiles\n\nExport settings and feature data as JSON or an encrypted bundle\n\nRestore with replace or merge, scoped to the accounts you pick or into a new profile\n\nSave your setup as a named profile and switch in a tap\n\nName, color, duplicate, or share profiles as files\n\nTie a profile to Instagram accounts so it switches with them\n\nReset a profile or turn everything off in it\n\nSee and clear what RyukGram keeps on your device\n\nLocalization\n\nEnglish, Spanish, French, Russian, Korean, Japanese, Arabic, Vietnamese, Chinese, Portuguese, Turkish, Indonesian, and Slovak\n\nIn app language picker\n\nOptimization\n\nClear the Instagram cache on demand or on a timer\n\nInstagram API controls to reuse replies, pace requests, and cap daily actions and scans",
+      "iconURL": "https://apps.nabzclan.vip/images/1797794461_5581.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://apps.nabzclan.vip/screenshots/17977944614131493.webp",
+        "https://apps.nabzclan.vip/screenshots/17977944624034781.webp",
+        "https://apps.nabzclan.vip/screenshots/17977944628135854.webp",
+        "https://apps.nabzclan.vip/screenshots/17977944626966088.webp",
+        "https://apps.nabzclan.vip/screenshots/17977944629826725.webp",
+        "https://apps.nabzclan.vip/screenshots/17977944626959238.webp",
+        "https://apps.nabzclan.vip/screenshots/17977944629437051.webp"
+      ],
+      "screenshotURLs": [
+        "https://apps.nabzclan.vip/screenshots/17977944614131493.webp",
+        "https://apps.nabzclan.vip/screenshots/17977944624034781.webp",
+        "https://apps.nabzclan.vip/screenshots/17977944628135854.webp",
+        "https://apps.nabzclan.vip/screenshots/17977944626966088.webp",
+        "https://apps.nabzclan.vip/screenshots/17977944629826725.webp",
+        "https://apps.nabzclan.vip/screenshots/17977944626959238.webp",
+        "https://apps.nabzclan.vip/screenshots/17977944629437051.webp"
+      ],
+      "versions": [
+        {
+          "version": "459.1.0",
+          "buildVersion": "1141424969",
+          "date": "2026-12-20T14:21:01-05:00",
+          "localizedDescription": "Ryukgram (Hacked) v459.1.0 (379.49 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/340/app_23_nabzclan_sidelix.ipa",
+          "size": 397920492,
+          "minOSVersion": "16.3"
+        },
+        {
+          "version": "458.0.0",
+          "buildVersion": "3",
+          "date": "2026-12-18T01:09:19-05:00",
+          "localizedDescription": "Ryukgram (Hacked) v458.0.0 (326.21 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/274/app_23_nabzclan_sidelix.ipa",
+          "size": 397920492,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "456.0.0",
+          "buildVersion": "2",
+          "date": "2026-11-28T20:53:16-05:00",
+          "localizedDescription": "Ryukgram (Hacked) v456.0.0 (367.00 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/230/app_23_nabzclan_sidelix.ipa",
+          "size": 397920492,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "453.0.0",
+          "buildVersion": "1",
+          "date": "2026-11-20T22:33:04-05:00",
+          "localizedDescription": "Ryukgram (Hacked) v453.0.0 (332.10 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/23/app_23_nabzclan_sidelix.ipa",
+          "size": 397920492,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Instagram uses this to connect your Apple Music account so you can add music to your content.",
+          "NSBluetoothAlwaysUsageDescription": "This allows your phone to find and connect to the glasses using a Bluetooth connection.",
+          "NSCalendarsUsageDescription": "This will let Instagram sync events to your calendar.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "This will let Instagram sync events to your calendar.",
+          "NSCameraUsageDescription": "Instagram uses your device's camera to do things like help you take photos, record videos and use effects.",
+          "NSContactsUsageDescription": "Instagram will use your contacts to suggest people and things you care about, and offer a better service. Your contacts will be periodically synced and securely stored on Instagram’s servers.",
+          "NSFaceIDUsageDescription": "Enable Face ID for quick and secure authentication on Instagram.",
+          "NSFocusStatusUsageDescription": "This allows Instagram to check to see if you’ve been missing notifications from friends. You can always change this later in settings.",
+          "NSLocalNetworkUsageDescription": "Used to discover and connect to compatible streaming devices on your Wi-Fi network.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
+          "NSLocationUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
+          "NSLocationWhenInUseUsageDescription": "Instagram uses this to make some features work, personalize content and help people find places. You can change your preferences at any time in your device settings.",
+          "NSMicrophoneUsageDescription": "Instagram uses your device's microphone to do things like help you record videos and preview audio effects.",
+          "NSPhotoLibraryAddUsageDescription": "This lets you save photos and videos to your Camera Roll.",
+          "NSPhotoLibraryUsageDescription": "Instagram uses access to your camera roll to do things like help you share photos and videos to Instagram, apply effects and suggest photos and videos to share.",
+          "NSSpeechRecognitionUsageDescription": "Instagram uses speech recognition to turn what you say into text, so you can speak a message instead of typing it.",
+          "NSUserTrackingUsageDescription": "This helps Instagram personalize ads we show you."
+        }
+      },
+      "version": "459.1.0",
+      "versionDate": "2026-12-20",
+      "versionDescription": "Ryukgram (Hacked) v459.1.0 (379.49 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/340/app_23_nabzclan_sidelix.ipa",
+      "size": 397920492,
+      "type": 1,
+      "badges": [
+        {
+          "key": "recently_updated",
+          "label": "Recently Updated",
+          "color": "#10b981",
+          "icon": "arrow.triangle.2.circlepath"
+        },
+        {
+          "key": "sideload_exclusive",
+          "label": "Exclusive / Sideload",
+          "color": "#8e44ad",
+          "icon": "sparkles"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": false,
+        "bundleIdentifier": "com.burbn.instagram.23",
+        "latest_version": null,
+        "repo_version": "459.1.0",
+        "up_to_date": null,
+        "update_available": false,
+        "status": "custom_sideload",
+        "price": null,
+        "is_paid": false,
+        "store_url": null,
+        "release_date": null,
+        "checked_at": "2026-12-21T18:38:20-05:00"
+      },
+      "releaseType": "updated",
+      "addedDate": "2026-11-20T22:31:33-05:00",
+      "updatedDate": "2026-12-20T14:21:02-05:00",
       "vipOnly": false,
       "vipMinTier": 0,
       "freeAccess": false,
