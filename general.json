@@ -2213,17 +2213,25 @@
       "type": 1,
       "bundleID": "com.risesci.nyx",
       "bundleIdentifier": "com.risesci.nyx",
-      "version": "0.1.664",
-      "versionDate": "2026-12-22",
+      "version": "0.1.665",
+      "versionDate": "2026-12-23",
       "fullDate": "20260807020601",
-      "size": 139700561,
+      "size": 141570037,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-08-2026/RiseSleep_0.1.618_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/RiseSleep_0.1.664_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/RiseSleep_0.1.665_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
       "versions": [
+        {
+          "version": "0.1.665",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/RiseSleep_0.1.665_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 141570037,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "0.1.665"
+        },
         {
           "version": "0.1.664",
           "date": "2026-12-22",
@@ -39781,17 +39789,25 @@
       "type": 1,
       "bundleID": "com.ADPTVLTD.push",
       "bundleIdentifier": "com.ADPTVLTD.push",
-      "version": "4.4.1",
-      "versionDate": "2026-12-18",
+      "version": "4.5.0",
+      "versionDate": "2026-12-23",
       "fullDate": "20260731184804",
-      "size": 92413866,
+      "size": 88749378,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-07-2026/PUSH_3.13.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/PUSH_4.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/PUSH_4.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
       "versions": [
+        {
+          "version": "4.5.0",
+          "date": "2026-12-23",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/PUSH_4.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 88749378,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "4.5.0"
+        },
         {
           "version": "4.4.1",
           "date": "2026-12-18",
@@ -212497,6 +212513,15 @@
       ],
       "versions": [
         {
+          "version": "beta 1.1.1",
+          "buildVersion": "1.1.1",
+          "date": "2026-12-23T12:41:30-05:00",
+          "localizedDescription": "Beta 1.1.1\n• Sign-in links open Ally again.\n• Ally asks for the microphone and camera when you first open it.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/326/app_271_nabzclan_sidelix.ipa",
+          "size": 6023897,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "beta 1.1",
           "buildVersion": "1.1.0",
           "date": "2026-12-19T21:41:23-05:00",
@@ -212535,11 +212560,11 @@
           "NSScreenCaptureUsageDescription": "Ally AI needs Screen Recording access so you can share your displays and windows during live vision and friend calls."
         }
       },
-      "version": "beta 1.1",
-      "versionDate": "2026-12-19",
+      "version": "beta 1.1.1",
+      "versionDate": "2026-12-23",
       "versionDescription": "Beta 1.0 Release:\n• Native iOS & iPadOS shell for Ally AI with Live Voice & Vision Calls, animated avatars, and Living Memory.\n• Simultaneous Camera + HD Screen Share and Smart Friends Co-Call (Web & Native App join).\n• Hardened system-browser Sign in with NabzClan deep-link flow (allyai://auth).\n• Cross-device relay to control and inspect your paired Mac & Windows Ally Desktop right from your iPhone.",
       "downloadURL": "https://appstore.sidelix.vip/repos/download/326/app_271_nabzclan_sidelix.ipa",
-      "size": 6022878,
+      "size": 6023897,
       "type": 1,
       "badges": [
         {
