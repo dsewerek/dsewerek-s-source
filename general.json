@@ -183963,6 +183963,14 @@
       "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.baconmania.jessi.png",
       "versions": [
         {
+          "version": "1.2",
+          "date": "2026-12-24T19:53:41Z",
+          "localizedDescription": "Changelogs:\n\nJVM's can now run in a separate process on jailed devices, so the app doesn't close after stopping a server or installing forge/neoforge\nSignificantly improved performance by switching from Serial GC to G1GC\nSupport for PumpkinMC and Eaglercraft\nAutomatic server backups\nJESSI Pro beta (Tunneling and Cloud Backups)\nSeveral bugfixes and minor improvements\n",
+          "downloadURL": "https://github.com/Baconium/JESSI/releases/download/1.2/JESSI.ipa",
+          "size": 25403222,
+          "buildVersion": "1.2"
+        },
+        {
           "version": "1.1.2",
           "date": "2026-10-06T07:24:52Z",
           "localizedDescription": "changelog:\n\nproper jailbreak support! jailbroken users can now install JESSI via a package manager instead of having to install TrollStore/TrollStore Lite\nPumpkinMC support (still requires JIT)\nPumpkinMC plugin downloading support\nPumpkinMC plugin permission manager\nJIT enabler now probes for a loopback VPN connection rather than relying on LocalDevVPN\n",
@@ -184051,10 +184059,10 @@
           "buildVersion": "b2"
         }
       ],
-      "version": "1.1.2",
-      "versionDate": "2026-10-06",
-      "size": 12168815,
-      "downloadURL": "https://github.com/Baconium/JESSI/releases/download/1.1.2/JESSI.ipa"
+      "version": "1.2",
+      "versionDate": "2026-12-24",
+      "size": 25403222,
+      "downloadURL": "https://github.com/Baconium/JESSI/releases/download/1.2/JESSI.ipa"
     },
     {
       "name": "Bunny (TestFlight)",
