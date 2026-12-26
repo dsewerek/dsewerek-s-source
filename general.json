@@ -390,17 +390,25 @@
       "type": 1,
       "bundleID": "com.sfun.snapedit",
       "bundleIdentifier": "com.sfun.snapedit",
-      "version": "6.34",
-      "versionDate": "2026-12-18",
+      "version": "6.35",
+      "versionDate": "2026-12-26",
       "fullDate": "20260807061207",
-      "size": 109215700,
+      "size": 109935299,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-08-2026/SnapEdit_6.23_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/SnapEdit_6.34_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/SnapEdit_6.35_Pro_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sfun.snapedit.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sfun.snapedit.png",
       "versions": [
+        {
+          "version": "6.35",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/SnapEdit_6.35_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 109935299,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "6.35"
+        },
         {
           "version": "6.34",
           "date": "2026-12-18",
@@ -5542,17 +5550,25 @@
       "type": 1,
       "bundleID": "com.readdle.Scanner",
       "bundleIdentifier": "com.readdle.Scanner",
-      "version": "9.1.2",
-      "versionDate": "2026-12-21",
+      "version": "9.1.3",
+      "versionDate": "2026-12-26",
       "fullDate": "20260807003504",
-      "size": 163193973,
+      "size": 163570318,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-08-2026/ScannerPro_8.38.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/ScannerPro_9.1.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/ScannerPro_9.1.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.Scanner.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.Scanner.png",
       "versions": [
+        {
+          "version": "9.1.3",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/ScannerPro_9.1.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 163570318,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "9.1.3"
+        },
         {
           "version": "9.1.2",
           "date": "2026-12-21",
@@ -33479,17 +33495,25 @@
       "type": 1,
       "bundleID": "com.solveit.lut-studio",
       "bundleIdentifier": "com.solveit.lut-studio",
-      "version": "4.1.6",
-      "versionDate": "2026-12-14",
+      "version": "4.1.7",
+      "versionDate": "2026-12-26",
       "fullDate": "20260803142749",
-      "size": 195176675,
+      "size": 195178560,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-08-2026/LUTStudio_3.0.15_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/LUTStudio_4.1.6_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/LUTStudio_4.1.7_Pro_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.solveit.lut-studio.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.solveit.lut-studio.png",
       "versions": [
+        {
+          "version": "4.1.7",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/LUTStudio_4.1.7_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 195178560,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "4.1.7"
+        },
         {
           "version": "4.1.6",
           "date": "2026-12-14",
@@ -55243,17 +55267,25 @@
       "type": 1,
       "bundleID": "ru.routes.peakvisor",
       "bundleIdentifier": "ru.routes.peakvisor",
-      "version": "5.134",
-      "versionDate": "2026-12-22",
+      "version": "5.135",
+      "versionDate": "2026-12-26",
       "fullDate": "20260724205645",
-      "size": 171747719,
+      "size": 171899017,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-07-2026/PeakVisor_5.103_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-12-2026/PeakVisor_5.134_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/PeakVisor_5.135_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ru.routes.peakvisor.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ru.routes.peakvisor.png",
       "versions": [
+        {
+          "version": "5.135",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/PeakVisor_5.135_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 171899017,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "5.135"
+        },
         {
           "version": "5.134",
           "date": "2026-12-22",
@@ -156203,12 +156235,21 @@
       "tintColor": "08f9f9",
       "category": "games",
       "version": "3.5.6",
-      "versionDate": "2026-07-20",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2081",
-      "size": 1273808136,
+      "versionDate": "2026-12-26",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/355/app_343_nabzclan_sidelix.ipa",
+      "size": 1273968799,
       "title": "Dead Cells+",
       "url": "https://github.com/localsend/localsend",
       "versions": [
+        {
+          "version": "3.5.6",
+          "buildVersion": "20",
+          "date": "2026-12-26T08:17:30-05:00",
+          "localizedDescription": "Dead Cells+ (Apple Arcade) v3.5.6 (1.19 GB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/355/app_343_nabzclan_sidelix.ipa",
+          "size": 1273968799,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "3.5.6",
           "date": "2026-07-20",
@@ -179578,11 +179619,20 @@
       "name": "WorldBox",
       "bundleIdentifier": "com.mkarpenko.worldbox",
       "localizedDescription": "from @riftysIPAlibrary |\n------------------------\nName: WorldBox - God Sandbox\n\nTweak: Free iAP\n\nVersion: 0.22.21\n\nMade by @riftysIPAlibrary",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2094",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/354/app_342_nabzclan_sidelix.ipa",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/27/4b/ec/274becd6-374b-500e-aba2-7a15fb344020/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/512x512bb.jpg",
       "version": "0.51.4",
-      "size": 146667247,
+      "size": 147750642,
       "versions": [
+        {
+          "version": "0.51.4",
+          "buildVersion": "725",
+          "date": "2026-12-26T08:11:30-05:00",
+          "localizedDescription": "WorldBox - God Sandbox (Hacked) v0.51.4 (140.91 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/354/app_342_nabzclan_sidelix.ipa",
+          "size": 147750642,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "0.51.4",
           "date": "2026-07-11",
@@ -179600,7 +179650,7 @@
           "date": "2000-01-01"
         }
       ],
-      "versionDate": "2026-07-11"
+      "versionDate": "2026-12-26"
     },
     {
       "name": "Smash Hit",
@@ -191525,11 +191575,11 @@
       "bundleID": "com.siliconjelly.mimpi2",
       "bundleIdentifier": "com.siliconjelly.mimpi2",
       "version": "6.1",
-      "versionDate": "2026-07-20",
+      "versionDate": "2026-12-26",
       "fullDate": "20260720130504",
-      "size": 80239288,
+      "size": 96298822,
       "down": "https://appstore.sidelix.vip/download-repo-source/2032",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2032",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/359/app_347_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2269",
       "appstore_download_count": 143,
       "developerName": "sidelix",
@@ -191547,6 +191597,15 @@
       "versions": [
         {
           "version": "6.1",
+          "buildVersion": "610.650",
+          "date": "2026-12-26T08:16:01-05:00",
+          "localizedDescription": "Mimpi Dreams v6.1 (91.84 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/359/app_347_nabzclan_sidelix.ipa",
+          "size": 96298822,
+          "minOSVersion": "10.0"
+        },
+        {
+          "version": "6.1",
           "date": "2026-07-20",
           "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2032",
           "size": 80239288,
@@ -191560,12 +191619,12 @@
       "type": 1,
       "bundleID": "com.rawfury.townscaper",
       "bundleIdentifier": "com.rawfury.townscaper",
-      "version": "1.04",
-      "versionDate": "2026-07-20",
+      "version": "1.20",
+      "versionDate": "2026-12-26",
       "fullDate": "20260720124200",
-      "size": 31699904,
+      "size": 31237167,
       "down": "https://appstore.sidelix.vip/download-repo-source/2099",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2099",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/352/app_340_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2336",
       "appstore_download_count": 185,
       "developerName": "sidelix",
@@ -191582,6 +191641,15 @@
       ],
       "versions": [
         {
+          "version": "1.20",
+          "buildVersion": "23",
+          "date": "2026-12-26T08:07:47-05:00",
+          "localizedDescription": "Townscaper v1.20 (29.79 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/352/app_340_nabzclan_sidelix.ipa",
+          "size": 31237167,
+          "minOSVersion": "10.0"
+        },
+        {
           "version": "1.04",
           "date": "2026-07-20",
           "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2099",
@@ -191597,11 +191665,11 @@
       "bundleID": "com.hg.townsmen7",
       "bundleIdentifier": "com.hg.townsmen7",
       "version": "1.14.8",
-      "versionDate": "2026-07-20",
+      "versionDate": "2026-12-26",
       "fullDate": "20260720124147",
-      "size": 98709213,
+      "size": 97967785,
       "down": "https://appstore.sidelix.vip/download-repo-source/2101",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2101",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/351/app_339_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2338",
       "appstore_download_count": 189,
       "developerName": "sidelix",
@@ -191617,6 +191685,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "1.14.8",
+          "buildVersion": "97",
+          "date": "2026-12-26T08:07:35-05:00",
+          "localizedDescription": "Townsmen Premium v1.14.8 (93.43 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/351/app_339_nabzclan_sidelix.ipa",
+          "size": 97967785,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "1.14.8",
           "date": "2026-07-20",
@@ -193384,11 +193461,11 @@
       "bundleID": "com.bigduckgames.flowplus",
       "bundleIdentifier": "com.bigduckgames.flowplus",
       "version": "1.1",
-      "versionDate": "2026-07-11",
+      "versionDate": "2026-12-26",
       "fullDate": "20260711193013",
-      "size": 14186048,
+      "size": 14436414,
       "down": "https://appstore.sidelix.vip/download-repo-source/2057",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2057",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/353/app_341_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2294",
       "appstore_download_count": 51,
       "developerName": "sidelix",
@@ -193405,6 +193482,15 @@
         "Apple - Arcade Games"
       ],
       "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "1.1.1",
+          "date": "2026-12-26T08:10:06-05:00",
+          "localizedDescription": "Flow Free+ (Apple Arcade) v1.1 (13.77 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/353/app_341_nabzclan_sidelix.ipa",
+          "size": 14436414,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "1.1",
           "date": "2026-07-11",
@@ -193456,12 +193542,12 @@
       "type": 1,
       "bundleID": "com.hypgames.arcadepool",
       "bundleIdentifier": "com.hypgames.arcadepool",
-      "version": "1.1.1",
-      "versionDate": "2026-07-11",
+      "version": "1.01.01",
+      "versionDate": "2026-12-26",
       "fullDate": "20260711185808",
-      "size": 189390131,
+      "size": 189650082,
       "down": "https://appstore.sidelix.vip/download-repo-source/2194",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2194",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/349/app_337_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2431",
       "appstore_download_count": 314,
       "developerName": "sidelix",
@@ -193479,6 +193565,15 @@
       ],
       "versions": [
         {
+          "version": "1.01.01",
+          "buildVersion": "710436",
+          "date": "2026-12-26T08:05:23-05:00",
+          "localizedDescription": "Ultimate Pool Battle+ (Apple Arcade) v1.01.01 (180.86 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/349/app_337_nabzclan_sidelix.ipa",
+          "size": 189650082,
+          "minOSVersion": "10.0"
+        },
+        {
           "version": "1.1.1",
           "date": "2026-07-11",
           "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2194",
@@ -193494,11 +193589,11 @@
       "bundleID": "com.dinopoloclub.minimotorways",
       "bundleIdentifier": "com.dinopoloclub.minimotorways",
       "version": "1.20.2",
-      "versionDate": "2026-07-11",
+      "versionDate": "2026-12-26",
       "fullDate": "20260711185730",
-      "size": 109279916,
+      "size": 109940155,
       "down": "https://appstore.sidelix.vip/download-repo-source/2195",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2195",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/348/app_336_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2432",
       "appstore_download_count": 74,
       "developerName": "sidelix",
@@ -193517,6 +193612,15 @@
       "versions": [
         {
           "version": "1.20.2",
+          "buildVersion": "1",
+          "date": "2026-12-26T08:04:09-05:00",
+          "localizedDescription": "Mini Motorways (Apple Arcade) v1.20.2 (104.85 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/348/app_336_nabzclan_sidelix.ipa",
+          "size": 109940155,
+          "minOSVersion": "10.0"
+        },
+        {
+          "version": "1.20.2",
           "date": "2026-07-11",
           "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2195",
           "size": 109279916,
@@ -193530,12 +193634,12 @@
       "type": 1,
       "bundleID": "pl.idreams.cotd.plus",
       "bundleIdentifier": "pl.idreams.cotd.plus",
-      "version": "1.05",
-      "versionDate": "2026-07-11",
+      "version": "1.04",
+      "versionDate": "2026-12-26",
       "fullDate": "20260711185713",
-      "size": 214562578,
+      "size": 215050643,
       "down": "https://appstore.sidelix.vip/download-repo-source/2196",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2196",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/347/app_335_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2433",
       "appstore_download_count": 86,
       "developerName": "sidelix",
@@ -193553,6 +193657,15 @@
       ],
       "versions": [
         {
+          "version": "1.04",
+          "buildVersion": "1",
+          "date": "2026-12-26T08:03:57-05:00",
+          "localizedDescription": "Creatures of the Deep+ (Apple Arcade) v1.04 (205.09 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/347/app_335_nabzclan_sidelix.ipa",
+          "size": 215050643,
+          "minOSVersion": "10.0"
+        },
+        {
           "version": "1.05",
           "date": "2026-07-11",
           "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2196",
@@ -193568,11 +193681,11 @@
       "bundleID": "com.marmalade.gol2.aa",
       "bundleIdentifier": "com.marmalade.gol2.aa",
       "version": "1.0.4",
-      "versionDate": "2026-07-11",
+      "versionDate": "2026-12-26",
       "fullDate": "20260711185648",
-      "size": 772073681,
+      "size": 773596634,
       "down": "https://appstore.sidelix.vip/download-repo-source/2197",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2197",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/350/app_338_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2434",
       "appstore_download_count": 73,
       "developerName": "sidelix",
@@ -193589,6 +193702,15 @@
         "Apple - Arcade Games"
       ],
       "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "231",
+          "date": "2026-12-26T08:09:12-05:00",
+          "localizedDescription": "The Game of Life 2+ (Apple Arcade) v1.0.4 (737.76 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/350/app_338_nabzclan_sidelix.ipa",
+          "size": 773596634,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "1.0.4",
           "date": "2026-07-11",
@@ -194743,12 +194865,12 @@
       "type": 1,
       "bundleID": "com.cateater.funapps.stopmotionstudiopro",
       "bundleIdentifier": "com.cateater.funapps.stopmotionstudiopro",
-      "version": "25.12",
-      "versionDate": "2026-06-12",
+      "version": "25.12.8857",
+      "versionDate": "2026-12-26",
       "fullDate": "20260612125448",
-      "size": 168444371,
+      "size": 171336162,
       "down": "https://appstore.sidelix.vip/download-repo-source/2041",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2041",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/356/app_344_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2278",
       "appstore_download_count": 156,
       "developerName": "sidelix",
@@ -194764,6 +194886,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "25.12.8857",
+          "buildVersion": "8857",
+          "date": "2026-12-26T08:13:14-05:00",
+          "localizedDescription": "Stop Motion Studio Pro v25.12.8857 (163.40 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/356/app_344_nabzclan_sidelix.ipa",
+          "size": 171336162,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "25.12",
           "date": "2026-06-12",
@@ -194888,12 +195019,12 @@
       "type": 1,
       "bundleID": "com.ibearsoft.moneypro",
       "bundleIdentifier": "com.ibearsoft.moneypro",
-      "version": "2.11.28",
-      "versionDate": "2026-06-11",
+      "version": "2.11.35",
+      "versionDate": "2026-12-26",
       "fullDate": "20260611170530",
-      "size": 170952672,
+      "size": 174142881,
       "down": "https://appstore.sidelix.vip/download-repo-source/2033",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2033",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/360/app_348_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2270",
       "appstore_download_count": 174,
       "developerName": "sidelix",
@@ -194909,6 +195040,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "2.11.35",
+          "buildVersion": "629",
+          "date": "2026-12-26T08:20:26-05:00",
+          "localizedDescription": "Money Pro: Personal Finance AR v2.11.35 (166.08 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/360/app_348_nabzclan_sidelix.ipa",
+          "size": 174142881,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "2.11.28",
           "date": "2026-06-11",
@@ -194968,11 +195108,11 @@
       "bundleID": "com.maplepop.bmsea",
       "bundleIdentifier": "com.maplepop.bmsea",
       "version": "6.4",
-      "versionDate": "2026-06-11",
+      "versionDate": "2026-12-26",
       "fullDate": "20260611165003",
-      "size": 21258961,
+      "size": 24123157,
       "down": "https://appstore.sidelix.vip/download-repo-source/2030",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2030",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/357/app_345_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2267",
       "appstore_download_count": 138,
       "developerName": "sidelix",
@@ -194988,6 +195128,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "6.4",
+          "buildVersion": "1",
+          "date": "2026-12-26T08:13:36-05:00",
+          "localizedDescription": "MapleRead SE v6.4 (23.01 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/357/app_345_nabzclan_sidelix.ipa",
+          "size": 24123157,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "6.4",
           "date": "2026-06-11",
