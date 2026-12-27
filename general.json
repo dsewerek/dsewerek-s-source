@@ -38274,17 +38274,25 @@
       "type": 1,
       "bundleID": "in.muditbhargava.LookUp",
       "bundleIdentifier": "in.muditbhargava.LookUp",
-      "version": "13.1.1",
-      "versionDate": "2026-11-15",
+      "version": "13.1.2",
+      "versionDate": "2026-12-27",
       "fullDate": "20260801114644",
-      "size": 140713444,
+      "size": 140718897,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-08-2026/LookUp_12.1.5_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-11-2026/LookUp_13.1.1_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/LookUp_13.1.2_Premium_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/in.muditbhargava.LookUp.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/in.muditbhargava.LookUp.png",
       "versions": [
+        {
+          "version": "13.1.2",
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/LookUp_13.1.2_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 140718897,
+          "localizedDescription": "Injected with Premium",
+          "buildVersion": "13.1.2"
+        },
         {
           "version": "13.1.1",
           "date": "2026-11-15",
@@ -114176,17 +114184,25 @@
       "type": 1,
       "bundleID": "com.markodevcic.js-code-pad",
       "bundleIdentifier": "com.markodevcic.js-code-pad",
-      "version": "1.11.5",
-      "versionDate": "2026-12-18",
+      "version": "1.12.0",
+      "versionDate": "2026-12-27",
       "fullDate": "20260420080823",
-      "size": 59779204,
+      "size": 64776240,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-04-2026/JSCodePad_1.8.23_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/JSCodePad_1.11.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/JSCodePad_1.12.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png",
       "versions": [
+        {
+          "version": "1.12.0",
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/JSCodePad_1.12.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 64776240,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "1.12.0"
+        },
         {
           "version": "1.11.5",
           "date": "2026-12-18",
@@ -184101,6 +184117,14 @@
       "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.baconmania.jessi.png",
       "versions": [
         {
+          "version": "1.2.1",
+          "date": "2026-12-26T10:53:20Z",
+          "localizedDescription": "Changelog:\n\nFixed issue #37\nFixed iOS 14 support\nAdded optional anonymous analytics reporting\n",
+          "downloadURL": "https://github.com/Baconium/JESSI/releases/download/1.2.1/JESSI.ipa",
+          "size": 19092560,
+          "buildVersion": "1.2.1"
+        },
+        {
           "version": "1.2",
           "date": "2026-12-24T19:53:41Z",
           "localizedDescription": "Changelogs:\n\nJVM's can now run in a separate process on jailed devices, so the app doesn't close after stopping a server or installing forge/neoforge\nSignificantly improved performance by switching from Serial GC to G1GC\nSupport for PumpkinMC and Eaglercraft\nAutomatic server backups\nJESSI Pro beta (Tunneling and Cloud Backups)\nSeveral bugfixes and minor improvements\n",
@@ -184197,10 +184221,10 @@
           "buildVersion": "b2"
         }
       ],
-      "version": "1.2",
-      "versionDate": "2026-12-24",
-      "size": 25403222,
-      "downloadURL": "https://github.com/Baconium/JESSI/releases/download/1.2/JESSI.ipa"
+      "version": "1.2.1",
+      "versionDate": "2026-12-26",
+      "size": 19092560,
+      "downloadURL": "https://github.com/Baconium/JESSI/releases/download/1.2.1/JESSI.ipa"
     },
     {
       "name": "Bunny (TestFlight)",
@@ -208975,17 +208999,25 @@
       "type": 1,
       "bundleID": "com.chromanoir.Zeit",
       "bundleIdentifier": "com.chromanoir.Zeit",
-      "version": "3.5.1",
-      "versionDate": "2026-12-20",
+      "version": "3.5.2",
+      "versionDate": "2026-12-27",
       "fullDate": "20261006004205",
-      "size": 62597103,
+      "size": 62470773,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-10-2026/Halide_3.2.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-12-2026/Halide_3.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/Halide_3.5.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.chromanoir.Zeit.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.chromanoir.Zeit.png",
       "versions": [
+        {
+          "version": "3.5.2",
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-12-2026/Halide_3.5.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 62470773,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "3.5.2"
+        },
         {
           "version": "3.5.1",
           "date": "2026-12-20",
@@ -210853,12 +210885,21 @@
       "category": "utilities",
       "beta": false,
       "screenshotURLs": [],
-      "version": "2.2.1",
-      "versionDate": "2026-12-25",
+      "version": "2.3.0",
+      "versionDate": "2026-12-26",
       "versionDescription": "Catalog-first redesign (Catalog home tab, Sources as a sheet, restyled Signed tab), signing fixed (release apps open again, catalog signing no longer closes the app), Catalog refresh, Clear All logs, matching page titles; requires iOS 18+.",
-      "size": 29566630,
-      "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.2.1.ipa",
+      "size": 29946650,
+      "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.3.0.ipa",
       "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-26",
+          "localizedDescription": "• BuildBox updated to v2.3.0",
+          "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.3.0.ipa",
+          "size": 29946650,
+          "minOSVersion": "18.0",
+          "buildVersion": "2.3.0"
+        },
         {
           "version": "2.2.1",
           "date": "2026-12-25",
