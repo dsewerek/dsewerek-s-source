@@ -49853,17 +49853,25 @@
       "type": 1,
       "bundleID": "Cristian-Teichner.Analogue",
       "bundleIdentifier": "Cristian-Teichner.Analogue",
-      "version": "1.7",
-      "versionDate": "2026-11-28",
+      "version": "1.7.1",
+      "versionDate": "2026-12-28",
       "fullDate": "20260728190426",
-      "size": 76072084,
+      "size": 76108921,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-07-2026/Analogue_1.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-11-2026/Analogue_1.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/Analogue_1.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/Cristian-Teichner.Analogue.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/Cristian-Teichner.Analogue.png",
       "versions": [
+        {
+          "version": "1.7.1",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/Analogue_1.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 76108921,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "1.7.1"
+        },
         {
           "version": "1.7",
           "date": "2026-11-28",
@@ -124128,17 +124136,25 @@
       "type": 1,
       "bundleID": "co.airapps.finderbot",
       "bundleIdentifier": "co.airapps.finderbot",
-      "version": "2026.11.12",
-      "versionDate": "2026-12-16",
+      "version": "2026.12.3",
+      "versionDate": "2026-12-28",
       "fullDate": "20260209061104",
-      "size": 69183526,
+      "size": 73048423,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-02-2026/FindAir_2026.1.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/FindAir_2026.11.12_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/FindAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.finderbot.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.finderbot.png",
       "versions": [
+        {
+          "version": "2026.12.3",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/FindAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 73048423,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "2026.12.3"
+        },
         {
           "version": "2026.11.12",
           "date": "2026-12-16",
@@ -139256,17 +139272,25 @@
       "type": 1,
       "bundleID": "com.CalculatorForiPad.InternetRocks",
       "bundleIdentifier": "com.CalculatorForiPad.InternetRocks",
-      "version": "2026.12.1",
-      "versionDate": "2026-12-16",
+      "version": "2026.12.3",
+      "versionDate": "2026-12-28",
       "fullDate": "20251212071218",
-      "size": 69493476,
+      "size": 72233285,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2025/CalculatorAir_2025.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/CalculatorAir_2026.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/CalculatorAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.CalculatorForiPad.InternetRocks.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.CalculatorForiPad.InternetRocks.png",
       "versions": [
+        {
+          "version": "2026.12.3",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-12-2026/CalculatorAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 72233285,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "2026.12.3"
+        },
         {
           "version": "2026.12.1",
           "date": "2026-12-16",
@@ -156367,12 +156391,21 @@
       "tintColor": "ffb304",
       "category": "games",
       "version": "2.208",
-      "versionDate": "2026-06-20",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2008",
-      "size": 147397175,
+      "versionDate": "2026-12-28",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/362/app_350_nabzclan_sidelix.ipa",
+      "size": 148637042,
       "title": "Geometry Dash",
       "url": "https://www.robtopgames.com/",
       "versions": [
+        {
+          "version": "2.208",
+          "buildVersion": "2.2.0.8.0",
+          "date": "2026-12-28T08:26:27-05:00",
+          "localizedDescription": "Geometry Dash v2.208 (141.75 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/362/app_350_nabzclan_sidelix.ipa",
+          "size": 148637042,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "2.208",
           "date": "2026-06-20",
@@ -190052,12 +190085,12 @@
       "type": 1,
       "bundleID": "jp.gamestart.japaneserural",
       "bundleIdentifier": "jp.gamestart.japaneserural",
-      "version": "1.22.0",
-      "versionDate": "2026-08-01",
+      "version": "1.20.0",
+      "versionDate": "2026-12-28",
       "fullDate": "20260801171501",
-      "size": 65762949,
+      "size": 65961528,
       "down": "https://appstore.sidelix.vip/download-repo-source/2198",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2198",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/361/app_349_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2435",
       "appstore_download_count": 73,
       "developerName": "sidelix",
@@ -190073,6 +190106,15 @@
         "Apple - Arcade Games"
       ],
       "versions": [
+        {
+          "version": "1.20.0",
+          "buildVersion": "2200",
+          "date": "2026-12-28T08:25:26-05:00",
+          "localizedDescription": "Japanese Rural Life Adventure (Apple Arcade) v1.20.0 (62.91 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/361/app_349_nabzclan_sidelix.ipa",
+          "size": 65961528,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "1.22.0",
           "date": "2026-08-01",
@@ -192090,11 +192132,11 @@
       "bundleID": "com.wb.LEGOJurassicWorld",
       "bundleIdentifier": "com.wb.LEGOJurassicWorld",
       "version": "2.2.3",
-      "versionDate": "2026-07-18",
+      "versionDate": "2026-12-28",
       "fullDate": "20260718200640",
-      "size": 944915854,
+      "size": 943786677,
       "down": "https://appstore.sidelix.vip/download-repo-source/2100",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2100",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/364/app_351_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2337",
       "appstore_download_count": 324,
       "developerName": "sidelix",
@@ -192110,6 +192152,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "2.2.3",
+          "buildVersion": "2.2.12",
+          "date": "2026-12-28T08:30:46-05:00",
+          "localizedDescription": "LEGO® Jurassic World™ v2.2.3 (900.07 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/364/app_351_nabzclan_sidelix.ipa",
+          "size": 943786677,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "2.2.3",
           "date": "2026-07-18",
@@ -193476,12 +193527,12 @@
       "type": 1,
       "bundleID": "com.rac7.SneakySasquatch",
       "bundleIdentifier": "com.rac7.SneakySasquatch",
-      "version": "2.1.6",
-      "versionDate": "2026-12-19",
+      "version": "2.1.9",
+      "versionDate": "2026-12-28",
       "fullDate": "20260711193810",
-      "size": 337640909,
+      "size": 339788904,
       "down": "https://appstore.sidelix.vip/download-repo-source/2199",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/308/app_300_nabzclan_sidelix.ipa",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/363/app_300_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2436",
       "appstore_download_count": 206,
       "developerName": "sidelix",
@@ -193498,12 +193549,30 @@
       ],
       "versions": [
         {
+          "version": "2.1.9",
+          "buildVersion": "1225",
+          "date": "2026-12-28T08:28:02-05:00",
+          "localizedDescription": "Sneaky Sasquatch (Apple Arcade) v2.1.9 (324.05 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/363/app_300_nabzclan_sidelix.ipa",
+          "size": 339788904,
+          "minOSVersion": "10.0"
+        },
+        {
           "version": "2.1.6",
           "buildVersion": "1031",
           "date": "2026-12-19T21:08:35-05:00",
           "localizedDescription": "Sneaky Sasquatch (Apple Arcade) v2.1.6 (322.00 MB) — Sidelix App Store release.",
           "downloadURL": "https://appstore.sidelix.vip/repos/download/308/app_300_nabzclan_sidelix.ipa",
           "size": 337640909,
+          "minOSVersion": "10.0"
+        },
+        {
+          "version": "2.1.6",
+          "buildVersion": "1",
+          "date": "2026-12-19T21:08:35-05:00",
+          "localizedDescription": "Sneaky Sasquatch (Apple Arcade) v2.1.6 (322.00 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/308/app_300_nabzclan_sidelix.ipa",
+          "size": 339788904,
           "minOSVersion": "10.0"
         },
         {
@@ -194237,12 +194306,12 @@
       "type": 1,
       "bundleID": "com.alikestudio.BYHgame",
       "bundleIdentifier": "com.alikestudio.BYHgame",
-      "version": "1.0.4",
-      "versionDate": "2026-06-19",
+      "version": "1.0.1",
+      "versionDate": "2026-12-28",
       "fullDate": "20260619164453",
-      "size": 394823099,
+      "size": 405215874,
       "down": "https://appstore.sidelix.vip/download-repo-source/2097",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2097",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/365/app_352_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2334",
       "appstore_download_count": 151,
       "developerName": "sidelix",
@@ -194258,6 +194327,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "0.0.1",
+          "date": "2026-12-28T08:30:36-05:00",
+          "localizedDescription": "Bring You Home v1.0.1 (386.44 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/365/app_352_nabzclan_sidelix.ipa",
+          "size": 405215874,
+          "minOSVersion": "10.0"
+        },
         {
           "version": "1.0.4",
           "date": "2026-06-19",
@@ -216320,6 +216398,206 @@
       "releaseType": "updated",
       "addedDate": "2026-11-20T22:31:33-05:00",
       "updatedDate": "2026-12-20T14:21:02-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Terminus",
+      "bundleIdentifier": "com.0xjohnny.Terminus",
+      "developerName": "Revealer-team",
+      "subtitle": "Terminus uses the Apple Neural Engine (ANE) to establish kernel access on iOS 27.0 through 27.2.1. It derives",
+      "localizedDescription": "Terminus uses the Apple Neural Engine (ANE) to establish kernel access on iOS 27.0 through 27.2.1. It derives addresses from the exact kernelcache and selects a carrier from the live ANE architecture. Compatible targets create one persistent socket, so later reads and writes load no ANE models. Terminus has no runtime device-profile table or dependency on another kernel-access project. iOS 26.x and iOS 18.x are not susceptible to this bug.\n\nDevice support\n\nTerminus checks support from the exact kernelcache and the live ANE hardware description at runtime. The following device/build pairs have completed separate hardware validation:\n\nDeviceiOS versionBuildiPad mini (A17 Pro, iPad16,1)27.2.124B156iPhone 11 (iPhone12,1)27.2.124B156iPhone 11 Pro (iPhone12,3)27.2.124B156iPhone 11 Pro Max (iPhone12,5)27.2.124B156iPhone SE (2nd generation, iPhone12,8)27.0.124A446iPhone SE (2nd generation, iPhone12,8)27.2.124B156iPhone 18 Pro (iPhone19,2)27.0.124A446iPhone Duo (iPhone19,4)27.124A94425",
+      "iconURL": "https://appstore.sidelix.vip/images/1798465175_7810.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [],
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-28T08:39:35-05:00",
+          "localizedDescription": "Terminus v1.0 (5.58 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/367/app_354_nabzclan_sidelix.ipa",
+          "size": 5855623,
+          "minOSVersion": "27.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.0",
+      "versionDate": "2026-12-28",
+      "versionDescription": "Terminus v1.0 (5.58 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/367/app_354_nabzclan_sidelix.ipa",
+      "size": 5855623,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "sideload_exclusive",
+          "label": "Exclusive / Sideload",
+          "color": "#8e44ad",
+          "icon": "sparkles"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "no_adcode",
+          "label": "No AdCode Required",
+          "color": "#10b981",
+          "icon": "bolt.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": false,
+        "bundleIdentifier": "com.0xjohnny.Terminus",
+        "latest_version": null,
+        "repo_version": "1.0",
+        "up_to_date": null,
+        "update_available": false,
+        "status": "custom_sideload",
+        "price": null,
+        "is_paid": false,
+        "store_url": null,
+        "release_date": null,
+        "checked_at": "2026-12-28T10:40:38-05:00"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-28T08:39:35-05:00",
+      "updatedDate": "2026-12-28T08:46:11-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": true,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": true,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "FilzaJailed27",
+      "bundleIdentifier": "com.34306.filza5",
+      "developerName": "Huy Nguye",
+      "subtitle": "FilzaJailed27 - iOS 27 - iOS 27.2.1",
+      "localizedDescription": "FilzaJailed27 - iOS 27 - iOS 27.2.1",
+      "iconURL": "https://appstore.sidelix.vip/images/1798464791_1031.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [],
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "5.0.1",
+          "buildVersion": "8",
+          "date": "2026-12-28T08:33:11-05:00",
+          "localizedDescription": "FilzaJailed27 v5.0.1 (23.33 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/366/app_353_nabzclan_sidelix.ipa",
+          "size": 24463334,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Filza uses Face ID to authenticate",
+          "NSLocalNetworkUsageDescription": "Filza connects to file servers on your local network (SMB, SFTP, FTP, WebDAV) and finds Windows file shares by name.",
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
+          "NSPhotoLibraryAddUsageDescription": "To save photos and videos to photo library.",
+          "NSPhotoLibraryUsageDescription": "To save photos and videos to photo library."
+        }
+      },
+      "version": "5.0.1",
+      "versionDate": "2026-12-28",
+      "versionDescription": "FilzaJailed27 v5.0.1 (23.33 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/366/app_353_nabzclan_sidelix.ipa",
+      "size": 24463334,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "sideload_exclusive",
+          "label": "Exclusive / Sideload",
+          "color": "#8e44ad",
+          "icon": "sparkles"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": false,
+        "bundleIdentifier": "com.34306.filza5",
+        "latest_version": null,
+        "repo_version": "5.0.1",
+        "up_to_date": null,
+        "update_available": false,
+        "status": "custom_sideload",
+        "price": null,
+        "is_paid": false,
+        "store_url": null,
+        "release_date": null,
+        "checked_at": "2026-12-28T10:40:33-05:00"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-28T08:33:11-05:00",
+      "updatedDate": "2026-12-28T08:33:11-05:00",
       "vipOnly": false,
       "vipMinTier": 0,
       "freeAccess": false,
