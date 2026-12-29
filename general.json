@@ -8044,17 +8044,25 @@
       "type": 1,
       "bundleID": "com.joytunes.Draw",
       "bundleIdentifier": "com.joytunes.Draw",
-      "version": "1.35.0",
-      "versionDate": "2026-12-25",
+      "version": "1.36.0",
+      "versionDate": "2026-12-29",
       "fullDate": "20260806165728",
-      "size": 104958107,
+      "size": 105107884,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-08-2026/SimplyDraw_1.7.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/SimplyDraw_1.35.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/SimplyDraw_1.36.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
       "versions": [
+        {
+          "version": "1.36.0",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/SimplyDraw_1.36.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 105107884,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "1.36.0"
+        },
         {
           "version": "1.35.0",
           "date": "2026-12-25",
@@ -26296,17 +26304,25 @@
       "type": 1,
       "bundleID": "com.intsig.CamScannerLite",
       "bundleIdentifier": "com.intsig.CamScannerLite",
-      "version": "7.32.0",
-      "versionDate": "2026-12-21",
+      "version": "7.32.5",
+      "versionDate": "2026-12-29",
       "fullDate": "20260804125236",
-      "size": 225311301,
+      "size": 225477289,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-08-2026/_7.23.0_VIP_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/_7.32.0_VIP_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/_7.32.5_VIP_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with VIP",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.intsig.CamScannerLite.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.intsig.CamScannerLite.png",
       "versions": [
+        {
+          "version": "7.32.5",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/_7.32.5_VIP_%40thisismanpreets_apptesters.org.ipa",
+          "size": 225477289,
+          "localizedDescription": "Injected with VIP",
+          "buildVersion": "7.32.5"
+        },
         {
           "version": "7.32.0",
           "date": "2026-12-21",
@@ -39949,17 +39965,25 @@
       "type": 1,
       "bundleID": "com.ADPTVLTD.push",
       "bundleIdentifier": "com.ADPTVLTD.push",
-      "version": "4.5.0",
-      "versionDate": "2026-12-23",
+      "version": "4.5.1",
+      "versionDate": "2026-12-29",
       "fullDate": "20260731184804",
-      "size": 88749378,
+      "size": 88748901,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-07-2026/PUSH_3.13.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/PUSH_4.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/PUSH_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
       "versions": [
+        {
+          "version": "4.5.1",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/PUSH_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 88748901,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "4.5.1"
+        },
         {
           "version": "4.5.0",
           "date": "2026-12-23",
@@ -44046,17 +44070,25 @@
       "type": 2,
       "bundleID": "com.impalastudios.pianofree",
       "bundleIdentifier": "com.impalastudios.pianofree",
-      "version": "2.27.5",
-      "versionDate": "2026-12-21",
+      "version": "2.27.6",
+      "versionDate": "2026-12-29",
       "fullDate": "20260729172633",
-      "size": 114881782,
+      "size": 115176034,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-07-2026/ThePiano_2.20.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-12-2026/ThePiano_2.27.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/ThePiano_2.27.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.impalastudios.pianofree.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.impalastudios.pianofree.png",
       "versions": [
+        {
+          "version": "2.27.6",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/ThePiano_2.27.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 115176034,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "2.27.6"
+        },
         {
           "version": "2.27.5",
           "date": "2026-12-21",
@@ -46258,17 +46290,25 @@
       "type": 1,
       "bundleID": "com.mangacrush.ios",
       "bundleIdentifier": "com.mangacrush.ios",
-      "version": "5.6",
-      "versionDate": "2026-12-14",
+      "version": "5.7",
+      "versionDate": "2026-12-29",
       "fullDate": "20260729071404",
-      "size": 136112161,
+      "size": 138883066,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-07-2026/Tachimanga_4.20_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Tachimanga_5.6_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Tachimanga_5.7_Premium_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mangacrush.ios.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mangacrush.ios.png",
       "versions": [
+        {
+          "version": "5.7",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Tachimanga_5.7_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 138883066,
+          "localizedDescription": "Injected with Premium",
+          "buildVersion": "5.7"
+        },
         {
           "version": "5.6",
           "date": "2026-12-14",
@@ -69540,17 +69580,25 @@
       "type": 1,
       "bundleID": "com.oribot.origami",
       "bundleIdentifier": "com.oribot.origami",
-      "version": "5.7",
-      "versionDate": "2026-12-10",
+      "version": "5.8",
+      "versionDate": "2026-12-29",
       "fullDate": "20260715040007",
-      "size": 220392740,
+      "size": 221508958,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-07-2026/Origami_4.79_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Origami_5.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Origami_5.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.oribot.origami.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.oribot.origami.png",
       "versions": [
+        {
+          "version": "5.8",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Origami_5.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 221508958,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "5.8"
+        },
         {
           "version": "5.7",
           "date": "2026-12-10",
@@ -114418,17 +114466,25 @@
       "type": 1,
       "bundleID": "co.airapps.dictionary",
       "bundleIdentifier": "co.airapps.dictionary",
-      "version": "2026.12.3",
-      "versionDate": "2026-12-23",
+      "version": "2026.12.4",
+      "versionDate": "2026-12-29",
       "fullDate": "20260420060306",
-      "size": 70610700,
+      "size": 75953966,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-04-2026/DictionaryAir_2026.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/DictionaryAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/DictionaryAir_2026.12.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.dictionary.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.airapps.dictionary.png",
       "versions": [
+        {
+          "version": "2026.12.4",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/DictionaryAir_2026.12.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 75953966,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "2026.12.4"
+        },
         {
           "version": "2026.12.3",
           "date": "2026-12-23",
@@ -176337,11 +176393,19 @@
       "name": "H2O",
       "bundleIdentifier": "co.airapps.waterreminder",
       "localizedDescription": "from @blatants |\n----------------\n📱 Water Air: Water Tracker\n\n🆔 Bundle ID: \nco.airapps.waterreminder\n📊 Version: 2025.7.2\n🔧 Minimum iOS: 13.0\n\n✅ Patched\n💎 Modifier: Subscription Unlocked\n\n📝 Note: \nNo Additional Notes\n\n🔄 Tweaked by @blatants\n\nKo-Fi ☕️ | Crypto 👾 | IPAs 📥",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/WaterAir_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/WaterAir_2026.12.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "iconURL": "https://mypleasure.zxcvbn.fyi/1bca31e1-0572-4f0d-b467-561020ba3b8f/icon.jpg",
-      "version": "2026.12.3",
-      "size": 70526052,
+      "version": "2026.12.4",
+      "size": 75859069,
       "versions": [
+        {
+          "version": "2026.12.4",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/WaterAir_2026.12.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 75859069,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "2026.12.4"
+        },
         {
           "version": "2026.12.3",
           "date": "2026-12-23",
@@ -176415,7 +176479,7 @@
           "date": "2000-01-01"
         }
       ],
-      "versionDate": "2026-12-23"
+      "versionDate": "2026-12-29"
     },
     {
       "name": "Photo Swipe",
@@ -216628,6 +216692,105 @@
         "disableGuest": false,
         "disableGuestAds": false,
         "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Sidelix",
+      "bundleIdentifier": "vip.nabzclan.sidelix",
+      "developerName": "NabzClan",
+      "subtitle": "Sidelix is NabzClan's official app signer and installer for iPhone and iPad. Sign IPA files with your own cert",
+      "localizedDescription": "Sidelix is NabzClan's official app signer and installer for iPhone and iPad. Sign IPA files with your own certificate or a NabzClan certificate and install them on your device. Keep apps in your Local Library, or upload them to your Cloud Library to sign, share and copy them. Browse the Sidelix App Store and your own repositories, manage files and downloads, add tweaks while signing, check certificates and chat with the community. Requires iOS 16 or later and a NabzClan account.\n\nSidelix is NabzClan's official app signer and installer for iPhone and iPad.",
+      "iconURL": "https://appstore.sidelix.vip/images/1798552886_9322.webp",
+      "tintColor": "#2ecc71",
+      "category": "developer",
+      "screenshots": [],
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.1.2",
+          "buildVersion": "5",
+          "date": "2026-12-29T09:01:26-05:00",
+          "localizedDescription": "• Semi Local is now the default install method. The old default relied on an expired certificate.\n• Cloud Library: signing now works, private uploads stay private, and apps show their real name, bundle ID and version.\n• Share passwords containing + now work, and iOS no longer covers the password boxes when copying an app.\n• A fresh install no longer opens with \"Repository already added\".\n• Removed the Expiry options, which had no effect.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/368/app_355_nabzclan_sidelix.ipa",
+          "size": 19214583,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.1.2",
+      "versionDate": "2026-12-29",
+      "versionDescription": "• Semi Local is now the default install method. The old default relied on an expired certificate.\n• Cloud Library: signing now works, private uploads stay private, and apps show their real name, bundle ID and version.\n• Share passwords containing + now work, and iOS no longer covers the password boxes when copying an app.\n• A fresh install no longer opens with \"Repository already added\".\n• Removed the Expiry options, which had no effect.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/368/app_355_nabzclan_sidelix.ipa",
+      "size": 19214583,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "sideload_exclusive",
+          "label": "Exclusive / Sideload",
+          "color": "#8e44ad",
+          "icon": "sparkles"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "free_access",
+          "label": "Free Access · No Ads or AdCode",
+          "color": "#10b981",
+          "icon": "sparkles"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": false,
+        "bundleIdentifier": "vip.nabzclan.sidelix",
+        "latest_version": null,
+        "repo_version": "1.1.2",
+        "up_to_date": null,
+        "update_available": false,
+        "status": "custom_sideload",
+        "price": null,
+        "is_paid": false,
+        "store_url": null,
+        "release_date": null,
+        "checked_at": "2026-12-29T09:01:28-05:00"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-29T09:01:26-05:00",
+      "updatedDate": "2026-12-29T09:01:26-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": true,
+      "disableGuest": false,
+      "disableGuestAds": true,
+      "disableAdCode": true,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": true,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": true,
+        "disableAdCode": true,
         "vipMessage": null
       }
     }
