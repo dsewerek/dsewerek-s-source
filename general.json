@@ -2237,17 +2237,25 @@
       "type": 1,
       "bundleID": "com.risesci.nyx",
       "bundleIdentifier": "com.risesci.nyx",
-      "version": "0.1.665",
-      "versionDate": "2026-12-23",
+      "version": "0.1.666",
+      "versionDate": "2026-12-29",
       "fullDate": "20260807020601",
-      "size": 141570037,
+      "size": 141725762,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-08-2026/RiseSleep_0.1.618_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-12-2026/RiseSleep_0.1.665_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/RiseSleep_0.1.666_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.risesci.nyx.png",
       "versions": [
+        {
+          "version": "0.1.666",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/RiseSleep_0.1.666_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 141725762,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "0.1.666"
+        },
         {
           "version": "0.1.665",
           "date": "2026-12-23",
@@ -15542,17 +15550,25 @@
       "type": 1,
       "bundleID": "com.offlinemusic",
       "bundleIdentifier": "com.offlinemusic",
-      "version": "4.0.3",
-      "versionDate": "2026-11-30",
+      "version": "4.0.4",
+      "versionDate": "2026-12-29",
       "fullDate": "20260806011215",
-      "size": 51582179,
+      "size": 51928472,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-08-2026/OfflineMusic_3.9.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/OfflineMusic_4.0.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/OfflineMusic_4.0.4_Pro_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.offlinemusic.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.offlinemusic.png",
       "versions": [
+        {
+          "version": "4.0.4",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/OfflineMusic_4.0.4_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 51928472,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "4.0.4"
+        },
         {
           "version": "4.0.3",
           "date": "2026-11-30",
@@ -39024,17 +39040,25 @@
       "type": 1,
       "bundleID": "com.evolve.helm",
       "bundleIdentifier": "com.evolve.helm",
-      "version": "3.214.0",
-      "versionDate": "2026-12-10",
+      "version": "3.215.0",
+      "versionDate": "2026-12-29",
       "fullDate": "20260731194820",
-      "size": 134747700,
+      "size": 135184031,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-07-2026/Rest_3.197.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Rest_3.214.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Rest_3.215.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.evolve.helm.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.evolve.helm.png",
       "versions": [
+        {
+          "version": "3.215.0",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Rest_3.215.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 135184031,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "3.215.0"
+        },
         {
           "version": "3.214.0",
           "date": "2026-12-10",
@@ -51257,17 +51281,25 @@
       "type": 1,
       "bundleID": "health.sleep.sounds.tracker.alarm.calm",
       "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
-      "version": "3.6.9",
-      "versionDate": "2026-12-26",
+      "version": "3.7.0",
+      "versionDate": "2026-12-30",
       "fullDate": "20260727205325",
-      "size": 685100103,
+      "size": 685165884,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-07-2026/ShutEye_3.4.9_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/ShutEye_3.6.9_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/ShutEye_3.7.0_Premium_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/health.sleep.sounds.tracker.alarm.calm.png",
       "versions": [
+        {
+          "version": "3.7.0",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/ShutEye_3.7.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+          "size": 685165884,
+          "localizedDescription": "Injected with Premium",
+          "buildVersion": "3.7.0"
+        },
         {
           "version": "3.6.9",
           "date": "2026-12-26",
@@ -54269,17 +54301,25 @@
       "type": 1,
       "bundleID": "com.bpmhealth.boostfitness",
       "bundleIdentifier": "com.bpmhealth.boostfitness",
-      "version": "273",
-      "versionDate": "2026-12-17",
+      "version": "275",
+      "versionDate": "2026-12-29",
       "fullDate": "20260726013549",
-      "size": 103548344,
+      "size": 102881134,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-07-2026/Boostcamp_263_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Boostcamp_273_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Boostcamp_275_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bpmhealth.boostfitness.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bpmhealth.boostfitness.png",
       "versions": [
+        {
+          "version": "275",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Boostcamp_275_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 102881134,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "275"
+        },
         {
           "version": "273",
           "date": "2026-12-17",
@@ -64203,17 +64243,25 @@
       "type": 1,
       "bundleID": "com.grey.swiftcamera",
       "bundleIdentifier": "com.grey.swiftcamera",
-      "version": "2.5.63",
-      "versionDate": "2026-12-06",
+      "version": "2.5.64",
+      "versionDate": "2026-12-29",
       "fullDate": "20260722120857",
-      "size": 118510731,
+      "size": 119668189,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-07-2026/NoFusion_2.5.56_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/NoFusion_2.5.63_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/NoFusion_2.5.64_Pro_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grey.swiftcamera.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.grey.swiftcamera.png",
       "versions": [
+        {
+          "version": "2.5.64",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/NoFusion_2.5.64_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 119668189,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "2.5.64"
+        },
         {
           "version": "2.5.63",
           "date": "2026-12-06",
@@ -65787,17 +65835,25 @@
       "type": 1,
       "bundleID": "com.dreamer.Habits",
       "bundleIdentifier": "com.dreamer.Habits",
-      "version": "3.40",
-      "versionDate": "2026-12-29",
+      "version": "3.41",
+      "versionDate": "2026-12-30",
       "fullDate": "20260720221708",
-      "size": 252767392,
+      "size": 252767449,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-07-2026/Habits_3.35_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Habits_3.40_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Habits_3.41_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dreamer.Habits.png",
       "versions": [
+        {
+          "version": "3.41",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-12-2026/Habits_3.41_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 252767449,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "3.41"
+        },
         {
           "version": "3.40",
           "date": "2026-12-29",
@@ -110461,17 +110517,25 @@
       "type": 1,
       "bundleID": "com.consumedbycode.slopes",
       "bundleIdentifier": "com.consumedbycode.slopes",
-      "version": "2026.26",
-      "versionDate": "2026-12-24",
+      "version": "2026.27",
+      "versionDate": "2026-12-29",
       "fullDate": "20260505173009",
-      "size": 102872950,
+      "size": 102932809,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-05-2026/Slopes_2026.13_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-12-2026/Slopes_2026.26_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Slopes_2026.27_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
       "versions": [
+        {
+          "version": "2026.27",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/Slopes_2026.27_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 102932809,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "2026.27"
+        },
         {
           "version": "2026.26",
           "date": "2026-12-24",
@@ -116262,17 +116326,25 @@
       "type": 1,
       "bundleID": "com.internet-rocks.codescanner",
       "bundleIdentifier": "com.internet-rocks.codescanner",
-      "version": "2026.12.1",
-      "versionDate": "2026-12-16",
+      "version": "2026.12.3",
+      "versionDate": "2026-12-29",
       "fullDate": "20260408204118",
-      "size": 63156379,
+      "size": 65287180,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-04-2026/QrCode_2026.3.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/QrCode_2026.12.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/QrCode_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.internet-rocks.codescanner.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.internet-rocks.codescanner.png",
       "versions": [
+        {
+          "version": "2026.12.3",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/QrCode_2026.12.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 65287180,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "2026.12.3"
+        },
         {
           "version": "2026.12.1",
           "date": "2026-12-16",
@@ -190985,11 +191057,11 @@
       "bundleID": "com.hg.titanquestultimate",
       "bundleIdentifier": "com.hg.titanquestultimate",
       "version": "3.0.5326",
-      "versionDate": "2026-07-31",
+      "versionDate": "2026-12-29",
       "fullDate": "20260731010918",
-      "size": 1825783494,
+      "size": 1829506100,
       "down": "https://appstore.sidelix.vip/download-repo-source/2332",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2332",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/378/app_365_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2568",
       "appstore_download_count": 26,
       "developerName": "sidelix",
@@ -191005,6 +191077,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "3.0.5326",
+          "buildVersion": "30005326",
+          "date": "2026-12-29T16:08:00-05:00",
+          "localizedDescription": "Titan Quest: Ultimate Edition v3.0.5326 (1.70 GB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/378/app_365_nabzclan_sidelix.ipa",
+          "size": 1829506100,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "3.0.5326",
           "date": "2026-07-31",
@@ -208968,11 +209049,11 @@
       "bundleID": "com.sigmateam.as2reloaded",
       "bundleIdentifier": "com.sigmateam.as2reloaded",
       "version": "1.1.1",
-      "versionDate": "2026-09-30",
+      "versionDate": "2026-12-29",
       "fullDate": "20260930233007",
-      "size": 273424059,
+      "size": 273622952,
       "down": "https://appstore.sidelix.vip/download-repo-source/2416",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2416",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/384/app_371_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2652",
       "appstore_download_count": 5,
       "developerName": "sidelix",
@@ -208988,6 +209069,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "21",
+          "date": "2026-12-29T16:29:41-05:00",
+          "localizedDescription": "Alien Shooter 2 - Reloaded v1.1.1 (260.95 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/384/app_371_nabzclan_sidelix.ipa",
+          "size": 273622952,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "1.1.1",
           "date": "2026-09-30",
@@ -209130,12 +209220,12 @@
       "type": 1,
       "bundleID": "com.sigmateam.alienshooter.lasthope",
       "bundleIdentifier": "com.sigmateam.alienshooter.lasthope",
-      "version": "1.0",
-      "versionDate": "2026-09-30",
+      "version": "1.0.0",
+      "versionDate": "2026-12-29",
       "fullDate": "20260930230653",
-      "size": 96680244,
+      "size": 97539807,
       "down": "https://appstore.sidelix.vip/download-repo-source/2412",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2412",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/385/app_372_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2648",
       "appstore_download_count": 1,
       "developerName": "sidelix",
@@ -209151,6 +209241,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "9",
+          "date": "2026-12-29T16:30:40-05:00",
+          "localizedDescription": "Alien Shooter - Last Hope v1.0.0 (93.02 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/385/app_372_nabzclan_sidelix.ipa",
+          "size": 97539807,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "1.0",
           "date": "2026-09-30",
@@ -209203,11 +209302,11 @@
       "bundleID": "com.hg.titp",
       "bundleIdentifier": "com.hg.titp",
       "version": "1.1.4",
-      "versionDate": "2026-09-30",
+      "versionDate": "2026-12-29",
       "fullDate": "20260930230103",
-      "size": 791389456,
+      "size": 791508061,
       "down": "https://appstore.sidelix.vip/download-repo-source/2410",
-      "downloadURL": "https://appstore.sidelix.vip/download-repo-source/2410",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/369/app_356_nabzclan_sidelix.ipa",
       "download_page_url": "https://appstore.sidelix.vip/apps/11/2646",
       "appstore_download_count": 14,
       "developerName": "sidelix",
@@ -209223,6 +209322,15 @@
         "Free Paid Apps"
       ],
       "versions": [
+        {
+          "version": "1.1.4",
+          "buildVersion": "20",
+          "date": "2026-12-29T15:06:35-05:00",
+          "localizedDescription": "This Is the Police v1.1.4 (754.84 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/369/app_356_nabzclan_sidelix.ipa",
+          "size": 791508061,
+          "minOSVersion": "12.0"
+        },
         {
           "version": "1.1.4",
           "date": "2026-09-30",
@@ -216708,6 +216816,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.1.3",
+          "buildVersion": "7",
+          "date": "2026-12-29T10:55:29-05:00",
+          "localizedDescription": "• GIFs and stickers in Community: tap GIF to search and send one.\n• The chat stays on the newest message.\n• The update screen shows what's new again, and Settings tells you when an update is out.\n• A clearer screen for new certificates, and it remembers Not Now.\n• Community now comes before Settings.\n• Banned members now see a clear message in Community.\n• Cloud Library is gone from the app. Your Local Library and WebDAV are unchanged.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/368/app_355_nabzclan_sidelix.ipa",
+          "size": 19132759,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.2",
           "buildVersion": "5",
           "date": "2026-12-29T09:01:26-05:00",
@@ -216721,11 +216838,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.1.2",
+      "version": "1.1.3",
       "versionDate": "2026-12-29",
       "versionDescription": "• Semi Local is now the default install method. The old default relied on an expired certificate.\n• Cloud Library: signing now works, private uploads stay private, and apps show their real name, bundle ID and version.\n• Share passwords containing + now work, and iOS no longer covers the password boxes when copying an app.\n• A fresh install no longer opens with \"Repository already added\".\n• Removed the Expiry options, which had no effect.",
       "downloadURL": "https://appstore.sidelix.vip/repos/download/368/app_355_nabzclan_sidelix.ipa",
-      "size": 19214583,
+      "size": 19132759,
       "type": 1,
       "badges": [
         {
@@ -216791,6 +216908,1494 @@
         "disableGuest": false,
         "disableGuestAds": true,
         "disableAdCode": true,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Furistas Cat Cafe+ (Apple Arcade)",
+      "bundleIdentifier": "com.runawayplay.furistasplus",
+      "developerName": "Runaway",
+      "subtitle": "Now on Apple Arcade! Adopt cute cats, match customers with the perfect cat, expand and customize your cafe to",
+      "localizedDescription": "Now on Apple Arcade! Adopt cute cats, match customers with the perfect cat, expand and customize your cafe to bring joy! Furistas Cat Cafe+ captures the personalities of real-life cats and will melt your heart.\n\nAdopt & collect an adorable array of cats, based on real-life furry friends. With a gentle adoption narrative throughout the game, each cat you adopt has a fascinating backstory and behaviors specific to their personality.\n\r\n\n\r\nMatch cats and customers with similar personalities together to maximize happiness, meet a cast of diverse VIP customers, and flex your creativity with hundreds of customizations for your cafe!\n\r\n\n\r\nKey Game Features:\n\r\n● Adopt & collect a wonderfully weird array of 40 furry friends, based on real cats.\n\r\n● Match cats and customers with the right personalities to create maximum happiness, which unlocks more cats for you to collect.\n\r\n● Expand and Customize your Cafe! Do you want to turn the cafe into a cute cat playground or a gothic lair? It is completely up to you! Expand your Cafe over time as you unlock more space.\n\r\n● There is a gentle adoption narrative that runs throughout the game, subtly encouraging ethical pet ownership.\n\r\n● Play regular events, with new content to collect every single month!",
+      "iconURL": "https://appstore.sidelix.vip/images/1798579672_9600.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://appstore.sidelix.vip/screenshots/17985796723624682.webp",
+        "https://appstore.sidelix.vip/screenshots/17985796734478077.webp",
+        "https://appstore.sidelix.vip/screenshots/17985796733577923.webp",
+        "https://appstore.sidelix.vip/screenshots/17985796734169873.webp",
+        "https://appstore.sidelix.vip/screenshots/17985796734481101.webp"
+      ],
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17985796723624682.webp",
+        "https://appstore.sidelix.vip/screenshots/17985796734478077.webp",
+        "https://appstore.sidelix.vip/screenshots/17985796733577923.webp",
+        "https://appstore.sidelix.vip/screenshots/17985796734169873.webp",
+        "https://appstore.sidelix.vip/screenshots/17985796734481101.webp"
+      ],
+      "versions": [
+        {
+          "version": "3.122",
+          "buildVersion": "3122",
+          "date": "2026-12-29T16:27:48-05:00",
+          "localizedDescription": "Furistas Cat Cafe+ (Apple Arcade) v3.122 (143.91 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/383/app_370_nabzclan_sidelix.ipa",
+          "size": 150895851,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
+          "NSPhotoLibraryAddUsageDescription": "Allow access to save snaps to your device"
+        }
+      },
+      "version": "3.122",
+      "versionDate": "2026-12-29",
+      "versionDescription": "Furistas Cat Cafe+ (Apple Arcade) v3.122 (143.91 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/383/app_370_nabzclan_sidelix.ipa",
+      "size": 150895851,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "needs_update",
+          "label": "Needs Update (v3.202)",
+          "color": "#f39c12",
+          "icon": "arrow.triangle.2.circlepath"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.runawayplay.furistasplus",
+        "latest_version": "3.202",
+        "repo_version": "3.122",
+        "up_to_date": false,
+        "update_available": true,
+        "status": "update_available",
+        "price": "Free",
+        "is_paid": false,
+        "store_url": "https://apps.apple.com/us/app/furistas-cat-cafe/id6502735877",
+        "release_date": "2026-12-07T18:12:18Z",
+        "checked_at": "2026-12-29T16:30:42-05:00",
+        "track_id": 6502735877,
+        "track_name": "Furistas Cat Cafe+"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-29T16:26:17-05:00",
+      "updatedDate": "2026-12-29T16:27:53-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Retro City Rampage DX",
+      "bundleIdentifier": "Vblank.Retro-City-Rampage-DX--iOS-",
+      "developerName": "Vblank Entertainment Inc.",
+      "subtitle": "Retro City Rampage reimagines the open world crime genre in the ‘80s! Rampage the city, steal cars, or play ov",
+      "localizedDescription": "Retro City Rampage reimagines the open world crime genre in the ‘80s! Rampage the city, steal cars, or play over 60 story mode missions!\n\nIt features both a Story Mode filled with open world missions, and Arcade Challenges for quick pick-up-and-play action. Explore the city by foot or by car, and discover minigames, customizations, collectibles, special guest stars, and more.\n\r\n\n\r\n\n\r\n• Universal App \n\r\n• Supports MFi Controllers \n\r\n• English, Français, Italiano, Deutsch, Español",
+      "iconURL": "https://appstore.sidelix.vip/images/1798579320_2085.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://appstore.sidelix.vip/screenshots/17985793203268192.webp",
+        "https://appstore.sidelix.vip/screenshots/17985793207762147.webp",
+        "https://appstore.sidelix.vip/screenshots/17985793205436331.webp",
+        "https://appstore.sidelix.vip/screenshots/17985793204792063.webp"
+      ],
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17985793203268192.webp",
+        "https://appstore.sidelix.vip/screenshots/17985793207762147.webp",
+        "https://appstore.sidelix.vip/screenshots/17985793205436331.webp",
+        "https://appstore.sidelix.vip/screenshots/17985793204792063.webp"
+      ],
+      "versions": [
+        {
+          "version": "2.1.1",
+          "buildVersion": "14",
+          "date": "2026-12-29T16:22:20-05:00",
+          "localizedDescription": "Retro City Rampage DX v2.1.1 (13.04 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/382/app_369_nabzclan_sidelix.ipa",
+          "size": 13674105,
+          "minOSVersion": "12.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "2.1.1",
+      "versionDate": "2026-12-29",
+      "versionDescription": "Retro City Rampage DX v2.1.1 (13.04 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/382/app_369_nabzclan_sidelix.ipa",
+      "size": 13674105,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "latest",
+          "label": "Latest Version",
+          "color": "#2ecc71",
+          "icon": "checkmark.seal.fill"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($4.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "Vblank.Retro-City-Rampage-DX--iOS-",
+        "latest_version": "2.1.1",
+        "repo_version": "2.1.1",
+        "up_to_date": true,
+        "update_available": false,
+        "status": "up_to_date",
+        "price": "$4.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/retro-city-rampage-dx/id1088540036",
+        "release_date": "2024-12-19T10:39:15Z",
+        "checked_at": "2026-12-29T16:30:42-05:00",
+        "track_id": 1088540036,
+        "track_name": "Retro City Rampage DX"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-29T16:21:59-05:00",
+      "updatedDate": "2026-12-29T16:24:06-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Northgard",
+      "bundleIdentifier": "com.playdigious.northgard",
+      "developerName": "Playdigious",
+      "subtitle": "Northgard is a strategy game based on Norse mythology in which you control a Clan of Vikings fighting for the",
+      "localizedDescription": "Northgard is a strategy game based on Norse mythology in which you control a Clan of Vikings fighting for the control of a mysterious newfound continent.\n\nAfter years of tireless explorations, brave Vikings have discovered a new land filled with mystery, danger and riches: NORTHGARD.\n\r\n\n\r\nThe boldest Northmen have set sail to explore and conquer these new shores, bring fame to their Clan and write history through conquest, trading, or devotion to the Gods.\n\r\n\n\r\nThat is, if they can survive the dire Wolves and Undead Warriors roaming the land, befriend or defeat the giants, and survive the harshest winters ever witnessed in the North.\n\r\n\n\r\nFEATURES\n\r\n• Build your settlement on the newly discovered continent of Northgard\n\r\n• Assign your vikings to various jobs (Farmer, Warrior, Sailor, Loremaster...)\n\r\n• Manage your resources carefully and survive harsh winters and vicious foes\n\r\n• Expand and discover new territory with unique strategic opportunities\n\r\n• Achieve different victory conditions (Conquest, Fame, Lore, Trading...)\n\r\n\n\r\nSTORY MODE: RIG’S SAGA\n\r\nThe Viking High King is murdered and his Regal Horn is stolen by a man named Hagen.\n\r\nThis event kickstarts a saga that will take Rig, his son and heir accompanied by his right-hand man Brand through the new continent of Northgard.\n\r\nThe continent where he will make new friends and foes and discover a much greater threat than Hagen, and the reasons behind his father’s assassination.\n\r\n\n\r\nMULTIPLAYER\n\r\n• Play with or against other Mobile players with up to 6 players\n\r\n• Includes Duel, Free for All and Teamplay modes\n\r\n\n\r\nCHOOSE YOUR CLAN\n\r\nIn order to complete the 11 campaign chapters, the player will have to master the specificities of the 6 first clans and tame the unforgiving wilderness of Northgard.\n\r\n\n\r\nMore clans are joining the fight for Northgard!\n\r\n• Clan of the Snake: Act from the shadows and take the lead with cunning guerilla tactics\n\r\n• Clan of the Dragon: Embrace the old ways and please the gods with sacrifices\n\r\n• Clan of the Kraken: Harness the bounty of the sea and unleash its brutal might\n\r\nYou can unlock the clans of the Snake, Dragon and Kraken separately by buying the DLCs, or together with the Scale Bundle.\n\r\n\n\r\n• Clan of the Horse: Devote yourself to the art of blacksmithing and craft powerful Relics\n\r\n• Clan of the Ox: Equip ancestral equipment and prove the might of your forefathers\n\r\n• Clan of the Lynx: Adopt Nature’s way and lure mythical preys into ambushes\n\r\nYou can unlock the Clans of the Horse, Ox and Lynx separately by buying the DLCs, or together with the Fur Bundle.\n\r\n\n\r\n• Clan of the Squirrel: Gather ingredients to prepare special recipes and survive the harsh winters\n\r\n• Clan of the Rat: Embrace the way of the Shamans and work for the clan\n\r\n• Clan of the Eagle: Occupy a large territory, venture outside and gather resources\n\r\nUnlock the clans of the Squirrel, Rat and Eagle separately by buying the DLCs, or together with the Winter Bundle.\n\r\n\n\r\n\n\r\nCarefully redesigned for mobile\n\r\n• Revamped interface\n\r\n• Game Center achievements\n\r\n• iCloud - Share your progress between iOS devices\n\r\n\n\r\nIf you experience any issue with Northgard, please contact our customer support at support@playdigious.mail.helpshift.com and give us as much as possible information on your problem.",
+      "iconURL": "https://appstore.sidelix.vip/images/1798579294_5699.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://appstore.sidelix.vip/screenshots/17985792942084547.webp",
+        "https://appstore.sidelix.vip/screenshots/17985792941651274.webp",
+        "https://appstore.sidelix.vip/screenshots/17985792944567811.webp",
+        "https://appstore.sidelix.vip/screenshots/17985792942485892.webp",
+        "https://appstore.sidelix.vip/screenshots/17985792942923493.webp",
+        "https://appstore.sidelix.vip/screenshots/17985792946595171.webp",
+        "https://appstore.sidelix.vip/screenshots/17985792945785417.webp"
+      ],
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17985792942084547.webp",
+        "https://appstore.sidelix.vip/screenshots/17985792941651274.webp",
+        "https://appstore.sidelix.vip/screenshots/17985792944567811.webp",
+        "https://appstore.sidelix.vip/screenshots/17985792942485892.webp",
+        "https://appstore.sidelix.vip/screenshots/17985792942923493.webp",
+        "https://appstore.sidelix.vip/screenshots/17985792946595171.webp",
+        "https://appstore.sidelix.vip/screenshots/17985792945785417.webp"
+      ],
+      "versions": [
+        {
+          "version": "2.2.4",
+          "buildVersion": "1",
+          "date": "2026-12-29T16:21:33-05:00",
+          "localizedDescription": "Northgard v2.2.4 (641.73 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/381/app_368_nabzclan_sidelix.ipa",
+          "size": 672902845,
+          "minOSVersion": "13.6"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "2.2.4",
+      "versionDate": "2026-12-29",
+      "versionDescription": "Northgard v2.2.4 (641.73 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/381/app_368_nabzclan_sidelix.ipa",
+      "size": 672902845,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "needs_update",
+          "label": "Needs Update (v2.2.13)",
+          "color": "#f39c12",
+          "icon": "arrow.triangle.2.circlepath"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($8.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.playdigious.northgard",
+        "latest_version": "2.2.13",
+        "repo_version": "2.2.4",
+        "up_to_date": false,
+        "update_available": true,
+        "status": "update_available",
+        "price": "$8.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/northgard/id1533979882",
+        "release_date": "2026-11-12T15:56:50Z",
+        "checked_at": "2026-12-29T16:30:42-05:00",
+        "track_id": 1533979882,
+        "track_name": "Northgard"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-29T16:19:38-05:00",
+      "updatedDate": "2026-12-29T16:21:34-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Cult of the Lamb (Apple Arcade)",
+      "bundleIdentifier": "com.devolverdigital.cultofthelamb",
+      "developerName": "Devolver",
+      "subtitle": "This version of the game does not support cross-save platforms outside of the Apple Arcade ecosystem.",
+      "localizedDescription": "This version of the game does not support cross-save platforms outside of the Apple Arcade ecosystem.\n\nReturn the lost souls of Woolhaven to their spiritual home and learn the long-forgotten history of lambkind. Rebuild the fallen town to its former glory and reclaim the mountain to restore Yngya’s depleted power, but beware; there is always a price to be paid.\n\r\n\n\r\nSURVIVE THE WINTER\n\r\nEndure harsh blizzards and freezing temperatures that threaten your Cult’s survival. Build new structures to keep your Cult warm and protect your Followers from frostbite and famine.\n\r\n\n\r\nEXPLORE THE MOUNTAIN\n\r\nVenture into a new realm battered by bitter storms, crawling with creatures corrupted with the Rot lurking beneath the snow. Battle through two vast new dungeons, where the echoes of the past refuse to rest. Every soul redeemed on the mountain defiles it further, threatening all of The Lands of the Old Faith. Can you undo the sins of the past?\n\r\n\n\r\nTAKE UP RANCHING\n\r\nUnlock ranching and breed rare animals that provide wool, warmth and when desperate, precious meat. Tame, ride and let your Followers care for these majestic creatures.\n\r\n\n\r\nCult of the Lamb casts players in the role of a possessed lamb saved from annihilation by an ominous stranger, and must repay their debt by building a loyal following in his name. Start your own cult in a land of false prophets, venturing out into diverse and mysterious regions to build a loyal community of woodland Followers and spread your Word to become the one true cult.\n\r\n\n\r\nBUILD YOUR FLOCK\n\r\nCollect and use resources to build new structures, perform dark rituals to appease the gods, and give sermons to reinforce the faith of your flock.\n\r\n\n\r\nDESTROY THE NON-BELIEVERS\n\r\nExplore a sprawling, randomly generated world, fight off hordes of enemies and defeat rival cult leaders in order to absorb their power and assert your cult's dominance.\n\r\n\n\r\nSPREAD YOUR WORD\n\r\nTrain your flock and embark on a quest to explore and discover the secrets of four mysterious regions. Cleanse the non-believers, spread enlightenment and perform mystical rituals on the journey to become the mighty lamb god.\n\r\n\n\r\nRELICS OF THE OLD FAITH\n\r\nRelics of the Old Faith adds a new post-game storyline and deeper combat! Including relics to collect, challenge runs, permadeath mode, photo mode and more!\n\r\n\n\r\nSINS OF THE FLESH\n\r\nFollowers can now generate a deliciously evil new resource, Sin, via rituals or building structures. Spend it on upgrading the Temple, removing the cooldown on purgatory, re-indoctrinating Followers and building shiny new structures!\n\r\n\n\r\nUNHOLY ALLIANCE\n\r\nSummoned by blood, and born in corruption. The Goat is a wicked new ally that can join the holy Lamb in LOCAL CO-OP! Experience the entire Cult of the Lamb campaign, with one player inhabiting the role of the Lamb and the other taking on the mantle of the Goat!\n\r\n\n\r\nAPPLE ARCADE EXCLUSIVE CONTENT\n\r\nBy playing the game on Apple Arcade, you have access to exclusive cosmetic items! These include:\n\r\n\n\r\n5 New Follower Forms: Orangutan, Salmon, Robin, Beaver, and Lobster\n\r\n5 New Base Decorations: Mysterious Fruit Statue, Lovely Arrangement, Whittled Lamp Post, Manicured Hedge, and Overgrown Well\n\r\n1 New Player Fleece: Fleece of the Verdant\n\r\n2 New Follower Outfits: Garden Dress and Outdoor Jacket",
+      "iconURL": "https://appstore.sidelix.vip/images/1798579162_3989.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://appstore.sidelix.vip/screenshots/17985791622612428.webp",
+        "https://appstore.sidelix.vip/screenshots/17985791635352386.webp",
+        "https://appstore.sidelix.vip/screenshots/17985791635105355.webp",
+        "https://appstore.sidelix.vip/screenshots/17985791636811129.webp",
+        "https://appstore.sidelix.vip/screenshots/17985791632345971.webp",
+        "https://appstore.sidelix.vip/screenshots/17985791636507372.webp",
+        "https://appstore.sidelix.vip/screenshots/17985791631120323.webp"
+      ],
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17985791622612428.webp",
+        "https://appstore.sidelix.vip/screenshots/17985791635352386.webp",
+        "https://appstore.sidelix.vip/screenshots/17985791635105355.webp",
+        "https://appstore.sidelix.vip/screenshots/17985791636811129.webp",
+        "https://appstore.sidelix.vip/screenshots/17985791632345971.webp",
+        "https://appstore.sidelix.vip/screenshots/17985791636507372.webp",
+        "https://appstore.sidelix.vip/screenshots/17985791631120323.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.4.11",
+          "buildVersion": "566",
+          "date": "2026-12-29T16:19:22-05:00",
+          "localizedDescription": "Cult of the Lamb (Apple Arcade) v1.4.11 (611.86 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/380/app_367_nabzclan_sidelix.ipa",
+          "size": 641577099,
+          "minOSVersion": "15.6"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "CultOfTheLamb uses camera.",
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call.",
+          "NSPhotoLibraryAddUsageDescription": "CultOfTheLamb wants to write to gallery.",
+          "NSPhotoLibraryUsageDescription": "CultOfTheLamb uses gallery."
+        }
+      },
+      "version": "1.4.11",
+      "versionDate": "2026-12-29",
+      "versionDescription": "Cult of the Lamb (Apple Arcade) v1.4.11 (611.86 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/380/app_367_nabzclan_sidelix.ipa",
+      "size": 641577099,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "needs_update",
+          "label": "Needs Update (v2.1)",
+          "color": "#f39c12",
+          "icon": "arrow.triangle.2.circlepath"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.devolverdigital.cultofthelamb",
+        "latest_version": "2.1",
+        "repo_version": "1.4.11",
+        "up_to_date": false,
+        "update_available": true,
+        "status": "update_available",
+        "price": "Free",
+        "is_paid": false,
+        "store_url": "https://apps.apple.com/us/app/cult-of-the-lamb/id1639580858",
+        "release_date": "2026-11-16T22:39:20Z",
+        "checked_at": "2026-12-29T16:30:42-05:00",
+        "track_id": 1639580858,
+        "track_name": "Cult of the Lamb"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-29T16:16:25-05:00",
+      "updatedDate": "2026-12-29T16:19:23-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Titan Quest HD",
+      "bundleIdentifier": "com.hg.titanquest",
+      "developerName": "THQ Nordic Mobile GmbH",
+      "subtitle": "One of the best hack-and-slash games of all time now fits in your pocket!",
+      "localizedDescription": "One of the best hack-and-slash games of all time now fits in your pocket!\n\nOriginally released on PC in 2006, Titan Quest is an action RPG set against a mythological backdrop. The Titans have escaped from prison and are hell-bent on destroying the Earth. The Gods alone can’t stop them -- a hero is needed to lead this epic struggle. Victory or defeat will determine humanity’s fate and that of the Olympians.\n\r\n\n\r\nYou are that hero! Create your character, explore ancient civilizations like Greece, Egypt, Babylon, and China, and fight against hordes of legendary creatures! Master the arts of archery, swordsmanship or magic and upgrade your character to unlock awesome powers! Discover special items to help you complete your quest: legendary swords, devastating thunderbolts, enchanted bows, and much more!\n\r\n\n\r\nSpecially adapted for mobile devices, this new version offers numerous new features:\n\r\n\n\r\n● A new touch-friendly interface \n\r\n● Completely redesigned touch-friendly gameplay \n\r\n● High-quality graphics\n\r\n● A huge, open world to explore\n\r\n● Full day/night cycle\n\r\n● 80 different mythological creatures: Minotaurs, Cyclopses, Gorgons, and many more\n\r\n● 1200+ items to discover\n\r\n● 30 different character classes \n\r\n● 150 different character skills\n\r\n● Colossal playtime of more than 60 hours \n\r\n● Scalable difficulty modes: weapons and enemies match your skill level \n\r\n● Dozens of unlockable achievements to discover\n\r\n● No ads, no microtransactions. \n\r\n\n\r\nMixing ancient mythology with non-stop action, Titan Quest is a classic hack-and-slash offering energizing gameplay with a fast, intense rhythm. Overcome thrilling challenges and vanquish the greatest enemies ever to invade the mobile world!\n\r\n\n\r\nDLCs available as in-app purchase: \n\r\n● IMMORTAL THRONE - Encounter the greatest villains of Greek mythology, brave the attacks of Cerberus, and hazard the banks of the River Styx to conquer this dark new adventure.\n\r\n● RAGNARÖK - In the uncharted lands of northern Europe, you’ll brave the realms of the Celts, the Northmen, and the Asgardian gods!\n\r\n● ATLANTIS - Set out on a journey across the western Mediterranean, in search of the mythical kingdom of Atlantis. Including the Tartarus Arena for epic battles!\n\r\n● ETERNAL EMBERS - Summoned by the legendary Emperor Yao, the Hero is called back into the East to deal with a demonic threat that has been ravaging the land after the Telkine was slain.",
+      "iconURL": "https://appstore.sidelix.vip/images/1798578692_3023.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://appstore.sidelix.vip/screenshots/17985786922170404.webp",
+        "https://appstore.sidelix.vip/screenshots/17985786926332331.webp",
+        "https://appstore.sidelix.vip/screenshots/17985786926424630.webp",
+        "https://appstore.sidelix.vip/screenshots/17985786936316370.webp",
+        "https://appstore.sidelix.vip/screenshots/17985786936147254.webp"
+      ],
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17985786922170404.webp",
+        "https://appstore.sidelix.vip/screenshots/17985786926332331.webp",
+        "https://appstore.sidelix.vip/screenshots/17985786926424630.webp",
+        "https://appstore.sidelix.vip/screenshots/17985786936316370.webp",
+        "https://appstore.sidelix.vip/screenshots/17985786936147254.webp"
+      ],
+      "versions": [
+        {
+          "version": "3.0.5362",
+          "buildVersion": "30005362",
+          "date": "2026-12-29T16:11:32-05:00",
+          "localizedDescription": "Titan Quest HD v3.0.5362 (1.71 GB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/379/app_366_nabzclan_sidelix.ipa",
+          "size": 1836482679,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "3.0.5362",
+      "versionDate": "2026-12-29",
+      "versionDescription": "Titan Quest HD v3.0.5362 (1.71 GB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/379/app_366_nabzclan_sidelix.ipa",
+      "size": 1836482679,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "latest",
+          "label": "Latest Version",
+          "color": "#2ecc71",
+          "icon": "checkmark.seal.fill"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($0.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.hg.titanquest",
+        "latest_version": "3.0.5362",
+        "repo_version": "3.0.5362",
+        "up_to_date": true,
+        "update_available": false,
+        "status": "up_to_date",
+        "price": "$0.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/titan-quest-hd/id1424977227",
+        "release_date": "2025-01-29T16:16:02Z",
+        "checked_at": "2026-12-29T16:30:42-05:00",
+        "track_id": 1424977227,
+        "track_name": "Titan Quest HD"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-29T16:07:56-05:00",
+      "updatedDate": "2026-12-29T16:11:33-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Meridian 157: Chapter 2",
+      "bundleIdentifier": "com.novasoftinteractive.Meridian-157-Chapter-2",
+      "developerName": "NovaSoft Interactive Ltd",
+      "subtitle": "In both a figurative and literal sense, forensic meteorologist David Zander has hit rock bottom. Trapped deep",
+      "localizedDescription": "In both a figurative and literal sense, forensic meteorologist David Zander has hit rock bottom. Trapped deep underground on a lost and forgotten island, David’s priority shifts from finding answers about the mystery surrounding him, to surviving the crisis he now finds himself trapped in. It’s now up to you to find an escape from the madness of meridian 157, but be warned, as escape may not come so easily. Will David find the answers he searched so hard for, or will his efforts all be in vain?\n\nMeridian 157 is a point and click adventure series involving interactive puzzles and an intriguing storyline taking place over a long series of chapters. Built using state of the art rendering technology, this installment focuses on immersing players in unique and frightening environments, while allowing them to enjoy notable puzzles and engaging interactions. Try out the fully free prologue to get a taste for what the Meridian series has to offer!\n\r\n\n\r\nFeatures:\n\r\n• Custom written music to compliment the high quality visuals\n\r\n• All new item combine feature, supporting many different styles of play\n\r\n• Latest episode continuing a spooky and thrilling storyline\n\r\n• Challenging but \n\r\n• A logical hint system for some of the most difficult riddles\n\r\n• Available in 8 languages, including English, French, Russian, German, Chinese (Mandarin), Spanish, Portuguese, Italian and Japanese!\n\r\n• New colour blind mode available for people who might have trouble with colour based puzzles\n\r\n\n\r\nFollow us on Facebook and Twitter to receive all the latest news!\n\r\nFacebook: https://www.facebook.com/NovaSoftInteractive/\n\r\nTwitter: https://twitter.com/novasoftint",
+      "iconURL": "https://appstore.sidelix.vip/images/1798578355_6412.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://appstore.sidelix.vip/screenshots/17985783558484534.webp",
+        "https://appstore.sidelix.vip/screenshots/17985783566212331.webp",
+        "https://appstore.sidelix.vip/screenshots/17985783566749720.webp",
+        "https://appstore.sidelix.vip/screenshots/17985783568709138.webp",
+        "https://appstore.sidelix.vip/screenshots/17985783565628395.webp",
+        "https://appstore.sidelix.vip/screenshots/17985783566819143.webp",
+        "https://appstore.sidelix.vip/screenshots/17985783567202294.webp"
+      ],
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17985783558484534.webp",
+        "https://appstore.sidelix.vip/screenshots/17985783566212331.webp",
+        "https://appstore.sidelix.vip/screenshots/17985783566749720.webp",
+        "https://appstore.sidelix.vip/screenshots/17985783568709138.webp",
+        "https://appstore.sidelix.vip/screenshots/17985783565628395.webp",
+        "https://appstore.sidelix.vip/screenshots/17985783566819143.webp",
+        "https://appstore.sidelix.vip/screenshots/17985783567202294.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.1.5",
+          "buildVersion": "2022.6.242107",
+          "date": "2026-12-29T16:05:55-05:00",
+          "localizedDescription": "Meridian 157: Chapter 2 v1.1.5 (307.07 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/377/app_364_nabzclan_sidelix.ipa",
+          "size": 321981634,
+          "minOSVersion": "8.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "NSAppleMusicUsageDescription should be set to a valid usage description",
+          "NSBluetoothPeripheralUsageDescription": "NSBluetoothPeripheralUsageDescription should be set to a valid usage description",
+          "NSCalendarsUsageDescription": "NSCalendarsUsageDescription should be set to a valid usage description",
+          "NSCameraUsageDescription": "NSCameraUsageDescription should be set to a valid usage description",
+          "NSContactsUsageDescription": "NSContactsUsageDescription should be set to a valid usage description",
+          "NSHomeKitUsageDescription": "NSHomeKitUsageDescription should be set to a valid usage description",
+          "NSLocationAlwaysUsageDescription": "NSLocationAlwaysUsageDescription should be set to a valid usage description",
+          "NSLocationUsageDescription": "NSLocationUsageDescription should be set to a valid usage description",
+          "NSLocationWhenInUseUsageDescription": "NSLocationWhenInUseUsageDescription should be set to a valid usage description",
+          "NSMicrophoneUsageDescription": "NSMicrophoneUsageDescription should be set to a valid usage description",
+          "NSMotionUsageDescription": "NSMotionUsageDescription should be set to a valid usage description",
+          "NSPhotoLibraryAddUsageDescription": "NSPhotoLibraryAddUsageDescription should be set to a valid usage descripiton",
+          "NSPhotoLibraryUsageDescription": "NSPhotoLibraryUsageDescription should be set to a valid usage description",
+          "NSRemindersUsageDescription": "NSRemindersUsageDescription should be set to a valid usage description",
+          "NSSiriUsageDescription": "NSSiriUsageDescription should be set to a valid usage description",
+          "NSSpeechRecognitionUsageDescription": "NSSpeechRecognitionUsageDescription should be set to a valid usage description"
+        }
+      },
+      "version": "1.1.5",
+      "versionDate": "2026-12-29",
+      "versionDescription": "Meridian 157: Chapter 2 v1.1.5 (307.07 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/377/app_364_nabzclan_sidelix.ipa",
+      "size": 321981634,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "needs_update",
+          "label": "Needs Update (v1.1.7)",
+          "color": "#f39c12",
+          "icon": "arrow.triangle.2.circlepath"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($2.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.novasoftinteractive.Meridian-157-Chapter-2",
+        "latest_version": "1.1.7",
+        "repo_version": "1.1.5",
+        "up_to_date": false,
+        "update_available": true,
+        "status": "update_available",
+        "price": "$2.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/meridian-157-chapter-2/id1512282997",
+        "release_date": "2025-12-26T16:20:00Z",
+        "checked_at": "2026-12-29T16:30:42-05:00",
+        "track_id": 1512282997,
+        "track_name": "Meridian 157: Chapter 2"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-29T16:05:16-05:00",
+      "updatedDate": "2026-12-29T16:05:56-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "The Legend of Zelda: Twilight Princess",
+      "bundleIdentifier": "dev.twilitrealm.dusk",
+      "developerName": "NabzClan",
+      "subtitle": "The Legend of Zelda: Twilight Princess (Dusklight) for iOS is an unofficial fan-made adaptation crafted for pl",
+      "localizedDescription": "The Legend of Zelda: Twilight Princess (Dusklight) for iOS is an unofficial fan-made adaptation crafted for players who want to experience the atmospheric adventure of Link and Midna on iPhone and iPad. Built with mobile usability in mind, this iOS edition focuses on stable performance, refined controls, smooth gameplay, and enhanced visual presentation for modern Apple devices. With support for external controllers and optimized settings for portable play, Dusklight brings the dark fantasy world of Hyrule to iOS in a convenient and immersive format while preserving the spirit, mood, and cinematic feel of the original adventure.",
+      "iconURL": "https://appstore.sidelix.vip/images/1798577611_8515.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://appstore.sidelix.vip/screenshots/17985776074589257.webp",
+        "https://appstore.sidelix.vip/screenshots/17985776074929981.webp",
+        "https://appstore.sidelix.vip/screenshots/17985776073576417.webp",
+        "https://appstore.sidelix.vip/screenshots/17985776073108232.webp"
+      ],
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17985776074589257.webp",
+        "https://appstore.sidelix.vip/screenshots/17985776074929981.webp",
+        "https://appstore.sidelix.vip/screenshots/17985776073576417.webp",
+        "https://appstore.sidelix.vip/screenshots/17985776073108232.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "1.2.0.0",
+          "date": "2026-12-29T15:52:28-05:00",
+          "localizedDescription": "The Legend of Zelda: Twilight Princess v1.2.0 (29.00 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/376/app_363_nabzclan_sidelix.ipa",
+          "size": 30413066,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.2.0",
+      "versionDate": "2026-12-29",
+      "versionDescription": "The Legend of Zelda: Twilight Princess v1.2.0 (29.00 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/376/app_363_nabzclan_sidelix.ipa",
+      "size": 30413066,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "sideload_exclusive",
+          "label": "Exclusive / Sideload",
+          "color": "#8e44ad",
+          "icon": "sparkles"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": false,
+        "bundleIdentifier": "dev.twilitrealm.dusk",
+        "latest_version": null,
+        "repo_version": "1.2.0",
+        "up_to_date": null,
+        "update_available": false,
+        "status": "custom_sideload",
+        "price": null,
+        "is_paid": false,
+        "store_url": null,
+        "release_date": null,
+        "checked_at": "2026-12-29T17:30:42-05:00"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-29T15:52:28-05:00",
+      "updatedDate": "2026-12-29T15:53:31-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Meridian 157: Chapter 1",
+      "bundleIdentifier": "com.NovaSoftInteractive.Meridian157-Ch1-Distribution",
+      "developerName": "NovaSoft Interactive Ltd",
+      "subtitle": "Chapter 2 has been officially released! Get it now on the App Store!",
+      "localizedDescription": "Chapter 2 has been officially released! Get it now on the App Store!\n\nWhile searching for the anomaly, you find yourself trapped inside a facility on a remote sub-Arctic island. What is this place? Who built it? Why was it left abandoned? Explore the uninhabited complex you now find yourself trapped in, but be warned: you might not be as alone as you think...\n\r\n\n\r\nInspired by classic point and click games, Meridian 157: Chapter 1 is the next installment in this new and exciting adventure series. Play as David Zander, a forensic meteorologist who took it upon himself to investigate a strange weather anomaly off the coast of Alaskan. Find clues, solve puzzles and investigate the mystery to progress further into the island and uncover the truth behind the secret of the 157th meridian... Whatever that may be...\n\r\n\n\r\nWe recommend that you play the free prologue if you haven't done so already \n\r\n\n\r\nFeatures:\n\r\n• Custom soundtrack and sound effects designed for a creepy in-game atmosphere\n\r\n• Latest episode continuing a spooky and thrilling storyline\n\r\n• Hard and clever puzzles\n\r\n• A logical hint system for some of the most difficult riddles\n\r\n• Available in 9 languages, including English, French, Russian, German, Chinese (Mandarin), Spanish, Portuguese, Italian and Japanese!\n\r\n• New colour blind mode available for people who might have trouble with colour based puzzles\n\r\n\n\r\nFollow us on Facebook and Twitter to receive all the latest news! \n\r\nFacebook: https://www.facebook.com/NovaSoftInteractive/\n\r\nTwitter: https://twitter.com/novasoftint",
+      "iconURL": "https://appstore.sidelix.vip/images/1798577184_4565.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://appstore.sidelix.vip/screenshots/17985771847010531.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771842547645.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771853873320.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771853423751.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771852635283.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771853737334.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771855542254.webp"
+      ],
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17985771847010531.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771842547645.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771853873320.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771853423751.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771852635283.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771853737334.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771855542254.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.1.7",
+          "buildVersion": "2022.6.242104",
+          "date": "2026-12-29T15:46:24-05:00",
+          "localizedDescription": "Meridian 157: Chapter 1 v1.1.7 (187.41 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/375/app_362_nabzclan_sidelix.ipa",
+          "size": 196511600,
+          "minOSVersion": "8.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "NSAppleMusicUsageDescription should be set to a valid usage description",
+          "NSBluetoothPeripheralUsageDescription": "NSBluetoothPeripheralUsageDescription should be set to a valid usage description",
+          "NSCalendarsUsageDescription": "NSCalendarsUsageDescription should be set to a valid usage description",
+          "NSCameraUsageDescription": "NSCameraUsageDescription should be set to a valid usage description",
+          "NSContactsUsageDescription": "NSContactsUsageDescription should be set to a valid usage description",
+          "NSHomeKitUsageDescription": "NSHomeKitUsageDescription should be set to a valid usage description",
+          "NSLocationAlwaysUsageDescription": "NSLocationAlwaysUsageDescription should be set to a valid usage description",
+          "NSLocationUsageDescription": "NSLocationUsageDescription should be set to a valid usage description",
+          "NSLocationWhenInUseUsageDescription": "NSLocationWhenInUseUsageDescription should be set to a valid usage description",
+          "NSMicrophoneUsageDescription": "NSMicrophoneUsageDescription should be set to a valid usage description",
+          "NSMotionUsageDescription": "NSMotionUsageDescription should be set to a valid usage description",
+          "NSPhotoLibraryAddUsageDescription": "NSPhotoLibraryAddUsageDescription should be set to a valid usage descripiton",
+          "NSPhotoLibraryUsageDescription": "NSPhotoLibraryUsageDescription should be set to a valid usage description",
+          "NSRemindersUsageDescription": "NSRemindersUsageDescription should be set to a valid usage description",
+          "NSSiriUsageDescription": "NSSiriUsageDescription should be set to a valid usage description",
+          "NSSpeechRecognitionUsageDescription": "NSSpeechRecognitionUsageDescription should be set to a valid usage description"
+        }
+      },
+      "version": "1.1.7",
+      "versionDate": "2026-12-29",
+      "versionDescription": "Meridian 157: Chapter 1 v1.1.7 (187.41 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/375/app_362_nabzclan_sidelix.ipa",
+      "size": 196511600,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "needs_update",
+          "label": "Needs Update (v1.1.9)",
+          "color": "#f39c12",
+          "icon": "arrow.triangle.2.circlepath"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($1.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.NovaSoftInteractive.Meridian157-Ch1-Distribution",
+        "latest_version": "1.1.9",
+        "repo_version": "1.1.7",
+        "up_to_date": false,
+        "update_available": true,
+        "status": "update_available",
+        "price": "$1.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/meridian-157-chapter-1/id1484024784",
+        "release_date": "2025-12-26T16:17:45Z",
+        "checked_at": "2026-12-29T16:30:42-05:00",
+        "track_id": 1484024784,
+        "track_name": "Meridian 157: Chapter 1"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-29T15:46:10-05:00",
+      "updatedDate": "2026-12-29T15:46:25-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Meridian 157: Chapter 3",
+      "bundleIdentifier": "com.novasoftinteractive.m157chapter3-ios",
+      "developerName": "NovaSoft Interactive Ltd",
+      "subtitle": "You have ventured this far, now there is no turning back. Uncover the island’s dark history by travelling thro",
+      "localizedDescription": "You have ventured this far, now there is no turning back. Uncover the island’s dark history by travelling through crumbling caverns and mysterious laboratories, but be warned, some may not be too welcoming of your presence…\n\nThe epic conclusion to the Meridian 157 series has arrived! Follow Dr. Zander into the heart of the facility to discover the sinister purpose behind the FLARE project, and to avert the impending disaster brought on by its conception.\n\r\n\n\r\nWith the most unique puzzles of the series, Meridian 157: Chapter 3 takes you to the source of the anomaly through a thrilling journey of mind-bending enigmas, perilous exploration and unsettling secrets of the island’s previous inhabitants. Follow Dr. Zander as he is pushed to his wits-end in this final adventure.\n\r\n\n\r\nFeatures:\n\r\n• The final and longest chapter in the Meridian 157 storyline!\n\r\n• The most unique and challenging puzzles to date\n\r\n• Immersive graphics\n\r\n• Custom ambient soundtrack\n\r\n• A logical two tier hint system\n\r\n• Available in 9 different languages\n\r\n• Color blind mode",
+      "iconURL": "https://appstore.sidelix.vip/images/1798577176_7562.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://appstore.sidelix.vip/screenshots/17985771761407440.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771773858003.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771772578249.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771771269216.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771778445032.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771783065880.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771785915902.webp"
+      ],
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17985771761407440.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771773858003.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771772578249.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771771269216.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771778445032.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771783065880.webp",
+        "https://appstore.sidelix.vip/screenshots/17985771785915902.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "2022.6.242109",
+          "date": "2026-12-29T15:46:12-05:00",
+          "localizedDescription": "Meridian 157: Chapter 3 v1.1.0 (719.09 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/374/app_361_nabzclan_sidelix.ipa",
+          "size": 754023646,
+          "minOSVersion": "8.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "NSAppleMusicUsageDescription should be set to a valid usage description",
+          "NSBluetoothPeripheralUsageDescription": "NSBluetoothPeripheralUsageDescription should be set to a valid usage description",
+          "NSCalendarsUsageDescription": "NSCalendarsUsageDescription should be set to a valid usage description",
+          "NSCameraUsageDescription": "NSCameraUsageDescription should be set to a valid usage description",
+          "NSContactsUsageDescription": "NSContactsUsageDescription should be set to a valid usage description",
+          "NSHomeKitUsageDescription": "NSHomeKitUsageDescription should be set to a valid usage description",
+          "NSLocationAlwaysUsageDescription": "NSLocationAlwaysUsageDescription should be set to a valid usage description",
+          "NSLocationUsageDescription": "NSLocationUsageDescription should be set to a valid usage description",
+          "NSLocationWhenInUseUsageDescription": "NSLocationWhenInUseUsageDescription should be set to a valid usage description",
+          "NSMicrophoneUsageDescription": "NSMicrophoneUsageDescription should be set to a valid usage description",
+          "NSMotionUsageDescription": "NSMotionUsageDescription should be set to a valid usage description",
+          "NSPhotoLibraryAddUsageDescription": "NSPhotoLibraryAddUsageDescription should be set to a valid usage descripiton",
+          "NSPhotoLibraryUsageDescription": "NSPhotoLibraryUsageDescription should be set to a valid usage description",
+          "NSRemindersUsageDescription": "NSRemindersUsageDescription should be set to a valid usage description",
+          "NSSiriUsageDescription": "NSSiriUsageDescription should be set to a valid usage description",
+          "NSSpeechRecognitionUsageDescription": "NSSpeechRecognitionUsageDescription should be set to a valid usage description"
+        }
+      },
+      "version": "1.1.0",
+      "versionDate": "2026-12-29",
+      "versionDescription": "Meridian 157: Chapter 3 v1.1.0 (719.09 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/374/app_361_nabzclan_sidelix.ipa",
+      "size": 754023646,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "needs_update",
+          "label": "Needs Update (v1.1.3)",
+          "color": "#f39c12",
+          "icon": "arrow.triangle.2.circlepath"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($3.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.novasoftinteractive.m157chapter3-ios",
+        "latest_version": "1.1.3",
+        "repo_version": "1.1.0",
+        "up_to_date": false,
+        "update_available": true,
+        "status": "update_available",
+        "price": "$3.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/meridian-157-chapter-3/id1576148500",
+        "release_date": "2026-10-28T15:17:21Z",
+        "checked_at": "2026-12-29T16:30:42-05:00",
+        "track_id": 1576148500,
+        "track_name": "Meridian 157: Chapter 3"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-29T15:45:00-05:00",
+      "updatedDate": "2026-12-29T15:46:18-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Planet of Lana",
+      "bundleIdentifier": "com.playdigious.planetoflana",
+      "developerName": "Playdigious",
+      "subtitle": "Play as a young girl accompagnied by her loyal animal companion on a rescue mission accross beautiful landscap",
+      "localizedDescription": "Play as a young girl accompagnied by her loyal animal companion on a rescue mission accross beautiful landscapes filled of mysteries. Solve puzzles, evade machines and navigate strange environments full of dangerous creatures, all in a beautiful sci-fi hand-painted universe. A planet that used to be a place of undisturbed balance between human, nature, and animal has now become something else entirely. The disharmony that had been in the making for hundreds of years has finally arrived in the form of a faceless army. But this is not a story about war. This is a story about a vibrant, beautiful planet –and the journey to keep it that way.\n\nPlay as Lana on an poetic journey across a breathtaking alien planet and use your wit and trusty animal companion, Mui, to uncover the secrets of this world and restore the balance between humans, nature and animals.\n\r\n\n\r\nFEATURES\n\r\n- Play as a young girl, Lana, and her trusty animal companion, Mui, on a rescue mission to find her sister through a colorful world full of machines and creatures\n\r\n- Embark on an poetic journey across a breathtaking alien planet, where balance between humans, nature and animals is at stake, and uncover secrets that will help restore the entire planet lost harmony\n\r\n- Solve intricate puzzles with the help of a responsive and endearing companion, and navigate through dangerous situations using quick thinking rather than brute force\n\r\n- Stealth your way through tense sequences where survival depends on wit and timing, not combat\n\r\n\n\r\nCAREFULLY REDESIGNED FOR MOBILE\n\r\n- Revamped interface – exclusive mobile UI with complete touch control\n\r\n- Game Center achievements\n\r\n- Cloud Save – Share your progress between iOS devices\n\r\n- Compatible with MFi controllers\n\r\n- iPhone 16 Optimization (including Pro Max)",
+      "iconURL": "https://appstore.sidelix.vip/images/1798575287_1546.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://appstore.sidelix.vip/screenshots/17985752878238852.webp",
+        "https://appstore.sidelix.vip/screenshots/17985752878920437.webp",
+        "https://appstore.sidelix.vip/screenshots/17985752878823163.webp",
+        "https://appstore.sidelix.vip/screenshots/17985752879648540.webp",
+        "https://appstore.sidelix.vip/screenshots/17985752872380480.webp",
+        "https://appstore.sidelix.vip/screenshots/17985752877374302.webp",
+        "https://appstore.sidelix.vip/screenshots/17985752881577939.webp"
+      ],
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17985752878238852.webp",
+        "https://appstore.sidelix.vip/screenshots/17985752878920437.webp",
+        "https://appstore.sidelix.vip/screenshots/17985752878823163.webp",
+        "https://appstore.sidelix.vip/screenshots/17985752879648540.webp",
+        "https://appstore.sidelix.vip/screenshots/17985752872380480.webp",
+        "https://appstore.sidelix.vip/screenshots/17985752877374302.webp",
+        "https://appstore.sidelix.vip/screenshots/17985752881577939.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "69",
+          "date": "2026-12-29T15:14:43-05:00",
+          "localizedDescription": "Planet of Lana v1.0.4 (1.72 GB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/372/app_359_nabzclan_sidelix.ipa",
+          "size": 1848954215,
+          "minOSVersion": "10.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.0.4",
+      "versionDate": "2026-12-29",
+      "versionDescription": "Planet of Lana v1.0.4 (1.72 GB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/372/app_359_nabzclan_sidelix.ipa",
+      "size": 1848954215,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "needs_update",
+          "label": "Needs Update (v1.0.7)",
+          "color": "#f39c12",
+          "icon": "arrow.triangle.2.circlepath"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($8.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.playdigious.planetoflana",
+        "latest_version": "1.0.7",
+        "repo_version": "1.0.4",
+        "up_to_date": false,
+        "update_available": true,
+        "status": "update_available",
+        "price": "$8.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/planet-of-lana/id6739130049",
+        "release_date": "2026-12-10T07:32:41Z",
+        "checked_at": "2026-12-29T16:30:42-05:00",
+        "track_id": 6739130049,
+        "track_name": "Planet of Lana"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-29T15:02:28-05:00",
+      "updatedDate": "2026-12-29T15:14:48-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Tomb of the Mask+ (Apple Arcade)",
+      "bundleIdentifier": "com.playgendary.totmplus",
+      "developerName": "Playgendary Limited",
+      "subtitle": "Tomb of the Mask - the arcade game sensation that captivated more than 500 million players all over the world",
+      "localizedDescription": "Tomb of the Mask - the arcade game sensation that captivated more than 500 million players all over the world is now available on Apple Arcade. Make your way through the labyrinth with intricate twists and turns and overcome all the hidden traps on your path to victory.\n\nImagine that you’re exploring a mysterious tomb and meanwhile you find a strange mask. You put it on and suddenly realize that you’re now an invincible Tomb Seeker. Climbing the walls is just one of your newly obtained special powers, others are waiting to be revealed. And that’s the point where your new adventure begins!\n\r\n\n\r\nYou’ll face numerous obstacles, enemies, game mechanics, and power-ups with the addition of an exciting storyline. Join the ranks of millions and lose yourself in a world of mystery and endless fun!",
+      "iconURL": "https://appstore.sidelix.vip/images/1798574729_1727.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://appstore.sidelix.vip/screenshots/17985747293434245.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747294188676.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747299436403.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747299236753.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747299666908.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747291162781.webp"
+      ],
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17985747293434245.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747294188676.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747299436403.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747299236753.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747299666908.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747291162781.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.36",
+          "buildVersion": "98",
+          "date": "2026-12-29T15:05:28-05:00",
+          "localizedDescription": "Tomb of the Mask+ (Apple Arcade) v1.36 (45.56 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/373/app_360_nabzclan_sidelix.ipa",
+          "size": 47769748,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.36",
+      "versionDate": "2026-12-29",
+      "versionDescription": "Tomb of the Mask+ (Apple Arcade) v1.36 (45.56 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/373/app_360_nabzclan_sidelix.ipa",
+      "size": 47769748,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "needs_update",
+          "label": "Needs Update (v1.39.0)",
+          "color": "#f39c12",
+          "icon": "arrow.triangle.2.circlepath"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.playgendary.totmplus",
+        "latest_version": "1.39.0",
+        "repo_version": "1.36",
+        "up_to_date": false,
+        "update_available": true,
+        "status": "update_available",
+        "price": "Free",
+        "is_paid": false,
+        "store_url": "https://apps.apple.com/us/app/tomb-of-the-mask/id6476391931",
+        "release_date": "2026-12-02T22:43:55Z",
+        "checked_at": "2026-12-29T16:30:42-05:00",
+        "track_id": 6476391931,
+        "track_name": "Tomb of the Mask+"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-29T15:03:32-05:00",
+      "updatedDate": "2026-12-29T15:05:29-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Block Blast!+ (Apple Arcade)",
+      "bundleIdentifier": "com.arcade.block.blast",
+      "developerName": "Hungry Studio",
+      "subtitle": "Enter the world of Block Blast!+, where every move is a test of your brain and strategy. Dive into the thrill",
+      "localizedDescription": "Enter the world of Block Blast!+, where every move is a test of your brain and strategy. Dive into the thrill of block crush gameplay—watch vibrant cubes explode in color as you solve each puzzle. With fresh daily puzzle challenges that keep your mind engaged and an endless high score system that rewards your best strategies, Block Blast!+ delivers nonstop excitement for casual players and puzzle masters alike.\n\nWhy You'll Love Block Blast!+\n\r\n• Daily Puzzle Variety: Every day brings a new puzzle twist, ensuring there’s always something fresh to solve and new rewards to earn.\n\r\n• Block Puzzle Saga: Match colorful blocks on an 8x8 board and enjoy the satisfying cascade of each block crush.\n\r\n• Endless High Score Hunt: Push yourself further with each game—break your own records, and climb higher every time you play.\n\r\n• Casual Yet Challenging: Easy to pick up, but packed with logic-based challenges that sharpen your mind.\n\r\n• Offline Fun: Play anywhere, anytime—no WiFi required. Perfect for a subway ride or while waiting in the car.\n\r\n\n\r\nFeatures of Block Blast!+\n\r\n• Strategic Puzzle Gameplay: Drag, place, and match cube blocks on board to trigger chain reactions.\n\r\n• Adventure Mode: Experience progressive levels with unique jigsaw designs and colorful themes.\n\r\n• Daily Puzzle Rewards: Stay motivated with special challenges that refresh your brain every day.\n\r\n• Score Mastery: Compete against friends, share your results, and prove who dominates the endless high score.\n\r\n• Stunning Block Effects: Feel the rush of every block crush with dynamic visuals and relaxing music effects.\n\r\n\n\r\nHow to Play\n\r\n• Drag & Match: Place cube blocks on the 8x8 board with precision.\n\r\n• Crush & Score: Complete rows or columns of tiles and watch the block crush effects cascade.\n\r\n• Chase Combos: Plan your moves to unlock massive points and extend your endless high score run.\n\r\n• Stay Strategic: Keep your board clear to make room for bigger plays.\n\r\n\n\r\nJump into the Ultimate Block Puzzle Saga!\n\r\nReady for mind-sharpening fun? Take on fresh daily puzzles, master the art of the block crush, and see how far you can push your endless high score. Download Block Blast!+ today and start your adventure!",
+      "iconURL": "https://appstore.sidelix.vip/images/1798574705_7578.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://appstore.sidelix.vip/screenshots/17985747058734098.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747056888871.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747051542186.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747055263490.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747059790198.webp"
+      ],
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17985747058734098.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747056888871.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747051542186.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747055263490.webp",
+        "https://appstore.sidelix.vip/screenshots/17985747059790198.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "1021",
+          "date": "2026-12-29T15:05:04-05:00",
+          "localizedDescription": "Block Blast!+ (Apple Arcade) v1.0.2 (229.16 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/371/app_358_nabzclan_sidelix.ipa",
+          "size": 240292515,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.0.2",
+      "versionDate": "2026-12-29",
+      "versionDescription": "Block Blast!+ (Apple Arcade) v1.0.2 (229.16 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/371/app_358_nabzclan_sidelix.ipa",
+      "size": 240292515,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "needs_update",
+          "label": "Needs Update (v1.0.8)",
+          "color": "#f39c12",
+          "icon": "arrow.triangle.2.circlepath"
+        },
+        {
+          "key": "free",
+          "label": "Free",
+          "color": "#27ae60",
+          "icon": "checkmark.circle.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.arcade.block.blast",
+        "latest_version": "1.0.8",
+        "repo_version": "1.0.2",
+        "up_to_date": false,
+        "update_available": true,
+        "status": "update_available",
+        "price": "Free",
+        "is_paid": false,
+        "store_url": "https://apps.apple.com/us/app/block-blast/id6766824098",
+        "release_date": "2026-12-23T18:43:36Z",
+        "checked_at": "2026-12-29T16:30:42-05:00",
+        "track_id": 6766824098,
+        "track_name": "Block Blast!+"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-29T15:01:29-05:00",
+      "updatedDate": "2026-12-29T15:05:05-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
+        "vipMessage": null
+      }
+    },
+    {
+      "name": "Slots & Daggers",
+      "bundleIdentifier": "com.Friedemann.SlotsAndDaggers",
+      "developerName": "Future Friends Games",
+      "subtitle": "SLOTS & DAGGERS is a roguelike in a slot machine.",
+      "localizedDescription": "SLOTS & DAGGERS is a roguelike in a slot machine.\n\nSpin the reels, chain symbols into combos, and turn every pull into damage, gold and upgrades. Build your machine run by run, then take it into the dungeon and fight your way through a weird little fantasy world full of goblins, monsters and strange little guys.\n\r\nEvery spin matters. Every symbol you add changes the odds. And every run ends with the same question: one more?\n\r\n\n\r\nFEATURES\n\r\n- A slot machine that fights back – build synergies, break the reels, beat the odds\n\r\n- A weird fantasy world drawn by hand, in all its crude glory\n\r\n- 4–8 hour campaign with escalating challenges\n\r\n- Egg Arena – an endless high-score mode for the truly determined\n\r\n- Retro visuals with a hand-drawn, lo-fi charm\n\r\n- Crunchy old-school hip hop drum machine soundtrack\n\r\n- Quick runs, deep builds – perfect for a session on the go\n\r\n- No ads, no in-app purchases, no real money involved – just the game\n\r\n\n\r\nNumbers! Fights! Goblins! And a lot of PLING.\n\r\n\n\r\n----\n\r\n\n\r\nA NOTE FROM THE DEVELOPER\n\r\n\n\r\nAfter my last game SUMMERHOUSE, I wanted to make something radically different. Still small, but faster, with numbers, fights and goblins! The result is SLOTS & DAGGERS.\n\r\nTo make this game I combined a lot of things I deeply love – weird fantasy worlds, crude drawings of strange little guys, old school crunchy hip hop drum machines and addictive arcade games that go \"PLING PLING PLING\" as they spit out little coins – with classic roguelike mechanics.\n\r\nAs with SUMMERHOUSE, please keep in mind this game is a solo project – small, focused, and made with care. It's meant to be short and sweet and doesn't have the amount of content as games built by bigger teams over years, but I think it's a fair deal!\n\r\nI hope you have a good time with SLOTS & DAGGERS!\n\r\n\n\r\nCheers,\n\r\nFriedemann",
+      "iconURL": "https://appstore.sidelix.vip/images/1798574483_2778.webp",
+      "tintColor": "#2ecc71",
+      "category": "utilities",
+      "screenshots": [
+        "https://appstore.sidelix.vip/screenshots/17985744831596741.webp",
+        "https://appstore.sidelix.vip/screenshots/17985744836495669.webp",
+        "https://appstore.sidelix.vip/screenshots/17985744839212851.webp",
+        "https://appstore.sidelix.vip/screenshots/17985744832499617.webp",
+        "https://appstore.sidelix.vip/screenshots/17985744832233410.webp",
+        "https://appstore.sidelix.vip/screenshots/17985744834823985.webp"
+      ],
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17985744831596741.webp",
+        "https://appstore.sidelix.vip/screenshots/17985744836495669.webp",
+        "https://appstore.sidelix.vip/screenshots/17985744839212851.webp",
+        "https://appstore.sidelix.vip/screenshots/17985744832499617.webp",
+        "https://appstore.sidelix.vip/screenshots/17985744832233410.webp",
+        "https://appstore.sidelix.vip/screenshots/17985744834823985.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.0.24",
+          "buildVersion": "13",
+          "date": "2026-12-29T15:01:23-05:00",
+          "localizedDescription": "Slots & Daggers v1.0.24 (98.15 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/370/app_357_nabzclan_sidelix.ipa",
+          "size": 102920053,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "Talk to Ally on a voice call."
+        }
+      },
+      "version": "1.0.24",
+      "versionDate": "2026-12-29",
+      "versionDescription": "Slots & Daggers v1.0.24 (98.15 MB) — Sidelix App Store release.",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/370/app_357_nabzclan_sidelix.ipa",
+      "size": 102920053,
+      "type": 1,
+      "badges": [
+        {
+          "key": "new_release",
+          "label": "New Release",
+          "color": "#f59e0b",
+          "icon": "sparkles"
+        },
+        {
+          "key": "latest",
+          "label": "Latest Version",
+          "color": "#2ecc71",
+          "icon": "checkmark.seal.fill"
+        },
+        {
+          "key": "paid_free",
+          "label": "Paid ($3.99) Free",
+          "color": "#e74c3c",
+          "icon": "gift.fill"
+        },
+        {
+          "key": "sidelix_verified",
+          "label": "Sidelix Verified",
+          "color": "#16a085",
+          "icon": "shield.lefthalf.filled"
+        }
+      ],
+      "latest_appstore_app": {
+        "checked": true,
+        "found": true,
+        "bundleIdentifier": "com.Friedemann.SlotsAndDaggers",
+        "latest_version": "1.0.24",
+        "repo_version": "1.0.24",
+        "up_to_date": true,
+        "update_available": false,
+        "status": "up_to_date",
+        "price": "$3.99",
+        "is_paid": true,
+        "store_url": "https://apps.apple.com/us/app/slots-daggers/id6762803589",
+        "release_date": "2026-09-10T08:02:54Z",
+        "checked_at": "2026-12-29T16:30:42-05:00",
+        "track_id": 6762803589,
+        "track_name": "Slots & Daggers"
+      },
+      "releaseType": "added",
+      "addedDate": "2026-12-29T15:00:34-05:00",
+      "updatedDate": "2026-12-29T15:01:23-05:00",
+      "vipOnly": false,
+      "vipMinTier": 0,
+      "freeAccess": false,
+      "disableGuest": false,
+      "disableGuestAds": false,
+      "disableAdCode": false,
+      "popupAccess": {
+        "vipOnly": false,
+        "vipMinTier": 0,
+        "freeAccess": false,
+        "freeAccessMessage": null,
+        "disableGuest": false,
+        "disableGuestAds": false,
+        "disableAdCode": false,
         "vipMessage": null
       }
     }
