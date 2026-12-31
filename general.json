@@ -17796,17 +17796,25 @@
       "type": 1,
       "bundleID": "com.lightricks.Enlight-Editor",
       "bundleIdentifier": "com.lightricks.Enlight-Editor",
-      "version": "2.125",
-      "versionDate": "2026-12-04",
+      "version": "2.126",
+      "versionDate": "2026-12-31",
       "fullDate": "20260805182737",
-      "size": 415051008,
+      "size": 415073095,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-08-2026/Photoleap_2.124_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Photoleap_2.125_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/Photoleap_2.126_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lightricks.Enlight-Editor.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lightricks.Enlight-Editor.png",
       "versions": [
+        {
+          "version": "2.126",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/Photoleap_2.126_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 415073095,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "2.126"
+        },
         {
           "version": "2.125",
           "date": "2026-12-04",
@@ -162515,6 +162523,14 @@
       ],
       "versions": [
         {
+          "version": "36702",
+          "date": "2026-12-31T19:44:47+00:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36702",
+          "size": 140884330,
+          "localizedDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.",
+          "buildVersion": "36702"
+        },
+        {
           "version": "36321",
           "date": "2026-12-25T06:09:13+00:00",
           "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36321",
@@ -163298,10 +163314,10 @@
       },
       "beta": false,
       "appID": "eu.pokemmo.client",
-      "version": "36321",
-      "versionDate": "2026-12-25",
-      "size": 138245026,
-      "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36321"
+      "version": "36702",
+      "versionDate": "2026-12-31",
+      "size": 140884330,
+      "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36702"
     },
     {
       "name": "Ignited",
