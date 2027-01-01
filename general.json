@@ -20356,17 +20356,25 @@
       "type": 1,
       "bundleID": "tech.miidii.MDClock",
       "bundleIdentifier": "tech.miidii.MDClock",
-      "version": "2.79.1",
-      "versionDate": "2026-12-18",
+      "version": "2.80",
+      "versionDate": "2027-01-01",
       "fullDate": "20260805081507",
-      "size": 291368716,
+      "size": 297645854,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-08-2026/MDClock_2.71_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/MDClock_2.79.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-01-2027/MDClock_2.80_Pro_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Pro",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDClock.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/tech.miidii.MDClock.png",
       "versions": [
+        {
+          "version": "2.80",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-01-2027/MDClock_2.80_Pro_%40thisismanpreets_apptesters.org.ipa",
+          "size": 297645854,
+          "localizedDescription": "Injected with Pro",
+          "buildVersion": "2.80"
+        },
         {
           "version": "2.79.1",
           "date": "2026-12-18",
@@ -109947,17 +109955,25 @@
       "type": 1,
       "bundleID": "com.opentechiz.heavybagpro",
       "bundleIdentifier": "com.opentechiz.heavybagpro",
-      "version": "2.6.8",
-      "versionDate": "2026-12-04",
+      "version": "2.6.9",
+      "versionDate": "2027-01-01",
       "fullDate": "20260506011107",
-      "size": 29944399,
+      "size": 30006407,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-05-2026/HeavyBagPro_2.6.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/HeavyBagPro_2.6.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-01-2027/HeavyBagPro_2.6.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.opentechiz.heavybagpro.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.opentechiz.heavybagpro.png",
       "versions": [
+        {
+          "version": "2.6.9",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-01-2027/HeavyBagPro_2.6.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 30006407,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "2.6.9"
+        },
         {
           "version": "2.6.8",
           "date": "2026-12-04",
@@ -186527,6 +186543,15 @@
       },
       "versions": [
         {
+          "version": "2.1.1",
+          "buildVersion": "5",
+          "date": "2027-1-1T11:43:35+08:00",
+          "size": 338000000,
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+          "localizedDescription": "New MeloCafe core: Wii U on iPhone, iPad, Apple TV\n- WUA, WUD, WUX, WUHB, RPX\n- Faster interpreter: instruction fusion, caching, multithreading\n- Auto mode uses 3 threads for Disney Infinity 3.0, LEGO Dimensions, and Skylanders Giants\n- New Wii U skins: dual screen in portrait, single in landscape; swap screens and resize the GamePad\n- GamePad touch, motion, external controllers, local multiplayer for up to 8\n- JIT, multicore emulation, async shaders, dynamic memory\n- Community patches match each game to cut crashes, glitches, instability\n- Per-game settings: resolution, filters, language, dual-screen volume, overlay\n- Import key files and save guidance\n- Apple TV layouts; pointer control for the GamePad\n- Import folder ROMs and DLC; delete DLC or the local game separately\n\nNew Pokéwalker\nTake a Pokémon for a stroll on iPhone and Apple Watch.\n- Works with melonDS, DeSmuME, and PokeDaisyDS\n- Earn Watts from real steps, catch Pokémon, find items, bring rewards back\n- Classic LCD, buttons, and controls\n- Enhanced Mode: touch, LCD colors, daily goal, stroll history\n- Apple Watch: Digital Crown controls, syncs with iPhone games\n- Manage multiple Pokéwalkers and switch partners\n\nPokeDaisy core update\n- Version 1.7.2\n- New dedicated skins\n- Shiny helper, spoiler-free mode, Pokémon following\n- Battle undo and boss retry in some games\n- Better party, Pokédex, map, bag, and guide screens\n- Clearer layout, touch, and companion text\n- More ROM hacks; compatibility and stability fixes\n- iOS and tvOS cores, LCD filters, and overlay updated\n\nPSV core improvements\n- Fixed crashes and visual errors in some games\n- Import folder ROMs\n\nPSP core update\n- PPSSPP 2.0.1: compatibility, performance, stability\n- ARM64 JIT tuning, with JIT kept on iOS 26 and later\n- Improved Vulkan rendering\n- Font fallback fixes missing text and keeps the original style\n- iOS and tvOS cores updated\n\nPS2 core improvements\n- Fixed loading of .cue/.bin ROMs\n- Added multi-disc ROM support\n\n3DS core improvements\n- New Play Coins\n  When enabled, launching a 3DS game converts steps into Play Coins, even if the app was closed. 100 steps = 1 coin, up to 10 a day and 300 total. Shared across 3DS games; check in the game menu.\n- Fixed missing characters in custom 3DS fonts\n- Font order: user fonts in NAND first, then Manic custom fonts\n\nDC core improvements\n- Latest upstream compatibility and stability\n- New high-speed cached interpreter\n- Better runtime performance\n- Fixed texture glitches in some games\n\nDreamcast VMU management\n- New VMU Management: create, view, and delete memory cards\n- See save icons and free space; manage saves and mini-games\n- Import VMU mini-games\n\nApple Watch as a Dreamcast VMU\n- Standalone VMU with the classic look, LCD, and buttons\n- Switch cards and play mini-games anywhere\n- Built-in files, clock, mini-games without a BIOS; original BIOS supported\n- iPhone and Watch sync, with conflict handling\n- Raise your wrist to see live VMU info in Dreamcast games\n\nNew figure management\n- Manage amiibo, Skylanders, Disney Infinity, and LEGO Dimensions; batch import, export, delete\n- Virtual portals: Skylanders (3DS, Wii, Wii U), Disney Infinity (Wii, Wii U), LEGO Dimensions (Wii U)\n- Place figures before launch, swap in-game, use several, adjust positions; each game remembers them\n- amiibo: import once, reuse, and write back progress and character data\n- iOS and tvOS\n\nExclusive achievements for Manic team games\n- Local achievements unlock offline after first load; no RetroAchievements login\n- First game: Motto: Quest for Adventure (GBA), full set\n- Softcore and Hardcore; Hardcore adds Manic Gamerscore\n- Unlock alerts, progress, badges, and a full-set celebration\n- Dedicated achievements screen\n- On-device records, separate from RetroAchievements\n- Online updates for resources and unlock rules\n\nApple Watch complications\n- New Manic EMU complication: stroll partner, today’s steps, Watts, and goal\n- If Pokéwalker is idle: Library count, play time, and VMU info\n\nNew TV Controller\n- Added in mobile Settings\n- Use mobile skins to navigate and play on Apple TV\n- Switch to any platform skin to control the TV\n- Custom skins supported\n\nRomM auto-sync\n- Pull the latest saves at launch; upload game saves, Save States, and play time on exit\n- Incremental sync, offline retry, and conflict backups\n- Long-press a RomM service to toggle auto-sync; on by default; manual sync remains\n- Better RomM server compatibility; fixed some play-time stats\n\nFaster cores, fixes for long-standing bugs",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.0.0",
           "buildVersion": "0",
           "date": "2026-9-3T17:30:00+08:00",
@@ -186596,10 +186621,10 @@
           "NSLocalNetworkUsageDescription": "Manic EMU needs access to your local network to find and connect with other devices for online gaming."
         }
       },
-      "version": "2.0.0",
-      "versionDate": "2026-9-3",
-      "size": 259700000,
-      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.0/ManicEMU.v2.0.0.SideloadJIT.ipa"
+      "version": "2.1.1",
+      "versionDate": "2027-1-1",
+      "size": 338000000,
+      "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa"
     },
     {
       "name": "Aidoku",
@@ -215606,11 +215631,29 @@
       "versions": [
         {
           "version": "13.5",
+          "buildVersion": "248",
+          "date": "2026-12-31T21:40:45-05:00",
+          "localizedDescription": "Jerkgram v13.5 (103.25 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/386/app_297_nabzclan_sidelix.ipa",
+          "size": 108266313,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "13.5",
           "buildVersion": "202",
           "date": "2026-12-19T20:58:39-05:00",
           "localizedDescription": "Jerkgram v13.5 (108.96 MB) — Sidelix App Store release.",
           "downloadURL": "https://appstore.sidelix.vip/repos/download/305/app_297_nabzclan_sidelix.ipa",
           "size": 114248746,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "13.5",
+          "buildVersion": "1",
+          "date": "2026-12-19T20:58:39-05:00",
+          "localizedDescription": "Jerkgram v13.5 (108.96 MB) — Sidelix App Store release.",
+          "downloadURL": "https://appstore.sidelix.vip/repos/download/305/app_297_nabzclan_sidelix.ipa",
+          "size": 108266313,
           "minOSVersion": "15.0"
         }
       ],
@@ -215631,10 +215674,10 @@
         }
       },
       "version": "13.5",
-      "versionDate": "2026-12-19",
+      "versionDate": "2026-12-31",
       "versionDescription": "Jerkgram v13.5 (108.96 MB) — Sidelix App Store release.",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/305/app_297_nabzclan_sidelix.ipa",
-      "size": 114248746,
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/386/app_297_nabzclan_sidelix.ipa",
+      "size": 108266313,
       "type": 1,
       "badges": [
         {
