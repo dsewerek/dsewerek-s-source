@@ -107127,17 +107127,25 @@
       "type": 1,
       "bundleID": "com.hassantaleb.SwiftCompiler",
       "bundleIdentifier": "com.hassantaleb.SwiftCompiler",
-      "version": "9.19",
-      "versionDate": "2026-05-11",
+      "version": "10.0",
+      "versionDate": "2027-01-02",
       "fullDate": "20260511231845",
-      "size": 32575445,
+      "size": 80638417,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-05-2026/SwiftyCompiler_9.19_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-05-2026/SwiftyCompiler_9.19_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/SwiftyCompiler_10.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Subscription Unlocked",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hassantaleb.SwiftCompiler.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.hassantaleb.SwiftCompiler.png",
       "versions": [
+        {
+          "version": "10.0",
+          "date": "2027-01-02",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/SwiftyCompiler_10.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 80638417,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "10.0"
+        },
         {
           "version": "9.19",
           "date": "2026-05-11",
@@ -139001,17 +139009,25 @@
       "type": 1,
       "bundleID": "com.dtd.aroundu",
       "bundleIdentifier": "com.dtd.aroundu",
-      "version": "2.7.1",
-      "versionDate": "2026-12-31",
+      "version": "2.7.2",
+      "versionDate": "2027-01-02",
       "fullDate": "20251214231336",
-      "size": 158473389,
+      "size": 158883549,
       "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2025/DtdSounds_2.4.5_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-12-2026/DtdSounds_2.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/DtdSounds_2.7.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
       "developerName": "",
       "localizedDescription": "Injected with Premium",
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dtd.aroundu.png",
       "versions": [
+        {
+          "version": "2.7.2",
+          "date": "2027-01-02",
+          "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-01-2027/DtdSounds_2.7.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+          "size": 158883549,
+          "localizedDescription": "Injected with Subscription Unlocked",
+          "buildVersion": "2.7.2"
+        },
         {
           "version": "2.7.1",
           "date": "2026-12-31",
@@ -162555,6 +162571,14 @@
       ],
       "versions": [
         {
+          "version": "36729",
+          "date": "2027-01-02T03:16:29+00:00",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36729",
+          "size": 140917430,
+          "localizedDescription": "PokeMMO is a free to play mmorpg, come join a growing community as you level up and discover new monsters. Available now on PC, Android, iOS, Mac, and Linux.",
+          "buildVersion": "36729"
+        },
+        {
           "version": "36702",
           "date": "2026-12-31T19:44:47+00:00",
           "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36702",
@@ -163346,10 +163370,10 @@
       },
       "beta": false,
       "appID": "eu.pokemmo.client",
-      "version": "36702",
-      "versionDate": "2026-12-31",
-      "size": 140884330,
-      "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36702"
+      "version": "36729",
+      "versionDate": "2027-01-02",
+      "size": 140917430,
+      "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36729"
     },
     {
       "name": "Ignited",
